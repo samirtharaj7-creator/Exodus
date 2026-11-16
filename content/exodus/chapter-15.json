@@ -1,0 +1,1556 @@
+{
+  "chapterNumber": 15,
+  "title": "The Song of the Sea and Marah",
+  "summary": "Israel sings of the LORD’s victory over Pharaoh and his hope of a sanctuary, then meets bitter water at Marah and a healer at Elim.",
+  "historicalContext": "The song stands on the eastern shore of the sea of reeds, probably in the early weeks after Israel left Egypt, when the Egyptian army lay dead along the water’s edge. The people were a freed labour force of perhaps two million, with flocks, herds, and Egyptian silver and gold, and they had no army, no land, and no wells. Victory songs were part of ancient life, and Egyptian and Canaanite kings had their own hymns of triumph, but this one gives all the credit to the LORD and names no human warrior. Its language shows early Hebrew features, which suits a composition that came out of the event itself. The journey then turns east into the wilderness of Shur, a dry belt between Egypt’s frontier and the Sinai highlands, where springs are far apart and often brackish. Marah, with its undrinkable water, and Elim, with its twelve springs and seventy palms, mark the first test and the first rest in a journey that will last forty years.",
+  "literaryContext": "Exodus 14 tells the crossing in prose; Exodus 15 tells it again in poetry, so that the narrative and the song interpret each other. The song is built in three movements, each ending with the enemy or the nations stilled: the deed at the sea (verses 1-10), the incomparable God (verses 11-12), and the journey to his dwelling (verses 13-18). Its poetry rests on parallelism, where a second line restates or sharpens the first, and it uses repeated images, the right hand, the stone, the breath, and the sea. Two framing prose notes (verses 19-21) return to the facts and give Miriam’s refrain. The second half of the chapter (verses 22-27) changes tone abruptly and begins the wilderness stories that run through Numbers: need, murmuring, prayer, and provision. The word “statute and ordinance” in verse 25 prepares for the laws of Sinai, and the promise of healing in verse 26 introduces a theme taken up in Leviticus and Deuteronomy.",
+  "themes": [
+    "The LORD as warrior and king",
+    "Parallelism and imagery in the song",
+    "Redemption leading to God’s dwelling",
+    "The fear of the nations",
+    "Bitter water and the test of trust",
+    "The LORD who heals"
+  ],
+  "outline": [
+    {
+      "range": "15:1-10",
+      "title": "Moses’ Song of Victory",
+      "summary": "Moses and Israel praise the LORD as strength, salvation, and warrior, retelling the drowning of Pharaoh’s army with images of hand, breath, stone, and lead."
+    },
+    {
+      "range": "15:11-12",
+      "title": "Who Is Like the LORD?",
+      "summary": "The song centres on a question that sets the LORD beside every rival and confesses his holiness, awesome praise-worthiness, and wonders."
+    },
+    {
+      "range": "15:13-18",
+      "title": "The Road to the Sanctuary",
+      "summary": "Looking ahead, the song pictures the nations trembling, Israel being planted at God’s mountain and sanctuary, and the LORD reigning for ever."
+    },
+    {
+      "range": "15:19-21",
+      "title": "Miriam and the Women",
+      "summary": "A line of prose repeats the crossing, and Miriam the prophetess leads the women in timbrels, dance, and the opening refrain."
+    },
+    {
+      "range": "15:22-26",
+      "title": "Bitter Water at Marah",
+      "summary": "After three waterless days the people murmur at bitter springs, Moses cries out, a tree sweetens the water, and the LORD gives a promise of health."
+    },
+    {
+      "range": "15:27",
+      "title": "The Oasis of Elim",
+      "summary": "Israel camps beside twelve springs and seventy palm trees, a place of rest after the first wilderness test."
+    }
+  ],
+  "verses": [
+    {
+      "verse": "Exodus 15:1",
+      "bibleText": "Then sang Moses and the children of Israel this song unto the LORD, and spake, saying, I will sing unto the LORD, for he hath triumphed gloriously: the horse and his rider hath he thrown into the sea.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 14:30-31",
+        "Psalm 106:11-12",
+        "Revelation 15:2-3",
+        "Judges 5:1-3",
+        "Exodus 5:2"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The sea is still wet on the sand when the singing starts. Chapter 14 ended with Israel seeing the Egyptians dead on the shore and believing the LORD and his servant Moses; chapter 15 gives that belief a voice. “Then sang Moses and the children of Israel” joins the leader and the whole people in one choir, and the verb is a future-tinged “will sing,” a vow made in the first breath of freedom that this will be remembered and repeated. Prose gives way to poetry here, and it ranks among the oldest sustained pieces of Hebrew verse in the Bible, the pattern for much that follows in the Psalms and the prophets. It falls into three movements (verses 2-5, 6-10, 11-18), each beginning in praise of the LORD, and the first two close on the sinking of Egypt. Moses, though he leads the singing, is never named inside the song.\n\nThe song announces its subject in a single line, and the line is built as a pair. First comes the cause for praise, “he hath triumphed gloriously,” and then the evidence, “the horse and his rider hath he thrown into the sea.” This is how Hebrew poetry works: the second line restates the first and sharpens it with a picture. The proud verb behind “triumphed” describes rising up high, and the picture that answers it is of the greatest military arm of the age, cavalry and chariotry, pitched into the water like cargo from a cart. Moses and Miriam will sing this very couplet, so that it opens the song and returns at its close in verse 21.\n\nNotice also who is named. The first word of praise is the divine name, the LORD, which God had revealed at the bush (3:14) and which Pharaoh had once scorned: “Who is the LORD, that I should obey his voice?” (5:2). The question has now been answered by events. The whole song is about the one who was known by name before he was known by power, and who is now known by both.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "גָּאֹה גָּאָה (ga’oh ga’ah) — triumphed gloriously",
+          "explanation": "An infinitive paired with the finite verb of the same root, a common Hebrew way to intensify: he has surely and utterly risen up. The root speaks of height and majesty, and elsewhere is used of pride (Job 40:10-11 uses a related word for the splendour God wears). Here the exalted one is the LORD alone, and the only rising Pharaoh managed was the rising of his chariots into the water. The same phrase closes the song in Miriam’s mouth (15:21).",
+          "scriptureReferences": [
+            "Exodus 15:21",
+            "Job 40:10"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 15:2",
+      "bibleText": "The LORD is my strength and song, and he is become my salvation: he is my God, and I will prepare him an habitation; my father's God, and I will exalt him.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Psalm 118:14",
+        "Isaiah 12:2",
+        "Matthew 1:21",
+        "Genesis 15:13-16",
+        "Exodus 3:6"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The singer turns from the deed to the one who did it, and the grammar becomes personal. Four small phrases pile up: strength, song, salvation, God. The name is given in its short form, Yah, which appears here for the first time in the story and lives on in Hallelujah and in names such as Hezekiah. “The LORD is my strength and song” could be rendered “my strength and my defence”; the second noun carries the sense of music but also of protective might, so the line says that the LORD is both the power that saved and the reason the people have anything to sing. They did not rescue themselves, and so their only possible reaction is praise.\n\nThe line is lifted almost word for word into Psalm 118:14 and Isaiah 12:2, so that Israel’s later worshippers kept returning to the sea to describe each new rescue. “Salvation” here is the Hebrew yeshuah, the root of the name Jesus. When Matthew records the angel’s instruction to call the child Jesus because he would save his people from their sins (Matthew 1:21), the word on the page is the one Israel sang beside the sea. The shore of the Red Sea is where the name first rang out in a hymn.\n\nThe last two lines look both backward and forward. “My father’s God” anchors the song in the covenant with Abraham, Isaac, and Jacob: the God who promised Egypt’s judgment and a land (Genesis 15:13-16) is the same one who has acted. “I will exalt him” is the response of a people who have just been lifted out of slavery. The middle phrase, “prepare him an habitation,” is hard to translate and is discussed below; it opens a thread that runs through the song to verse 17 and on to the tabernacle, for the delivered people already sense that freedom is meant for communion with God. Praise that names God as strength before it names anything else puts the order right: the people sing first of the one who carried them, and only afterwards of what they felt on the shore. The believer who learns to say “my strength” and “my salvation” in the same breath has learned that the God who saves is also the God who sustains the walk that follows.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וְנָוֵהוּ (wenavehu) — and I will praise him / prepare him a habitation",
+          "explanation": "The verb is rare and its root is disputed. It may come from naveh, a pasture or dwelling, giving “I will make him a home,” or from a root meaning to be beautiful, giving “I will adorn him” with praise. Ancient translators went the second way, and many modern ones follow. Either reading suits the song, since praise and dwelling meet in verse 13 and verse 17, where God’s “habitation” (naveh and its kin) is the destination of the journey.",
+          "scriptureReferences": [
+            "Exodus 15:13",
+            "Exodus 15:17"
+          ]
+        },
+        {
+          "term": "יְשׁוּעָה (yeshuah) — salvation",
+          "explanation": "Deliverance, victory, rescue from a danger too big for the rescued. The word is used here for the first time as a song of the whole people. It is built on the same root as the name Joshua (Yehoshua) and, in its Greek form, Jesus, which is why the angel’s explanation of the name in Matthew 1:21 sounds so much like this verse.",
+          "scriptureReferences": [
+            "Psalm 118:14",
+            "Matthew 1:21"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 15:3",
+      "bibleText": "The LORD is a man of war: the LORD is his name.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 14:14",
+        "Isaiah 42:13",
+        "Psalm 24:8",
+        "Revelation 19:11",
+        "Colossians 2:15"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The shortest verse in the song carries a theology of divine war. A people just delivered from the strongest army of their day name God as a warrior. The sentence is a flat statement with a name attached: “The LORD is a man of war: the LORD is his name.” The name matters, since Egypt had many gods and a god-king, yet only one was acting at the sea.\n\nThe Israelites had not drawn a sword. Moses had told them, “The LORD shall fight for you, and ye shall hold your peace” (14:14). The battle happened through wind, water, and a pillar of cloud and fire, and Israel was a witness, not a combatant. The picture of God as a warrior is therefore a picture of a God who wins for those who cannot win, rather than a license for his people to invent holy wars of their own.\n\nScripture is not shy of the image. Isaiah sees the LORD putting on righteousness as a breastplate (Isaiah 59:16-17), and the book of Revelation shows the rider on the white horse whose weapon is a sword from his mouth (Revelation 19:11-15). The fight is against oppression and evil, and the conqueror is the one who also comes as a Lamb. The Warrior of the Red Sea and the Saviour of the cross are the same person, and the cross is the place where the decisive victory over the powers was won (Colossians 2:15).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אִישׁ מִלְחָמָה (ish milchamah) — man of war",
+          "explanation": "Literally “a man of battle,” a common phrase for a seasoned fighter (Joshua 17:1; 1 Samuel 16:18). Applied to God it is a bold, concrete image of active, personal engagement: he is no distant deity, and he enters the fray himself. The next phrase, “the LORD is his name,” ties that action to the covenant name revealed in 3:14-15.",
+          "scriptureReferences": [
+            "Joshua 17:1",
+            "1 Samuel 16:18",
+            "Exodus 3:15"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 15:4",
+      "bibleText": "Pharaoh's chariots and his host hath he cast into the sea: his chosen captains also are drowned in the Red sea.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 14:7",
+        "Exodus 2:3",
+        "Exodus 1:22",
+        "Psalm 136:15",
+        "Nehemiah 9:11"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Now the song begins to narrate, and it does so by retelling the end of the story in three stages: the casting (verse 4), the sinking (verse 5), and the explanation (verses 6 onward). Here the military details are listed in order of rank. “Pharaoh’s chariots and his host” form the first line; “his chosen captains” the second. The Hebrew word for these officers is related to the word for “three,” and most take it to mean the third man on a chariot, the armoured warrior who rode with the driver and the archer. These were the elite of the army, picked for loyalty and skill. Pharaoh’s picked men are the ones who lie drowned.\n\nThe verb is worth hearing. “Cast” is the same word used for shooting an arrow or throwing a javelin. The Egyptians hunted Israel with weapons, and now the LORD is the archer, and they are his shots. The irony is typical of the Exodus: the powerful are thrown like objects, and the people they treated as objects are set free.\n\nThe geography is also stated again, “the Red sea.” The Hebrew is yam suf, literally the sea of reeds, the same word for the plants among which the baby Moses was hidden (2:3). The reader may see the circle that the narrative closes: a child saved among the reeds at the water’s edge has now led a nation through the reed-sea, and the water that was once a death sentence for Hebrew boys has become the grave of the men who gave the sentence (1:22). Pharaoh’s own policy has been returned to him in full.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "יַם־סוּף (yam suf) — Red Sea, sea of reeds",
+          "explanation": "The Hebrew name means sea of reeds or rushes, and it is used for the northern arms of the Red Sea as well as for the whole body of water. The Greek Old Testament translated it “Red Sea,” which became the traditional English name. The word suf is the same as the “flags” where Moses was hidden (2:3), a link the song seems pleased to leave unsaid.",
+          "scriptureReferences": [
+            "Exodus 2:3",
+            "Exodus 13:18"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 15:5",
+      "bibleText": "The depths have covered them: they sank into the bottom as a stone.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 1:2",
+        "Nehemiah 9:11",
+        "Psalm 106:11",
+        "Isaiah 43:16-17",
+        "Revelation 18:21"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Two short lines, and the sound of them is heavy. “The depths have covered them” uses the word tehomot, the same plural word that describes the deep waters of Genesis 1:2 before God spoke. The creating God, who once set boundaries for the waters, now closes them over the heads of the armoured and the proud. The language of creation rises again at this birth of a nation.\n\nThe simile that follows is blunt: “they sank into the bottom as a stone.” Stone, then lead in verse 10, and then stone again in verse 16: the song comes back to the idea three times, each with a different material and a different angle. There is something almost mocking in the heaviness. These were soldiers whose equipment was bronze and leather, and who had been confident in speed and force. In water they have the buoyancy of a rock.\n\nThis line closes the first movement of the song, and it turns on the whole of the preceding story. Egypt’s gods had been associated with the Nile, which turned to blood (7:20), and with the sea and sky, yet none of them could stand against the deep, which the LORD alone commands. The poem lets the facts speak without gloating, observing only that heavy things sink. The final judgment of Babylon in Revelation is pictured with a millstone cast into the sea (Revelation 18:21), an image that rests on this one.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "תְּהֹמֹת (tehomot) — depths",
+          "explanation": "The plural of tehom, the deep. The same root gives the word for the primeval waters in Genesis 1:2 and for the great deep that broke open at the flood (Genesis 7:11). Using it here lets the Red Sea stand as a replay of God’s mastery over chaotic water, now used for judgment on Pharaoh and for the birth of Israel as a people.",
+          "scriptureReferences": [
+            "Genesis 1:2",
+            "Genesis 7:11",
+            "Psalm 106:9"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 15:6",
+      "bibleText": "Thy right hand, O LORD, is become glorious in power: thy right hand, O LORD, hath dashed in pieces the enemy.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Psalm 118:15",
+        "Isaiah 41:10",
+        "Acts 2:33",
+        "Hebrews 1:3",
+        "Psalm 98:1"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The right hand dominates the next verse pair, and the repetition is deliberate. “Thy right hand, O LORD” opens both lines, and the parallelism does its work in the verbs: the first line says the hand is glorious in power, and the second says what that glory looks like in action, shattering the enemy. Poets of Israel liked this device, a line that names a quality followed by a line that shows it at work, and here it is used with a hammer’s rhythm.\n\nThe right hand was the hand of strength and honour in the ancient world. A king’s champion stood at his right; a victorious warrior’s weapon hand was his right. Scripture uses the image to speak of God’s saving power without suggesting that he has a body (Psalm 118:15-16; Isaiah 41:10). It is the way a human mind pictures something too large to picture. In the story itself, the wind, the water, and the cloud were the visible results; the “hand” is the poet’s name for the unseen source behind them.\n\nOne more thing deserves attention: the song uses the covenant name, the LORD, twice in one verse, addressing him directly. The movement from “he” in verses 1-5 to “thou” here is a shift from reporting to prayer. The people stop describing God to each other and start speaking to him. Their song becomes an act of worship with God as listener, a model for praise of every age, which first states what God has done and then turns and says it to his face.\n\nFor Christians, the right hand is where the risen Christ sits (Hebrews 1:3; Acts 2:33), and the arm that overthrew Egypt is the same arm that, in the Son, took on death itself. The Hebrew of the first line adds a delicate point: the word for “glorious” is the verb of majesty, so the hand is described as adorned with power, the way a king wears robes. God’s strength is displayed openly, so that a people who had known only the hand of a taskmaster might see what a good hand can do.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "יְמִינְךָ (yeminekha) — thy right hand",
+          "explanation": "Yamin, the right hand or right side. It carries the sense of strength, favour, and rank, so that to sit at someone’s right is to share in his authority (Psalm 110:1). The song uses it twice in a single verse for emphasis, and again in verse 12, where the same hand stretches out over the earth.",
+          "scriptureReferences": [
+            "Psalm 110:1",
+            "Exodus 15:12"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 15:7",
+      "bibleText": "And in the greatness of thine excellency thou hast overthrown them that rose up against thee: thou sentest forth thy wrath, which consumed them as stubble.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 4:22",
+        "Isaiah 5:24",
+        "Ezekiel 33:11",
+        "Nahum 1:6",
+        "Romans 9:17"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The poem now names the reason behind the destruction: Egypt “rose up against” the LORD. The phrase describes an upward motion, a raising of a fist, and it tells us that the quarrel was never only about brick quotas and Hebrew labour. A king who claimed divinity and refused to release God’s firstborn son (4:22-23) was in practice standing against God. “The greatness of thine excellency” is a single word in Hebrew meaning majesty or exalted height, the same root that gave “triumphed” in verse 1. The one who is truly high brings down those who raise themselves.\n\n“Thou sentest forth thy wrath, which consumed them as stubble.” Wrath is pictured as something sent out, like a fire, rather than as a mood. It is God’s settled opposition to evil, acting to remove it, and its image is the dry stalk left after harvest, which goes up in a flash. The simile is startling in a verse about water, and the surprise is purposeful: poets are free to mix their pictures, and the sudden change from drowning to burning shows that every element obeys the LORD. Elsewhere the same image describes proud enemies before God’s word (Isaiah 5:24; Malachi 4:1).\n\nThis is fierce poetry, and it should be read as such. Scripture teaches that God takes no pleasure in the death of the wicked (Ezekiel 33:11), and the ten plagues had given Egypt many chances to relent. The wrath of verse 7 is the end of a long patience, and Pharaoh’s own repeated hardening of his heart made it his choice as much as God’s verdict (8:15; 9:34).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "קַשׁ (qash) — stubble",
+          "explanation": "Dry stalks of grain left in the field after harvest, quick to burn and worthless otherwise. The image is common for the fate of the wicked before God’s fire (Isaiah 47:14; Obadiah 1:18). The Israelites would remember straw from their brickmaking days (5:7), when Pharaoh made them gather it for themselves; now Pharaoh’s own force is the straw.",
+          "scriptureReferences": [
+            "Isaiah 47:14",
+            "Obadiah 1:18",
+            "Exodus 5:7"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 15:8",
+      "bibleText": "And with the blast of thy nostrils the waters were gathered together, the floods stood upright as an heap, and the depths were congealed in the heart of the sea.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 14:21",
+        "Psalm 18:15",
+        "Psalm 78:13",
+        "Joshua 3:16",
+        "Habakkuk 3:15"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Here the poem lingers on the miracle itself, and it does so with the vocabulary of a mighty wind. “The blast of thy nostrils” is a physical picture of divine breath: when God exhales, the sea is moved. Chapter 14 had said that a strong east wind blew all night (14:21); the song gives the wind a face and a nose and makes the sea answer to his breathing. No one who stood on that shore would have thought of the wind as an accident.\n\nThe three clauses stack the effects. “The waters were gathered together” describes piling; “the floods stood upright as an heap” speaks of a mound, a word used elsewhere for water held back at the Jordan (Joshua 3:13-16); and “the depths were congealed in the heart of the sea” says that the deep drew tight and held its shape; the verb means to thicken or contract, so the picture is of water standing firm and not of a sea turned to ice. The poet is not offering a hydrological report. He is giving the effect on a man standing in the open seabed, who saw walls on either side, held by an invisible hand. The earlier prose account had spoken of a wall on the right and on the left (14:22), and the song tells us how it felt.\n\nThe verse reminds us that the God who commands the sea is also the God who gathered the waters into one place on the third day of creation (Genesis 1:9). When Israel stepped into the seabed, they were walking through the Creator’s own obedient workshop. The wind that sustains life is also the instrument of rescue (Psalm 18:15; Psalm 104:3-4).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "רוּחַ אַפֶּיךָ (ruach appekha) — blast of thy nostrils",
+          "explanation": "Ruach means wind, breath, and spirit, and the dual form for nostrils (appayim) is used for the seat of anger, so that the Hebrew for “anger” is literally “nose” (Psalm 18:8). The phrase joins wind and divine breath: the natural east wind of chapter 14 is here God breathing on the sea. The same expression recurs in Psalm 18:15.",
+          "scriptureReferences": [
+            "Exodus 14:21",
+            "Psalm 18:15",
+            "Psalm 18:8"
+          ]
+        },
+        {
+          "term": "נֵד (ned) — heap",
+          "explanation": "A mound or bank. It occurs only for water standing in a piled shape: here, in the story of the Jordan crossing (Joshua 3:13), and in Psalm 78:13 where the sea is held up like a bank. The matching of Red Sea and Jordan is deliberate, so that Israel’s entrance into the land echoes its exit from Egypt.",
+          "scriptureReferences": [
+            "Joshua 3:13",
+            "Psalm 78:13"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 15:9",
+      "bibleText": "The enemy said, I will pursue, I will overtake, I will divide the spoil; my lust shall be satisfied upon them; I will draw my sword, my hand shall destroy them.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 14:5-9",
+        "Exodus 12:35-36",
+        "Isaiah 14:13-14",
+        "Judges 5:30",
+        "Proverbs 16:18"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The next voice is the enemy’s. The poet gives Pharaoh’s army a short speech, and it is a speech of breathless greed, a string of verbs with no linking words: pursue, overtake, divide, satisfy, draw, destroy. The effect is of a man running while he talks. The words come at the same speed as the horses.\n\nEach clause reveals a motive. “I will pursue” and “I will overtake” are about the chase; “I will divide the spoil” shows that the Egyptians counted their prey as plunder, in spite of the fact that the Israelites had left carrying Egypt’s own silver and gold (12:35-36). “My lust shall be satisfied upon them” translates the word nefesh, the throat or appetite, and the picture is of hunger finally fed. “I will draw my sword, my hand shall destroy them” ends with a boast of personal strength. The word “I” and its partner “my” ring again and again, and every one of those boasts is about to be undone.\n\nThe speech follows the pattern of pride in Scripture: the Assyrian king and the king of Babylon speak in just this way, with “I will” beating like a drum (Isaiah 14:13-14; Isaiah 10:13-14). The tragedy of the sentence is that it was spoken in full ignorance of the God who was listening. The strongest man on earth had spoken, and the next verse takes one breath to answer him.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "נַפְשִׁי (nafshi) — my lust, my appetite",
+          "explanation": "Nefesh is often translated soul, but its basic sense is the throat or the living, desiring self. Here it is the hunger of a predator, and the KJV’s “lust” catches the sense of craving. In Psalm 27:12 the same word pictures the greed of enemies, and in Proverbs 23:2 it is the appetite that must be controlled. The picture is of a man who counted his own desire as the rule.",
+          "scriptureReferences": [
+            "Psalm 27:12",
+            "Proverbs 23:2"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 15:10",
+      "bibleText": "Thou didst blow with thy wind, the sea covered them: they sank as lead in the mighty waters.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 14:27-28",
+        "Job 19:24",
+        "Genesis 7:18",
+        "Revelation 16:5-6",
+        "Psalm 77:19"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The contrast with verse 9 is complete. Pharaoh’s army had a string of verbs; God needs one, and he does not even use his hand. “Thou didst blow with thy wind” answers the army’s roar with a breath. The east wind of chapter 14 had held the water apart; this breath sends it home, and the one Creator is obeyed by the air in both directions. The song’s rhythm tightens here, short and sharp, as the narrative reaches the climax.\n\nThen comes the third simile for sinking. In verse 5 the Egyptians went down “as a stone”; now they sink “as lead in the mighty waters.” Lead is one of the heaviest common metals of the ancient world and a poet’s image of what cannot rise. It was used for weights and for fixing inscriptions (Job 19:24). To compare an army to a lead weight is to say that its value and glory are gone once it lands in the wrong element. The “mighty waters” carry the same word as in the flood account (Genesis 7:18-20) and show that these are waters of judgment.\n\nThe repeated picture should remind readers that God’s judgments are fitted to the offence, since the people who cast Hebrew infants into the water now receive the water (Exodus 1:22; Revelation 16:5-6).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "עֹפֶרֶת (oferet) — lead",
+          "explanation": "The heavy grey metal known in Egypt and Canaan from early times and used for weights and seals. It is mentioned in only a few places in the Old Testament, including Job 19:24 and Numbers 31:22, so the image is vivid and unusual. For ancient people it stood for dead weight, the opposite of buoyancy and speed, which were the army’s boast.",
+          "scriptureReferences": [
+            "Job 19:24",
+            "Numbers 31:22"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 15:11",
+      "bibleText": "Who is like unto thee, O LORD, among the gods? who is like thee, glorious in holiness, fearful in praises, doing wonders?",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Psalm 35:10",
+        "Psalm 86:8",
+        "Micah 7:18",
+        "Revelation 15:3-4",
+        "Isaiah 6:3"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The song reaches its centre with a question that expects no answer: “Who is like unto thee, O LORD, among the gods?” It is the hinge of the poem. Everything before it describes what God did to Egypt; everything after it describes what he will do for Israel. Between them stands a confession of who he is. The question was also an echo of a name. Michael, “who is like God?”, and Micaiah, “who is like the LORD?”, carry the same question as a personal name, and it recurs through the Psalms and the prophets (Psalm 35:10; Micah 7:18).\n\nThe “gods” are the powers Egypt trusted. Each of the plagues had struck at some part of Egypt’s religion, from the Nile to the sun, and the sea was the final proof that none of them could hold their own (12:12; Numbers 33:4). Israel is not yet speculating about whether other deities exist; they are acknowledging a result. In the contest, one God has acted and the rest were silent. Later Scripture will state the conclusion more plainly, that the gods of the nations are idols and the LORD made the heavens (Psalm 96:5).\n\nThree descriptions follow, each a small portrait. “Glorious in holiness” puts the weight on his separateness from every created thing and from every sin: his power is the power of one who is utterly pure. “Fearful in praises” means that he is to be approached with awe even in worship, since the songs of the redeemed are sung in reverence. “Doing wonders” points to the signs of the plagues and the sea. Holy, awesome, and active: these three are the character of the God of Israel, and the book will return to each of them as it moves toward Sinai and the tabernacle. In the New Testament, the song of Moses and the Lamb rings out with the same question, “Who shall not fear thee, O Lord?” (Revelation 15:3-4).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מִי־כָמֹכָה בָּאֵלִם (mi khamokha ba’elim) — who is like thee among the gods",
+          "explanation": "A rhetorical question that sets the LORD beside every rival and finds no match. The word elim, “gods” or “mighty ones,” can mean powers of any kind, and here it refers to the deities of the nations. The question appears again in Psalm 89:6, and the name Michael builds it into a single word. The point is the LORD’s incomparability, and the verse says nothing that would give other gods real standing.",
+          "scriptureReferences": [
+            "Psalm 89:6",
+            "Isaiah 40:18"
+          ]
+        },
+        {
+          "term": "נוֹרָא תְהִלֹּת (nora tehillot) — fearful in praises",
+          "explanation": "Nora is the participle of the verb “to fear,” and in this form it means awe-inspiring, one to be revered. Tehillot, “praises,” is the root of the Hebrew name for the book of Psalms. The phrase may mean that he is to be feared even as he is praised, or that his acts are so awesome that they call forth praises. Both senses suit the song.",
+          "scriptureReferences": [
+            "Psalm 47:2",
+            "Psalm 66:3"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 15:12",
+      "bibleText": "Thou stretchedst out thy right hand, the earth swallowed them.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 14:26-27",
+        "Numbers 16:32",
+        "Psalm 106:17",
+        "Habakkuk 3:10"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "One short line follows the long question, and it puts the whole destruction in a single gesture. “Thou stretchedst out thy right hand” recalls the stretched-out rod of Moses over the sea (14:16, 21, 26-27); the hand of the LORD is the real hand behind that staff. The staff was the sign, and God’s arm was the power.\n\n“The earth swallowed them” surprises, since the Egyptians drowned. The word for earth, eretz, can mean land or ground, and here it names the place where the dead go: the seabed is the earth’s throat and the sea is its mouth. The verse is thus not a rival account of the deaths but another picture of them, as the poet moves between water, wind, and earth to show that every part of creation took part in the verdict. The same verb is used for the ground opening under Korah (Numbers 16:32), and in both cases it describes a judgment on those who stood against God’s chosen leader.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "תִּבְלָעֵמוֹ (tivla’emo) — swallowed them",
+          "explanation": "From bala, to swallow. It can describe a monster swallowing prey, the ground opening for Korah’s rebels (Numbers 16:30-32), and, in a quite different sense, death swallowed up in victory (Isaiah 25:8). The old poetic ending -emo on “them” is typical of this early song. The word turns the seabed into a mouth that closes over the pursuers.",
+          "scriptureReferences": [
+            "Numbers 16:30",
+            "Isaiah 25:8"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 15:13",
+      "bibleText": "Thou in thy mercy hast led forth the people which thou hast redeemed: thou hast guided them in thy strength unto thy holy habitation.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Psalm 77:19-20",
+        "Leviticus 25:47-49",
+        "Isaiah 63:9",
+        "1 Peter 1:18-19",
+        "Exodus 34:6"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The song turns here, and the turn is marked by a single word: “mercy.” After all the verbs of destruction, the poet speaks of a people being led, redeemed, and guided. The God of the war chant is also a shepherd. The same hand that crushed an army is the hand that holds a flock, and the two actions are really one: the enemy had to fall for the people to be free.\n\nThree verbs tell the story of salvation in outline. “Led forth” is the going out of Egypt. “Redeemed” is the key word, from the vocabulary of the family: a kinsman buys back a relative from slavery or buys back lost property (Leviticus 25:47-49; Ruth 4:4-6). God had called Israel his son (4:22) and so acted as the nearest relative who pays whatever it costs. “Guided” is the picture of a shepherd leading sheep to water. Both Psalm 23:2 and Isaiah 40:11 use the same family of verbs.\n\nThe word translated “mercy” is chesed, steadfast covenant love, the loyalty that holds to a promise when the one who made it has no obligation except love. It will appear again in the great self-revelation of the LORD in 34:6-7. That attribute stands behind the whole Exodus, and it is the reason the story happened at all.\n\nThe word “thy strength” in the final line comes from the same family as the strength of verse 2, so the song frames the whole redemption with it: the LORD is my strength at the beginning of the song, and he guides in his strength at the middle. The people never had a store of their own. Each day on the road they would again be led by a power that was not theirs, which is the pattern for every believer who walks by faith. The leading is also gentle. The verb for guiding is used of a shepherd who brings the flock slowly to water and does not drive it faster than the weakest can go, and the picture suits a company of mothers, children, and elderly who were crossing a desert (Isaiah 40:11).\n\nFinally the goal is named: God’s “holy habitation.” From the first moment of freedom, the people were being taken somewhere. They were not only escaping slavery but moving toward a place where God dwells. Chosen, bought back, led, and brought home: this is the plan of salvation in a few words, and it points to Christ, who redeems by his own blood and leads his people into the presence of the Father (1 Peter 1:18-19; Hebrews 10:19-22).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "חֶסֶד (chesed) — mercy",
+          "explanation": "Steadfast love, covenant loyalty, kindness that keeps a promise. English has no single word for it; “mercy,” “lovingkindness,” and “faithful love” each catch part. It is the response God gives to those bound to him by covenant, and its first appearance in Exodus in a song of praise shows that Israel understood the deliverance as an act of faithfulness. Psalm 136 repeats the word in every verse, and its refrain mentions the very crossing of the sea.",
+          "scriptureReferences": [
+            "Psalm 136:13-15",
+            "Exodus 34:6"
+          ]
+        },
+        {
+          "term": "גָּאַלְתָּ (ga’alta) — thou hast redeemed",
+          "explanation": "From ga’al, to act as a kinsman-redeemer: to buy back, to avenge, to restore. It belongs to family law, where the nearest relative recovers a person or property from loss. Used of the exodus, it presents God as the family’s champion who acts at his own cost. Isaiah applies the same word to the return from Babylon (Isaiah 43:1), and the New Testament carries it into the work of Christ.",
+          "scriptureReferences": [
+            "Leviticus 25:25",
+            "Ruth 4:4",
+            "Isaiah 43:1"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 15:14",
+      "bibleText": "The people shall hear, and be afraid: sorrow shall take hold on the inhabitants of Palestina.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 2:9-11",
+        "Joshua 5:1",
+        "Exodus 9:16",
+        "Exodus 18:10-11",
+        "Deuteronomy 2:25"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The poem now looks ahead. Verses 14-16 are in the future tense, and the stage is set for a forecast: what the news of the sea will do to the nations along the road. The shift from past to future marks a feature of Hebrew prophecy and poetry alike, which speaks of what God will surely do as though it were already done.\n\nThe first group is the “inhabitants of Palestina,” which is simply Philistia, the coastal plain from Gaza northward. The English “Palestina” is the older form of the Hebrew Peleshet. The Philistines were the people Israel would meet nearest to the coast road, and the song says that they will tremble. The Hebrew for “sorrow” is the word for the writhing of a woman in labour, which turns the spotlight on the body: the news will grip them physically.\n\nThe prediction was fulfilled when Rahab told the spies that the people of Jericho had heard how the LORD dried up the Red Sea and that their hearts had melted (Joshua 2:9-11). Forty years later, the news still held the same power. In the story’s economy, God used the sea not only to save Israel but to prepare the road before them, a theme that would later unfold in the fear that fell on kings (Joshua 5:1).\n\nHere the missionary side of the exodus shows. God’s acts were never only for the benefit of Israel; they were meant to be heard (Exodus 9:16; 18:10-11). Some of those who heard, like Rahab and Jethro, came to trust the LORD.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "חִיל (chil) — sorrow, trembling",
+          "explanation": "The word describes writhing, the pangs of childbirth, or the shaking of the earth. It is the language for terror that seizes the whole body. In Psalm 48:6 the same word describes the kings who saw Zion and fled in panic. Here it describes what the news of the exodus does to those who hear it.",
+          "scriptureReferences": [
+            "Psalm 48:6",
+            "Psalm 77:16"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 15:15",
+      "bibleText": "Then the dukes of Edom shall be amazed; the mighty men of Moab, trembling shall take hold upon them; all the inhabitants of Canaan shall melt away.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 36:15",
+        "Numbers 22:3",
+        "Joshua 5:1",
+        "Deuteronomy 2:4",
+        "Psalm 83:6-8"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The list of those who tremble widens to include the neighbours Israel would soon meet on the road to Canaan: Edom to the south and east, Moab to the east, and the Canaanite peoples west of the Jordan. The names move along a map. The song is travelling the route the people will walk, from the Philistine coast around to the tribes in the hills, and says in advance that each will be struck.\n\nThe leaders are named by their ranks: “dukes” (the chiefs of clans, the word used of Esau’s descendants in Genesis 36:15-19) and “mighty men” (a word for the strong, related to the word for a ram). All of the proud strength of these small states is said to shake. The verbs are fitted to the picture: amazed, trembling, melting. “Melt away” is the Hebrew namogu, a word for dissolving that is used for courage when it runs like water.\n\nWhen the time came, Edom and Moab did refuse Israel passage (Numbers 20:14-21; 22:1-6), and the forecast should not be read as a promise that every nation would collapse. The terror of verse 15 describes the paralysis that held them while Israel passed, and Balak’s fear of Israel is the sort of fright the song describes. The Canaanite kings’ hearts did melt, as Joshua 5:1 records.\n\nThe wider point is that the great acts of God in history are messages. The sea was a broadcast that reached every kingdom between Egypt and the Jordan, and every reader since. God’s redemption of a people does not stay in the place where it happened. It becomes a testimony to the world, and in Christ that testimony goes to all nations (Matthew 28:19; Acts 4:12). The apostle’s own preaching to the nations depended on this pattern, for he told the Athenians that God now commands all people everywhere to repent (Acts 17:30).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "נָמֹגוּ (namogu) — they shall melt away",
+          "explanation": "A verb for dissolving or flowing away like wax or water. It describes courage collapsing: in Joshua 2:9 and 2:24 the same word speaks of the Canaanites’ hearts losing their hold, and in Psalm 75:3 it describes the earth dissolving. In this song it is the final stage of the terror, when fear becomes powerlessness.",
+          "scriptureReferences": [
+            "Joshua 2:9",
+            "Psalm 75:3"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 15:16",
+      "bibleText": "Fear and dread shall fall upon them; by the greatness of thine arm they shall be as still as a stone; till thy people pass over, O LORD, till the people pass over, which thou hast purchased.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 4:22-24",
+        "Deuteronomy 2:25",
+        "Psalm 74:2",
+        "1 Peter 2:9",
+        "Genesis 14:19"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“Fear and dread shall fall upon them” gathers up the terror of the previous two verses and gives it its source. The shaking of the nations has a cause: “the greatness of thine arm.” The arm, like the right hand of verse 6, is the poet’s picture of God’s power at work. Fear falls as a weight, as the sea itself had fallen on the pursuers.\n\nThe result is a picture of the nations “as still as a stone.” The stone is the third such comparison in the song, and with it the circle closes. In verse 5 the Egyptians sank like a stone; in verse 10 like lead; here the neighbours are made motionless like a stone. The same word describes the opposite fates: for those in the sea the stone speaks of falling, and for those on the land it speaks of being unable to move. Egypt’s army is the warning, and the nations become still before they have a reason to act.\n\nThen comes the repeated clause, “till thy people pass over, O LORD, till the people pass over.” The repetition slows the line to a walking pace. The crossing in view is not the sea, which already lies behind them, but the march through the wilderness and over the Jordan, and the poet counts the steps while the waiting nations stay frozen for every one. The verb “pass over” (avar) is the ordinary word for crossing, and it is used again of the Jordan crossing (Joshua 4:22-24).\n\nFinally, Israel is called the people God “purchased.” It is the word of ownership and treasure (the verb is also used of God’s creation of the heavens and earth in Genesis 14:19). Israel belongs to him because he acquired them, and Peter takes the same idea to the church as a people for God’s own possession (1 Peter 2:9-10).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "קָנִיתָ (qanita) — thou hast purchased",
+          "explanation": "The verb means to acquire, to get, or to create (it is used for God’s making of heaven and earth in Genesis 14:19 and for his making of Wisdom in Proverbs 8:22). Applied to Israel, it speaks of ownership by costly acquisition and by creation, since God formed this people. Psalm 74:2 and Deuteronomy 32:6 develop the same idea.",
+          "scriptureReferences": [
+            "Genesis 14:19",
+            "Proverbs 8:22",
+            "Deuteronomy 32:6"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 15:17",
+      "bibleText": "Thou shalt bring them in, and plant them in the mountain of thine inheritance, in the place, O LORD, which thou hast made for thee to dwell in, in the Sanctuary, O Lord, which thy hands have established.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Psalm 78:54",
+        "Exodus 25:8",
+        "Hebrews 8:1-2",
+        "Hebrews 9:23-24",
+        "Revelation 21:3"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The destination appears at last, and it is a sanctuary. “Thou shalt bring them in, and plant them in the mountain of thine inheritance.” The promised land is called God’s inheritance, his own property, and the people are planted on it as a vine or tree is planted, to take root and stay (Psalm 80:8-9). The movement of the song, from Egypt through the sea to a mountain, is a movement from slavery to worship.\n\nThree phrases describe the place. It is “the mountain of thine inheritance”; it is “the place, O LORD, which thou hast made for thee to dwell in”; and it is “the Sanctuary” that “thy hands have established.” The parallelism builds upward: mountain, dwelling place, sanctuary. The language reaches beyond a simple grant of territory. The mountain that is his inheritance is the mountain he chose for his sanctuary (Psalm 78:54), and to be planted there is to be rooted in the house of the LORD, as the psalmist pictures the righteous flourishing in the courts of God (Psalm 92:13). The nations of verses 14-16 stand frozen while Israel advances, so Canaan is the road and the dwelling is the destination. God’s purpose in redemption is to live among his people. Israel was not brought out only to be free of Pharaoh; they were brought out to be brought in.\n\nThis verse is the first mention of a sanctuary in the Bible, and the book will answer it when God says, “let them make me a sanctuary; that I may dwell among them” (25:8). The pattern for that sanctuary was shown to Moses on the mountain (25:9, 40), and Hebrews teaches that the earthly tent was a copy and shadow of the heavenly one, where Christ ministers for his people as high priest (Hebrews 8:1-5; 9:23-24). The “hands” that established the sanctuary in verse 17 are God’s own hands, which is why the real sanctuary is the one the Lord pitched and not man (Hebrews 8:2).\n\nThe song thus reaches from Egypt to the throne of grace. The people who passed through the sea are being led to the place where God meets them, and the goal of the exodus is realised for all believers when God dwells with his people in the new earth (Revelation 21:3).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מִקְדָּשׁ (miqdash) — sanctuary",
+          "explanation": "A holy place, from the root qadash, to be set apart. It is the usual word for the tabernacle and temple, and the first time it appears is here, in a song sung before any tent was built. The verse names God’s dwelling as the goal before the instructions for it are given in chapters 25-31. In Exodus 25:8 the same word is used for the tabernacle he commanded Moses to build.",
+          "scriptureReferences": [
+            "Exodus 25:8",
+            "Exodus 36:1"
+          ]
+        },
+        {
+          "term": "תִּטָּעֵמוֹ (titta’emo) — thou shalt plant them",
+          "explanation": "From nata’, to plant, as a gardener sets a vine in prepared ground. The image of Israel as a plant that God sets in the land recurs in Psalm 80:8 and Jeremiah 2:21, and it implies roots, growth, and permanence rather than a passing camp. The same verb is used for the garden God planted in Eden (Genesis 2:8).",
+          "scriptureReferences": [
+            "Psalm 80:8",
+            "Jeremiah 2:21",
+            "Genesis 2:8"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 15:18",
+      "bibleText": "The LORD shall reign for ever and ever.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Psalm 146:10",
+        "Psalm 93:1-2",
+        "Daniel 7:14",
+        "Revelation 11:15",
+        "Micah 4:7"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The song ends on its shortest line, three words in Hebrew: “The LORD shall reign for ever and ever.” After a poem of war, rescue, fear, and planting, the final note is kingship. The great drama has been a contest over who is king. Pharaoh sat on the throne of Egypt and claimed the allegiance of Israel; the LORD has shown that he alone rules, and the poem names his rule as without end. Until this moment the book has given the title of king only to Pharaoh. After the “thou” of the middle verses the song also returns to the third person, as though the choir turned from speaking to the LORD to announce his reign to the world.\n\nThe grammar is the language of a coronation cry. The verb is imperfect, so it can be read as a future or a continuing present: he reigns, and he will go on reigning. The phrase “for ever and ever” is la’olam va’ed, literally “to eternity and beyond,” the strongest expression Hebrew has for unending time. Against this, every earthly kingdom is brief, including the one that has just sunk beneath the sea.\n\nThe theme is that of the Bible as a whole. Psalm 93 and Psalm 146:10 echo the line, and the prophets return to it. In the New Testament, the loud voices in heaven proclaim that the kingdoms of this world have become the kingdoms of the Lord and of his Christ, and that he shall reign for ever and ever (Revelation 11:15). The literal return of Christ in glory, visible to every eye, will establish this reign over a new earth (Revelation 1:7; 11:15).\n\nThe line also teaches the church what to expect. The victory at the sea was real and complete, but the full kingdom came later, and still more of it is yet to come. The song ends with the people looking forward in hope, and every believer who sings it can end the same way.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "יִמְלֹךְ (yimlokh) — shall reign",
+          "explanation": "From malakh, to be king. The imperfect tense gives it a range from “will reign” to “goes on reigning,” and some readers prefer the translation “the LORD reigns.” The root is the foundation of the phrase “the LORD reigns,” which appears as a proclamation in the Psalms (Psalm 93:1; 97:1; 99:1).",
+          "scriptureReferences": [
+            "Psalm 93:1",
+            "Psalm 97:1",
+            "Psalm 99:1"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 15:19",
+      "bibleText": "For the horse of Pharaoh went in with his chariots and with his horsemen into the sea, and the LORD brought again the waters of the sea upon them; but the children of Israel went on dry land in the midst of the sea.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 14:28-29",
+        "Genesis 1:9",
+        "1 Corinthians 10:1-2",
+        "Hebrews 11:29"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "A line of prose slips in after the poem, and it works as a seal. The narrator repeats the facts in plain words so that no one will mistake the song for fantasy: Pharaoh’s horse, chariots, and horsemen went into the sea, the LORD turned the waters back on them, and Israel walked on dry land through the middle. The poetry gives the meaning of the event, and this verse gives the record.\n\nPaul reads the event as a baptism: the fathers were “baptized unto Moses in the cloud and in the sea” (1 Corinthians 10:1-2). They were joined to their deliverer by passing through the water and leaving the old master behind. The sea gave them a new identity as a freed people. Peter likewise sees the flood as a figure of the water that now saves (1 Peter 3:20-21), and the thread leads to Christian baptism as a passage from slavery to freedom through the work of Christ.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "יַבָּשָׁה (yabbashah) — dry land",
+          "explanation": "The dry ground, as opposed to sea. It is the word God gave to the land when he separated it from the waters in Genesis 1:9-10, and it recurs for the crossing of the Jordan (Joshua 4:22). Each time it marks a crossing that passes through water without being overcome by it.",
+          "scriptureReferences": [
+            "Genesis 1:9",
+            "Joshua 4:22"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 15:20",
+      "bibleText": "And Miriam the prophetess, the sister of Aaron, took a timbrel in her hand; and all the women went out after her with timbrels and with dances.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 2:4",
+        "Numbers 26:59",
+        "Micah 6:4",
+        "Psalm 149:3",
+        "Judges 11:34"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The song moves from the lips of Moses to the hands of Miriam. She appears here as “Miriam the prophetess, the sister of Aaron,” and the description is worth a pause. She is the only woman in the Pentateuch to carry the title of prophet, and she was Moses’ sister as well (Numbers 26:59). Naming her beside Aaron, who himself stood second to Moses, marks her rank as a leader of the exodus (Micah 6:4), and her title rests on a gift God used through her (Numbers 12:2). The girl who stood among the reeds to see what would become of a child (2:4) now stands at the water’s edge to celebrate what became of him, and the circle is complete.\n\nHer instrument is the timbrel (tof), a hand drum, a small frame covered with skin, held in the hand and struck. It belonged to women’s celebrations, usually after a victory (Judges 11:34; 1 Samuel 18:6) and in worship (Psalm 68:25). That the women came out with timbrels suggests that the Israelites had brought them from Egypt, where such instruments were common in festivals, and that they had prepared them in faith for the day of rescue. Dancing is mentioned with it, as joy that uses the whole body.\n\nThe scene shows two features of the worship Scripture commends. It is communal: “all the women went out after her.” And it is physical: drums and dance accompany the voice, in the spirit of David before the ark (2 Samuel 6:14) and the psalms that call for praise with timbrel and dance (Psalm 149:3; 150:4). Miriam’s later fall (Numbers 12) is a reminder that gifts and failures live in one person, but on this day she leads the people in gratitude with her whole heart.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "נְבִיאָה (nevi’ah) — prophetess",
+          "explanation": "The feminine of navi, prophet: one who speaks for God. Miriam is the first woman so named, and later Deborah (Judges 4:4), Huldah (2 Kings 22:14), and Anna (Luke 2:36) follow. Micah 6:4 lists her with Moses and Aaron as a leader God sent to Israel. The title marks her place among those through whom God spoke.",
+          "scriptureReferences": [
+            "Judges 4:4",
+            "2 Kings 22:14",
+            "Micah 6:4"
+          ]
+        },
+        {
+          "term": "תֹּף (tof) — timbrel",
+          "explanation": "A hand drum or tambourine, usually played by women in times of joy. It is named here for the first time, and in later passages it accompanies dances (Judges 11:34), processions with the ark (2 Samuel 6:5), and praise in the temple (Psalm 68:25).",
+          "scriptureReferences": [
+            "Judges 11:34",
+            "Psalm 68:25"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 15:21",
+      "bibleText": "And Miriam answered them, Sing ye to the LORD, for he hath triumphed gloriously; the horse and his rider hath he thrown into the sea.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 15:1",
+        "Psalm 68:25",
+        "Revelation 15:3",
+        "Judges 5:12"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Miriam’s part of the song is short, and it takes its words from the beginning of Moses’ song. “Sing ye to the LORD, for he hath triumphed gloriously; the horse and his rider hath he thrown into the sea.” The change is in the grammar of the first word: where Moses said “I will sing,” Miriam says “Sing” to others. The command is masculine plural, so she is calling the men of Israel to sing while her own company answers, and the song probably passed between the two choirs, with her refrain closing each movement.\n\nThe choice of this line is meaningful. Of all the things that might be sung, the people keep the plainest fact and the proper subject: the LORD triumphed. The refrain contains no names of human beings and no boast of Israel’s part. It is a model for the hymns of the church, which are meant to be simple enough for all to sing and centred on what God has done. The rescue in the sea is later remembered in the song of Moses and the Lamb (Revelation 15:3), where the redeemed from all ages sing the same victory in its fullest form.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "שִׁירוּ (shiru) — sing ye",
+          "explanation": "The plural command from shir, to sing. Moses began with “I will sing” (ashirah, verse 1); Miriam turns it into a call, in the masculine plural, to the men of the camp. The same root gives shir, the word for song, which names the Song of Songs and the Songs of Ascents, and the pattern of one voice calling the people to sing recurs in Psalm 96:1.",
+          "scriptureReferences": [
+            "Exodus 15:1",
+            "Psalm 96:1"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 15:22",
+      "bibleText": "So Moses brought Israel from the Red sea, and they went out into the wilderness of Shur; and they went three days in the wilderness, and found no water.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 13:18",
+        "Genesis 16:7",
+        "Numbers 33:8",
+        "Deuteronomy 8:2",
+        "Psalm 107:4-6"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "With a single clause the story passes from the shore to the desert. Moses “brought” Israel from the sea: the same verb is used of a shepherd leading a flock, and it shows that the next stage of the journey also belongs to God’s guidance. The wilderness of Shur lay east of Egypt, on the road to Sinai; its name means “wall,” probably after a line of Egyptian border fortifications. Israel is leaving behind the world of walls.\n\nThe geography matters because of what follows. They travelled “three days in the wilderness, and found no water.” This was a fierce stretch of dry country, where a company of hundreds of thousands with their flocks and herds would have needed enormous supplies. Water skins carried from Egypt would be nearly empty, and three days was about as long as the cattle could last without a drink. Three days is a number that Scripture uses for significant intervals, and here it is the time between triumph and trouble. The song had scarcely died away when the thirst began.\n\nThe two events sit side by side deliberately. The same people who watched the sea part now stand over bitter water, and the narrative asks whether the faith that sang at the shore can last on the road. The pattern is the pattern of the Christian life: a great deliverance, then a desert, then a test. The Lord never promised that rescue would be followed by ease. He promised to lead, and he leads through the wilderness. Deuteronomy 8:2 later explains that the whole forty years was a long exercise in learning what was in the people’s hearts.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "שׁוּר (Shur) — wall",
+          "explanation": "The name of a desert region east of Egypt, perhaps taken from a line of frontier fortifications. Hagar fled there (Genesis 16:7), and Abraham lived near it (Genesis 20:1). It is the first stage of Israel’s wilderness journey, and Numbers 33:8 calls the same region the wilderness of Etham.",
+          "scriptureReferences": [
+            "Genesis 16:7",
+            "Numbers 33:8"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 15:23",
+      "bibleText": "And when they came to Marah, they could not drink of the waters of Marah, for they were bitter: therefore the name of it was called Marah.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 33:8",
+        "Ruth 1:20",
+        "Exodus 17:1",
+        "Psalm 107:4-6"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Marah means “bitter,” and the place was named for its water. The people finally reach a spring after three days without a drop, and it cannot be drunk. The cruelty of the moment is easy to feel: hope reached and snatched away. Brackish water in the desert is common, with salts in the springs that make them undrinkable, and travellers there still report such sources.\n\nThe name Marah would stay with the place and with the memory. It is also the word Naomi chose for herself when she returned to Bethlehem empty and said, “call me Mara” (Ruth 1:20). Bitterness in Scripture is a real part of the road. The verse does not scold the people for feeling it. The text simply reports the fact: they could not drink.\n\nThe story of Marah forms a pair with chapter 17, where the people thirst at Rephidim, and it prepares for the manna of chapter 16. Together they form a sequence of tests of provision, each setting a daily need against the promise of God. In each, the question is the same: will Israel trust the one who delivered them, now that deliverance has not given them a full cup?",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מָרָה (marah) — bitter",
+          "explanation": "The root means bitter, and it describes taste, grief, and sorrow. It names the spring here, and it gave Naomi the name she took in her grief (Ruth 1:20). In the Passover instructions the herbs were “bitter” (maror, Exodus 12:8), a food that kept alive the memory of the bitterness of slavery.",
+          "scriptureReferences": [
+            "Ruth 1:20",
+            "Exodus 12:8"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 15:24",
+      "bibleText": "And the people murmured against Moses, saying, What shall we drink?",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 16:2",
+        "Exodus 17:3",
+        "Numbers 14:2",
+        "1 Corinthians 10:10",
+        "Psalm 106:13-14"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The complaint is aimed at Moses, but it is really aimed at God, as Moses will tell them later: “your murmurings are not against us, but against the LORD” (16:8). Thirst was real, and need is not a sin; no rebuke follows, which sets this first complaint apart from the grumbling that came after the covenant at Sinai (Numbers 11:1). The fault lies in the form their need took, which was accusation instead of prayer. Moses’ response in verse 25 is the contrast: he “cried unto the LORD.” The same crisis produced two outcomes: complaint from the people, and prayer from the leader. And prayer was the thing that brought water.\n\nSeen against the background of the Exodus, the murmuring is a measure of how heavily slavery had marked these people. Egypt had trained them to look to a master for every ration, and the habit of dependence without trust was hard to break. They would grow only through repeated lessons in which God provided and they learned to ask him. Paul warns the church not to murmur as some of them did (1 Corinthians 10:10), since the wilderness stories are examples written for those who live at the end of the ages.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיִּלֹּנוּ (vayyillonu) — and they murmured",
+          "explanation": "From lun, to grumble or complain, usually in a low continuous voice. Exodus uses it for the people’s complaints against Moses and Aaron, and Moses says it is really directed against the LORD (Exodus 16:7-8). Psalm 106:25 recalls the murmuring in their tents as a sin that did not heed the voice of the LORD.",
+          "scriptureReferences": [
+            "Exodus 16:7",
+            "Psalm 106:25"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 15:25",
+      "bibleText": "And he cried unto the LORD; and the LORD shewed him a tree, which when he had cast into the waters, the waters were made sweet: there he made for them a statute and an ordinance, and there he proved them,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 14:10",
+        "Psalm 107:6",
+        "2 Kings 2:19-22",
+        "1 Peter 2:24",
+        "Galatians 3:13"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses does what the people had not done: he cries to the LORD. The response is immediate and is described with an odd detail. The LORD “shewed him a tree,” and when Moses cast it into the water, the water became sweet. The word “shewed” is the root of the word torah, instruction, and the whole scene is a lesson. God does not simply change the water by a word; he teaches Moses to use what lies to hand and to act in obedience.\n\nThe Hebrew word means wood and could be a branch, and the text names no species, so a search for a chemical explanation misses the point. In Egypt a rod had turned the water to blood (7:17); here a piece of wood turns it sweet. The story presents a miracle: a piece of wood could not by its nature sweeten a spring. The healing came from God’s word, and the wood was the means he chose. Christian readers have long seen the cross in this, as the wood that turns bitterness to sweetness. The New Testament speaks of Christ bearing our sins “on the tree” (1 Peter 2:24), and the connection should be held as a gentle resonance and not pressed as a hidden code: the Lord uses wood in the wilderness, and he used wood at Calvary to turn the curse of sin into the blessing of life (Galatians 3:13).\n\nThe rest of the verse looks past the rescue to the purpose of the place. “There he made for them a statute and an ordinance, and there he proved them.” The Lord gave them principles for living and tested their response. Their first lesson at Marah was to trust his provision and then to obey his word, and the order is important. Salvation came first, and the commands arose from it. The singular “statute and ordinance” stands before any law was given at Sinai, which shows that obedience did not begin at the mountain: the people were already answerable to God’s voice, and verse 26 spells out what that means.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "חֹק וּמִשְׁפָּט (choq umishpat) — a statute and an ordinance",
+          "explanation": "A pairing for the rules God gave: choq is something engraved or fixed, a decree, and mishpat is a judgment or ruling that settles a case. Together they describe a body of guidance, here in its first form, before Sinai. The same pair appears for the covenant laws in Exodus 21:1 and Joshua 24:25.",
+          "scriptureReferences": [
+            "Exodus 21:1",
+            "Joshua 24:25"
+          ]
+        },
+        {
+          "term": "נִסָּהוּ (nissahu) — he proved them",
+          "explanation": "From nasah, to test or try, in the sense of proving the quality of something. It does not mean tempting to sin, for God tempts no one (James 1:13). The test shows what is in the heart (Deuteronomy 8:2), and it begins at Marah and ends at Sinai (Exodus 20:20).",
+          "scriptureReferences": [
+            "Deuteronomy 8:2",
+            "Exodus 20:20",
+            "James 1:13"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 15:26",
+      "bibleText": "And said, If thou wilt diligently hearken to the voice of the LORD thy God, and wilt do that which is right in his sight, and wilt give ear to his commandments, and keep all his statutes, I will put none of these diseases upon thee, which I have brought upon the Egyptians: for I am the LORD that healeth thee.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 23:25",
+        "Deuteronomy 7:15",
+        "Psalm 103:3",
+        "Matthew 8:16-17",
+        "3 John 1:2"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The Lord’s word at Marah is a conditional promise with an unusual shape: it is built of four obligations and one assurance. Israel is to hearken, to do what is right in his sight, to give ear to his commandments, and to keep all his statutes. The first and third phrases are a doubling of listening, “hearken diligently” and “give ear,” so that obedience is first of all a way of hearing. The verse stands at the head of the law-giving, for these words are spoken before the Ten Commandments and show that the God who saves is the God who commands, and that the commands are expected to be kept. These commandments are no novelty waiting for Sinai. They are the same holy law whose ten words he would soon speak aloud and write with his own finger (20:1-17; 31:18), and it stays the unchanging standard for every redeemed believer.\n\nThe promise attached to this is health: “I will put none of these diseases upon thee, which I have brought upon the Egyptians.” The diseases in view are the plagues, and the verse sets Israel’s obedience against Egypt’s rebellion. The point carries a principle of lasting value, that a life in harmony with God’s will tends toward wholeness, and that violation of his will brings harm. The Lord was giving his people an early lesson in the connection between holy living and health, and later he would give detailed laws of diet and hygiene (Leviticus 11; Deuteronomy 7:15). Obedience is shown here as protection from the Healer, and not as a way of earning rescue, since the people were already redeemed. The promise speaks to the nation and chiefly of prevention, a Physician who warns before he treats.\n\nThe verse ends with a new name: “I am the LORD that healeth thee,” in Hebrew Yahweh rophekha. God presents himself as the physician of Israel. Whether the sickness is of body or spirit, healing belongs to him (Psalm 103:3). Christ’s ministry made the same claim visible, healing the sick and forgiving sins, and the one who sweetened the waters at Marah is the one who heals the broken-hearted (Luke 4:18; Matthew 8:16-17).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "רֹפְאֶךָ (rofekha) — that healeth thee",
+          "explanation": "A participle from rapha, to heal or restore, with the pronoun “thee”: “your healer.” It is the only place in the Bible where God declares this as his own name or title. The verb covers physical healing, forgiveness (Psalm 103:3), and the repair of a land or a nation (2 Chronicles 7:14). Here it is addressed to Israel as a community.",
+          "scriptureReferences": [
+            "Psalm 103:3",
+            "2 Chronicles 7:14",
+            "Psalm 147:3"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 15:27",
+      "bibleText": "And they came to Elim, where were twelve wells of water, and threescore and ten palm trees: and they encamped there by the waters.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 33:9",
+        "Psalm 92:12",
+        "Psalm 23:2",
+        "Isaiah 49:10"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "After the bitterness of Marah comes the sweetness of Elim. The encampment is a short move away, and it is a place of abundance: twelve wells and seventy palm trees. The numbers are suggestive, as the twelve tribes and the seventy elders (24:1) would each have a well and a palm tree. Whether or not the numbers are meant to be symbolic, they paint a picture of an oasis exactly fitted to a people who had just been through a trial.\n\nThe palms were a sign of life and plenty in the desert, shade and food in one, and Scripture often uses the palm as a picture of the righteous who flourish (Psalm 92:12). The water had been bitter three days earlier, and now the wells were many. God had not led them to Marah to harm them but to teach them, and had a place of rest prepared for them close by. The sequence of thirst, test, healing, and refreshment is a small version of the whole journey. He leads through the dry places and to the springs.\n\nThe verse ends simply: “they encamped there by the waters.” They rested. The text records no complaint and no lesson here; it is a breath after the strain. The Lord provides tests that shape character, and he also provides oases for refreshing.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אֵילִם (Elim) — Elim",
+          "explanation": "The name of the oasis, perhaps related to elim, “strong trees” or “terebinths,” or to elim, “gods,” though that is uncertain. Numbers 33:9 repeats the detail of the twelve springs and seventy palm trees. It is the second camp after the sea and the first place of rest after the first wilderness test.",
+          "scriptureReferences": [
+            "Numbers 33:9"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    }
+  ],
+  "symbols": [],
+  "charts": [],
+  "images": [],
+  "crossReferences": [
+    "Exodus 14:30-31",
+    "Revelation 15:2-4",
+    "Psalm 77:13-20",
+    "Isaiah 12:2-6",
+    "Hebrews 8:1-2",
+    "1 Corinthians 10:1-6",
+    "Psalm 103:2-3"
+  ],
+  "relatedConnections": [
+    {
+      "sourceText": "Exodus 15:1-2",
+      "relatedText": "Revelation 15:3-4",
+      "sources": []
+    },
+    {
+      "sourceText": "Exodus 15:17",
+      "relatedText": "Hebrews 8:1-2",
+      "sources": []
+    },
+    {
+      "sourceText": "Exodus 15:25-26",
+      "relatedText": "1 Peter 2:24",
+      "sources": []
+    }
+  ],
+  "teachingNotes": {
+    "openingQuestion": "What do we sing about after God has rescued us, and what do we say when the next thirst comes three days later?",
+    "mainPoint": "The LORD saves his people by his own power, is worthy of unrivalled praise, leads them toward a dwelling with himself, and then tests and heals them in the wilderness.",
+    "keyVerses": [
+      "Exodus 15:2",
+      "Exodus 15:11",
+      "Exodus 15:17",
+      "Exodus 15:26"
+    ],
+    "importantTerms": [
+      "triumphed gloriously",
+      "right hand",
+      "redeemed",
+      "sanctuary",
+      "Marah",
+      "the LORD that healeth thee"
+    ],
+    "discussionQuestions": [
+      "How do the parallel lines of the song (for example verses 6 and 10) strengthen its message?",
+      "Why does the song address God as “thou” from verse 6 onward, and how might that change the way we praise?",
+      "What does verse 17 reveal about the purpose of the exodus beyond escape from Egypt?",
+      "Why did the people murmur only three days after singing, and what do we learn from Moses’ different response?",
+      "How does the promise of verse 26 relate to God’s grace in redeeming Israel before giving commands?"
+    ],
+    "commonMisunderstandings": [
+      "The song’s praise of God as a warrior is not a model for human holy war; Israel did not fight at the sea, and God acted alone.",
+      "Verse 26 is not a guarantee that obedient believers will never be sick; it states a principle about harmony with God’s will and his role as Healer, given to a redeemed people.",
+      "The tree at Marah is not a chemical remedy, and it is not an allegory to be forced; the water was changed by God’s word, with the wood as the means he chose."
+    ],
+    "emphasis": "Read the song slowly as poetry. Show how its pairs of lines restate and intensify, and how its images (hand, breath, stone, lead) return. Then trace the movement from the deed at the sea, to the confession of the LORD’s incomparability, to the hope of a sanctuary. Let verses 22-27 test the song: praise must live through a desert. Point to Christ as the Redeemer who leads his people home, and to the heavenly sanctuary where he now ministers.",
+    "closingAppeal": "The God who threw Pharaoh’s army into the sea has redeemed you at the cost of his Son’s life. Sing of him, trust him at Marah, and follow him toward the dwelling he has prepared."
+  },
+  "evangelisticNotes": {
+    "mainDoctrinalTheme": "The LORD redeems his people by his own power, leads them to his dwelling, and heals them in the wilderness; the song of Moses becomes the song of the Lamb.",
+    "keyBibleTexts": [
+      "Exodus 15:2",
+      "Exodus 15:13",
+      "Revelation 15:3-4",
+      "1 Peter 2:24"
+    ],
+    "flow": [
+      "Israel was a helpless people with an unbeatable enemy behind them and an uncrossable sea before them.",
+      "God acted alone, and the people could only watch and then sing of what he did.",
+      "The song tells us why: he redeemed them in mercy and wanted to bring them home to live with him.",
+      "At Marah the saved discover that the road is not always sweet, but the LORD changes bitter water and calls himself their healer.",
+      "In Christ, the greater Deliverer, we are brought through the water of death to freedom and to the Father’s house."
+    ],
+    "simpleIllustrations": [
+      "A swimmer pulled out of a flooded river does not give a speech about his own strength; he can only say thank you to the one who reached him, which is the shape of the song.",
+      "A traveller who finds the first well on a long road bitter is still glad to learn that someone has already marked the next one with trees, as Elim followed Marah."
+    ],
+    "appealQuestion": "Will you let the Redeemer bring you through your sea and make the song of his salvation your own?",
+    "cautions": [
+      "Do not use the song to celebrate the death of any person; it praises God’s justice and rescue, and Scripture says he takes no pleasure in the death of the wicked.",
+      "Do not teach that faith guarantees a life without thirst; Marah follows the sea.",
+      "Do not treat the sanctuary of verse 17 as a mere building; it points to God’s dwelling with his people, in Christ and in the world to come."
+    ],
+    "sources": []
+  },
+  "reflectionQuestions": [
+    "What has God done for me that deserves a song of my own, and when did I last sing it?",
+    "Where have I been tempted to murmur at a Marah instead of crying to the LORD?",
+    "Do I believe that God’s purpose in saving me is to bring me into his own presence?",
+    "How do I respond when the first test follows soon after a spiritual high?",
+    "What do I need the LORD to heal in me, and am I willing to listen to his commands as he does it?"
+  ],
+  "sources": []
+}

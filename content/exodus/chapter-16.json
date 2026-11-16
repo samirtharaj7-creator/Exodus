@@ -1,0 +1,1946 @@
+{
+  "chapterNumber": 16,
+  "title": "Bread from Heaven and the Sabbath",
+  "summary": "Hungry Israel murmurs in the wilderness of Sin; God sends quail and manna, tests obedience through the sixth-day double portion, and shows the seventh-day Sabbath already known.",
+  "historicalContext": "The camp reaches the wilderness of Sin a month to the day after the night of the Passover, and the grain carried out of Egypt is running low. For a population of perhaps two million, in a desert region of sand, gravel, and thin pasture, hunger was an immediate danger. The setting also explains the longing for Egypt, whose Delta fed its workers with fish, vegetables, bread, and meat from the great estates. Migrating quail still cross the Sinai peninsula in spring, and the dew and frost-like flakes belong to a region of cool nights, yet the sheer quantity, the exact timing, the double portion on the sixth day, and the cessation on the seventh place the manna beyond any natural explanation. The omer, a tenth of an ephah, was the household measure for grain. Israel had endured generations of slavery under Pharaohs who denied rest, so a weekly day of rest was a restoration of what the Creator had set apart at the beginning (Genesis 2:2-3), long before Sinai.",
+  "literaryContext": "The chapter forms a tightly built unit between the bitter and sweet waters of chapter 15 and the water from the rock and the battle with Amalek in chapter 17. It follows a pattern of complaint, divine response, and provision that Marah introduced, but expands it into the longest of the wilderness stories. Its movement is from murmuring (verses 1-3), to promise and glory (4-12), to daily provision and its rules (13-21), to the Sabbath test at its centre (22-30), and finally to a memorial jar that looks forward to the sanctuary (31-36). The key terms murmur, glory, hear, and know bind the first half, while gather, omer, morning, and sabbath bind the second. The chapter also prepares for Sinai: the word torah appears in verse 4, and the commandments and laws of verse 28 anticipate the covenant of chapters 19 to 24.",
+  "themes": [
+    "Murmuring against God’s leading",
+    "Daily bread and dependence",
+    "The test of obedience before Sinai",
+    "The seventh-day Sabbath as a creation gift",
+    "The glory of the LORD in provision",
+    "A memorial for future generations"
+  ],
+  "outline": [
+    {
+      "range": "16:1-3",
+      "title": "Hunger and Murmuring",
+      "summary": "Israel reaches the wilderness of Sin and charges Moses and Aaron with leading them out to die."
+    },
+    {
+      "range": "16:4-12",
+      "title": "The Promise of Bread and Meat",
+      "summary": "God announces bread from heaven as a test of his law, and his glory appears in the cloud."
+    },
+    {
+      "range": "16:13-21",
+      "title": "Quail, Manna, and the Daily Omer",
+      "summary": "Quail and manna arrive, each household receives enough, and hoarded manna rots."
+    },
+    {
+      "range": "16:22-30",
+      "title": "The Sabbath Test",
+      "summary": "A double portion on the sixth day and none on the seventh show the Sabbath was already known."
+    },
+    {
+      "range": "16:31-36",
+      "title": "The Memorial Omer",
+      "summary": "The manna is described, a jar is laid before the Testimony, and its forty-year span is noted."
+    }
+  ],
+  "verses": [
+    {
+      "verse": "Exodus 16:1",
+      "bibleText": "And they took their journey from Elim, and all the congregation of the children of Israel came unto the wilderness of Sin, which is between Elim and Sinai, on the fifteenth day of the second month after their departing out of the land of Egypt.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 15:27",
+        "Exodus 12:41",
+        "Numbers 33:3",
+        "Exodus 13:21"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Two weeks short of a full month after leaving Egypt, the whole company reaches “the wilderness of Sin.” The name is not Sinai; it is a separate stretch of desert, and the narrator is careful to place it “between Elim and Sinai.” Elim, with its twelve springs and seventy palms (15:27), was a green interlude. Now the road drops into dry country, and the date is given with unusual precision: the fifteenth day of the second month. Exactly one month earlier they had marched out under the cover of the Passover night (12:41; Numbers 33:3). Their food supplies from Egypt have had a month to dwindle, and the narrator sets the clock so that the coming complaint is understood. Hunger has a timetable.\n\nThe route itself was God’s choice. The pillar of cloud and fire led them (13:21), and the cloud that led to Elim led out of it again. The wilderness of Sin was no wrong turning. A believer who finds the oasis gone and the desert open again has not been abandoned; the same guide who led to the springs leads to the dry place, and he has something to teach there that the springs could not.\n\nThe phrase “all the congregation of the children of Israel” introduces a word that dominates this chapter. The congregation arrives together and will murmur together; it will also, by the end, rest together on the seventh day. The story is about a nation being formed by daily dependence, and the opening line sets the stage where that schooling will begin.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מִדְבַּר־סִין (midbar-sin) — wilderness of Sin",
+          "explanation": "The name Sin is the name of a region, and it is spelled differently from Sinai, the mountain that lies ahead. The narrator flags this by saying the camp lay between Elim and Sinai. Israel moves in stages, and Numbers 33:11-12 lists the wilderness of Sin as a separate station, so a reader should not confuse this desert with the mount of the law.",
+          "scriptureReferences": [
+            "Numbers 33:11",
+            "Numbers 33:12"
+          ]
+        },
+        {
+          "term": "עֲדַת (adat) — congregation",
+          "explanation": "The word describes Israel gathered as an assembled community under a leader. It is used of the people at the Passover (12:3) and recurs through this chapter, where the whole congregation murmurs, is summoned before the LORD, and finally keeps the sabbath. It marks Israel as a body, answerable together.",
+          "scriptureReferences": [
+            "Exodus 12:3",
+            "Exodus 16:9"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 16:2",
+      "bibleText": "And the whole congregation of the children of Israel murmured against Moses and Aaron in the wilderness:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 15:24",
+        "Numbers 14:2",
+        "1 Corinthians 10:10",
+        "Psalm 106:25"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“And the whole congregation … murmured against Moses and Aaron.” The verb is the same one that will echo through the wilderness years, and here it is spoken in the third week of freedom, only a few weeks after the song at the sea. The Hebrew construction suggests a grumbling that spreads outward; the people mutter among themselves, and the muttering becomes a chorus aimed at the two leaders. “The whole” is emphatic. Nobody is exempted from the charge, and Moses does not stand apart from the nation as a flawless judge; he is the target and will soon be the mediator.\n\nNotice where the complaint lands. It is addressed to Moses and Aaron, but verses 7-8 will say it is actually directed against the LORD. The leaders are the visible face of a deliverance that the people have stopped trusting. This is how unbelief often works: it picks the nearest human being rather than the God it truly doubts. Because Moses and Aaron cannot be blamed for the sea or the cloud, the grumbling rests on a fiction.\n\nThe earlier episode at Marah (15:24) had the same shape, with a complaint over water answered by a sweetened pool. That test came with a promise tied to obedience (15:26). Now the pattern returns with a larger need and a larger provision, and the question from Marah, whether Israel will listen to the voice of the LORD, is about to be asked in a form that touches every day of the week.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיִּלּוֹנוּ (wayyillonu) — and they murmured",
+          "explanation": "The verb lun, in this stem, means to grumble or complain in a muttering way, not to speak in open petition. It marks a stance of grievance toward God’s leading. Israel’s repeated murmuring gives the wilderness narrative its pattern, and Paul later warns Christians not to follow it.",
+          "scriptureReferences": [
+            "Exodus 15:24",
+            "Numbers 14:2",
+            "1 Corinthians 10:10"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 16:3",
+      "bibleText": "And the children of Israel said unto them, Would to God we had died by the hand of the LORD in the land of Egypt, when we sat by the flesh pots, and when we did eat bread to the full; for ye have brought us forth into this wilderness, to kill this whole assembly with hunger.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 2:23",
+        "Numbers 11:4",
+        "Psalm 78:18",
+        "Matthew 6:11"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The complaint turns the past upside down. “Would to God we had died by the hand of the LORD in the land of Egypt.” In Egypt these same people had cried out under the whip, and God had heard their groaning (2:23-24). Now they wish for death at the hands of the God who rescued them, and they recall Egypt as a place of feasting. The picture is selective in the extreme. They remember “the flesh pots” and “bread to the full,” but the bricks, the quotas, and the drowned infants do not make the list. Hunger has rewritten the memory.\n\nThe accusation ends with a cruel charge: “ye have brought us forth into this wilderness, to kill this whole assembly with hunger.” They imagine that Moses planned a slow execution, that the cloud, the sea, and the plagues were a trap. There is no real logic here. A leader who wanted them dead could have left them under Pharaoh. The people are not reasoning; they are afraid, and fear makes God’s purposes look like malice.\n\nYet a true observation about human need sits inside the complaint. The crowd is hungry, and hunger is real. God will not rebuke the empty stomachs; he will feed them. What he will address is the heart that reads present want as proof of past failure. A later Israelite psalm looks back and says the people “tempted God” by demanding food for their appetite (Psalm 78:18). The line between asking God for bread, as Jesus teaches (Matthew 6:11), and accusing him for lacking it, is the line between faith and murmuring.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "סִיר הַבָּשָׂר (sir habbasar) — pot of the flesh",
+          "explanation": "The phrase names large cooking pots in which meat was boiled. Israel’s memory of Egypt shrinks to the kitchen. Numbers 11:5 shows the same longing for Egyptian food, and Moses reminds the people in Deuteronomy 8 that the manna was meant to teach that humans live by every word from the mouth of the LORD.",
+          "scriptureReferences": [
+            "Numbers 11:5",
+            "Deuteronomy 8:3"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 16:4",
+      "bibleText": "Then said the LORD unto Moses, Behold, I will rain bread from heaven for you; and the people shall go out and gather a certain rate every day, that I may prove them, whether they will walk in my law, or no.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Psalm 78:24",
+        "John 6:31",
+        "Deuteronomy 8:16",
+        "Matthew 6:11"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "God’s answer comes without anger. “Behold, I will rain bread from heaven for you.” Where the people had spoken of killing, God speaks of provision, and he uses the verb for rain, the same sort of gift as the winter showers that fed Canaan. The food will not be earned, hunted, or bought; it will fall. Psalm 78:24-25 later calls it “the corn of heaven” and “angels’ food,” and Jesus will cite this very gift as the background to his claim to be the true bread from heaven (John 6:31-35). Nothing about Israel’s conduct had earned it. Patience of this kind shows that God was dealing with minds still shaped by slavery, and that he meant to train them step by step instead of discarding them at the first failure.\n\nThe provision comes with conditions that are really a school. The people are to “gather a certain rate every day,” a day’s portion for a day. That order trains trust: no stockpile, no storehouse, only the morning gift. It also trains habit, because the gift melts in the sun and must be collected early, so that idleness is not rewarded even in a land of free bread. Jesus built a request on the same pattern, “give us this day our daily bread” (Matthew 6:11).\n\nThen comes the stated purpose: “that I may prove them, whether they will walk in my law, or no.” The word translated “law” is torah, meaning instruction. In this verse it covers at least the directions about gathering, keeping, and the sixth day, yet it is God’s own direction, and in verse 28 he calls the same body of requirements “my commandments and my laws.” It appears here well ahead of the thunder and the tablets of chapter 20. God already has instruction for his people, and the manna is the first classroom in which it is tested.\n\nThe test is practical and daily. Will they follow his word about gathering, about keeping overnight, and, as verse 5 begins to show, about the sixth and the seventh day? Obedience is not a distant matter awaiting Sinai. It is already the measure of whether they trust the One who feeds them, and the seventh day will prove to be the sharpest part of the examination.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "תּוֹרָתִי (torati) — my law",
+          "explanation": "Torah means instruction or teaching, and it is used here of a body of divine direction that already exists before the covenant is made at Sinai. The manna tests whether Israel will walk in it. Marah’s statute and ordinance (15:25) and the Genesis record of Abraham keeping God’s commandments (26:5) show that the idea was not new.",
+          "scriptureReferences": [
+            "Exodus 15:25",
+            "Genesis 26:5"
+          ]
+        },
+        {
+          "term": "אֲנַסֶּנּוּ (anasseno) — I will prove him",
+          "explanation": "The verb nasah means to test in order to show what is in a person, as metal is assayed. It is not an attempt to trip anyone. Deuteronomy 8:2 explains that the wilderness proving was to reveal what was in Israel’s heart, and James uses a related thought for trials that mature faith.",
+          "scriptureReferences": [
+            "Deuteronomy 8:2",
+            "James 1:12"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 16:5",
+      "bibleText": "And it shall come to pass, that on the sixth day they shall prepare that which they bring in; and it shall be twice as much as they gather daily.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 1:31",
+        "Exodus 16:22",
+        "Exodus 16:29",
+        "Exodus 5:5"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "A single sentence introduces the weekly rhythm. “On the sixth day they shall prepare that which they bring in; and it shall be twice as much as they gather daily.” Nothing is said yet about a day of rest, and the reader who comes to the text without the later verses might not see where this is heading. Yet the language carries a hint, for “the sixth day” is the phrase that closes the creation week (Genesis 1:31), and a seventh day to follow is the obvious partner. The test is being set quietly, and the instruction comes to Moses before the people know what it means.\n\nLook at how the provision works. On six days the manna comes in a daily measure. On the sixth the amount doubles, either in what falls or in what the people are told to bring home. The point is that God supplies enough for a day of rest in advance, so that the seventh need not be a day of hunger. Rest is not left to the nerve of those who dare to trust a closed pantry. The Lord underwrites it, and he does so in a weekly pattern that cannot be mistaken for chance.\n\nBecause the double portion falls on a fixed day of the week, Israel is in effect handed a calendar by God’s own hand. A people who had lost track of days in slavery, working seven days a week under taskmasters, are given the pattern by which time is to be counted. The sixth day prepares; the seventh waits. Verses 22-30 will show how this was received.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וְהֵכִינוּ (wehekhinu) — and they shall prepare",
+          "explanation": "The verb kun in this stem means to set in order or make ready. Preparing on the sixth day for a day of rest appears again in the New Testament, where the day before the sabbath is called the preparation (Mark 15:42). The word shows the weekly sabbath already shaped the rhythm of the week.",
+          "scriptureReferences": [
+            "Mark 15:42",
+            "Luke 23:54"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 16:6",
+      "bibleText": "And Moses and Aaron said unto all the children of Israel, At even, then ye shall know that the LORD hath brought you out from the land of Egypt:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 12:51",
+        "Exodus 6:7",
+        "Genesis 1:5",
+        "Deuteronomy 8:14"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses and Aaron answer the murmuring with a promise stated in terms the people will be able to check. “At even, then ye shall know that the LORD hath brought you out from the land of Egypt.” The leaders had been accused of bringing the people out (verse 3), and they turn the charge aside by pointing to the real agent. They did not bring Israel out of Egypt; the LORD did, and the evening will show it. Their authority is a delegated one, and they refuse to take either the credit or the blame.\n\nThe mention of evening anticipates the quail in verse 13, and the morning promised in verse 7 anticipates the manna. The Hebrew day began at sundown, so evening and morning here describe the first full day of a new regimen. God will answer with two provisions, flesh and bread, one at the close of the day and the other at its beginning, and the order matches the phrase “the evening and the morning” in the creation account (Genesis 1:5).\n\nWhat matters theologically is the sort of knowledge they will gain. Israel had seen the plagues and the sea, yet one hungry afternoon undid the memory. So God plans another demonstration. Faith in him is not built once and left; it needs to be renewed by fresh experience of his faithfulness. The leaders also keep the order straight: first they will know who delivered them, and then they will see his glory. Knowing the Deliverer comes before beholding his majesty, which is how the gospel proceeds too.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וִידַעְתֶּם (wideatem) — then you will know",
+          "explanation": "The verb yada, to know, is a favorite of the exodus story. God acts so that Egypt will know that he is the LORD (7:5), and so that Israel will know it too (6:7). Here the knowledge is experiential, built from what the people will see and taste, not from an abstract claim.",
+          "scriptureReferences": [
+            "Exodus 7:5",
+            "Exodus 6:7"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 16:7",
+      "bibleText": "And in the morning, then ye shall see the glory of the LORD; for that he heareth your murmurings against the LORD: and what are we, that ye murmur against us?",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 14:13",
+        "Exodus 2:24",
+        "Numbers 12:3",
+        "Numbers 16:11"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“In the morning, then ye shall see the glory of the LORD.” The leaders speak of two things Israel will perceive: the evening’s knowledge and the morning’s glory. “Glory” here is kavod, a word of weight and radiance, and it will be fulfilled in verse 10 when the glory appears in the cloud, and again in the dew-covered morning when the manna lies on the ground. The glory is both the visible blaze and the visible generosity. God’s presence shows itself in bread.\n\nThe reason is given plainly: “for that he heareth your murmurings against the LORD.” The Hebrew word for hearing returns again and again in this passage, and it works in two directions. God had heard Israel’s groaning in slavery and acted for them (2:24). He now hears their grumbling in freedom, and he acts for them again. The same ears that attend to a cry of pain attend to a complaint of ingratitude. That is a sobering fact, because it means the murmuring was never hidden. It is also a kindness, because it means God’s response is based on knowledge of the whole matter.\n\nThen comes Moses’ humble question: “what are we, that ye murmur against us?” It is a rhetorical deflection, but not a defensive one. Moses and Aaron are nothing but instruments. Their role in the exodus has been that of servants carrying out a command (Numbers 12:3 describes Moses as very meek). To murmur against them is to aim at the wrong target, and Moses gently corrects the aim so that the people will see who is truly being addressed.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "כְּבוֹד־יְהוָה (kevod-YHWH) — glory of the LORD",
+          "explanation": "Kavod comes from a root meaning heavy or weighty, and in this setting it names the radiant manifestation of God’s presence. It appears here before the tabernacle exists, in the cloud over the camp, and later fills the tent (40:34). The glory is God’s weighty reality made seen.",
+          "scriptureReferences": [
+            "Exodus 24:16",
+            "Exodus 40:34"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 16:8",
+      "bibleText": "And Moses said, This shall be, when the LORD shall give you in the evening flesh to eat, and in the morning bread to the full; for that the LORD heareth your murmurings which ye murmur against him: and what are we? your murmurings are not against us, but against the LORD.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Luke 10:16",
+        "1 Samuel 8:7",
+        "Numbers 21:5",
+        "Psalm 78:19"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses repeats and sharpens what he said in verse 7. “In the evening flesh to eat, and in the morning bread to the full” anticipates the two gifts that will shape the day, and the unusual phrase “to the full” echoes the people’s own complaint about the pots of Egypt (verse 3). They had said they ate bread to the full there; God will give them bread to the full here. He answers the grievance in its own words.\n\nThe statement is spoken in the presence of the entire people, and Moses lays it out as a prophecy that can be checked. “This shall be” signals that nothing about it is uncertain. This is a leader’s way of staking his credibility on what God has revealed to him, and it invites the people to measure his words against what happens by the next sunrise. They will not have long to wait.\n\nThe closing line states the truth that has been implied from the start: “your murmurings are not against us, but against the LORD.” A complaint against God’s servants who are doing God’s bidding passes through them and lands on God. Jesus taught the same principle when he told his messengers that whoever rejected them rejected him (Luke 10:16). A person who dismisses the messenger of a message is dismissing its sender.\n\nIt would be easy to hear a harshness in this, but it is the opposite. Moses is clearing the ground so that the people can see that the problem is not a bad leader but a mistrusted God, and God is about to prove himself worthy of trust.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "תְּלֻנֹּתֵיכֶם (telunnotekhem) — your murmurings",
+          "explanation": "The noun comes from the same verb as the murmuring in verse 2 and is confined to the wilderness stories. Its repeated use in verses 7-12 makes it the keyword of the scene. Numbers 14:27 shows it still describing a generation that would not trust.",
+          "scriptureReferences": [
+            "Numbers 14:27",
+            "Exodus 16:12"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 16:9",
+      "bibleText": "And Moses spake unto Aaron, Say unto all the congregation of the children of Israel, Come near before the LORD: for he hath heard your murmurings.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Leviticus 9:5",
+        "Numbers 16:16",
+        "Hebrews 4:16",
+        "Psalm 95:2"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses now turns to Aaron with a direct command: “Say unto all the congregation … Come near before the LORD.” The verb is the one used for approaching a sacred place or person. Up to this point the people have been addressing Moses with accusations; now they are told to turn their faces toward God. Aaron is the speaker, which anticipates his later role as the people’s priest. Before the tabernacle stands, the pattern of access is already forming: the people approach, and a mediator speaks.\n\n“Before the LORD” does not mean a building, because none exists yet. It means in the presence of the cloud that has been guiding them. The command assumes that God is near enough to be approached, which is itself a rebuke to the idea that the wilderness is a godless place. A people who feel abandoned are told to come close to One who is present.\n\nThe ground for the summons is repeated: “for he hath heard your murmurings.” The word “heard” sits at the head of this section and works like a gentle hammer. It is not meant as a threat. A guilty conscience hears it as threat, but the context shows it is the preface to feeding. Hearing is the opening of a gift, and the people are told to gather so they can receive it as a body, not as scattered individuals.\n\nThe scene has a quiet parallel in Hebrews 4:16, where believers are invited to come with confidence to the throne of grace to find help in time of need. Israel’s murmuring was hardly confident, yet the invitation to come near was still extended.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "קִרְבוּ (qirevu) — come near",
+          "explanation": "The verb qarav means to draw close, and in priestly texts it is the word for bringing an offering to the altar. Using it here makes the people’s approach a quasi-worship act: their murmuring must be set down before the One it was really addressed to. Leviticus 9:5 shows the congregation drawing near in the same way.",
+          "scriptureReferences": [
+            "Leviticus 9:5",
+            "Numbers 16:9"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 16:10",
+      "bibleText": "And it came to pass, as Aaron spake unto the whole congregation of the children of Israel, that they looked toward the wilderness, and, behold, the glory of the LORD appeared in the cloud.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 24:16",
+        "Exodus 40:34",
+        "Numbers 14:10",
+        "John 1:14"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "While Aaron is still speaking, the people look toward the wilderness, and the glory appears. The phrase “they looked toward the wilderness” is striking, since up to now the wilderness has been what they complained about. They are turned, perhaps by Aaron’s words, toward the empty desert and see what they had never expected there: “the glory of the LORD appeared in the cloud.” The cloud that had been a guide now becomes a display. What they had seen as a column of travel suddenly opens to show the radiance of God.\n\nThe timing deserves notice. The glory does not appear after the people repent; it appears while the call to approach is still being delivered. God responds to the summons, not to a completed change of heart. That should not be read as approval of the murmuring, but as God’s readiness to meet people at the point of a turned face. The glory comes to those who are looking, even in the wrong frame of mind.\n\nIn the same wilderness, the glory will later fill the tabernacle (40:34-35) and settle on the mountain (24:16-17). Here it comes without any building, as if to teach that the God of the exodus is present wherever his people are. Centuries later, John would write that the Word became flesh “and we beheld his glory” (John 1:14), using the vocabulary of tabernacling. The glory that confronted the grumbling camp appears again in a human body, and this time it is full of grace and truth.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וְהִנֵּה (wehinneh) — and behold",
+          "explanation": "Hinneh draws the reader into the viewpoint of the people. It invites us to look with them at the moment the glory breaks through the cloud. Biblical narrative uses it at points of surprise, and its presence here makes the appearing a sudden contrast with the people’s sense of being forsaken.",
+          "scriptureReferences": [
+            "Genesis 15:17",
+            "Numbers 12:10"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 16:11",
+      "bibleText": "And the LORD spake unto Moses, saying,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 6:10",
+        "Exodus 14:1",
+        "Numbers 12:6",
+        "Psalm 33:9"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The verse is brief: “And the LORD spake unto Moses, saying.” It is a hinge. The glory has appeared, the people are silent, and God now speaks to Moses, giving the content of his response. After the heat of the murmuring and the sudden light of the glory, the narrator allows a pause, and the pause shows that the reply is not a flash of temper.\n\nEvery provision in Exodus is an act of speech first. Creation came by God’s word, and so does this feeding. The manna will not fall by natural accident; it falls because God has said it will. Moses is not the source of the answer, only its recipient and carrier, which keeps the focus where verse 8 placed it, on the LORD to whom the murmurings were really directed.\n\nThe words also close the first movement of the chapter. Everything before them is human speech, accusation and answer; everything after them is divine speech, promise and provision. The changeover is marked only by this plain formula, yet it turns the story from the people’s complaint to God’s generosity.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "לֵאמֹר (lemor) — saying",
+          "explanation": "This infinitive often introduces speech that Moses is to pass on to others. Here it signals that the message is meant for the people, even though it is first heard by Moses alone. It reflects the pattern in which God speaks to Moses and Moses speaks to Israel, repeated throughout the Pentateuch.",
+          "scriptureReferences": [
+            "Exodus 6:10",
+            "Leviticus 1:1"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 16:12",
+      "bibleText": "I have heard the murmurings of the children of Israel: speak unto them, saying, At even ye shall eat flesh, and in the morning ye shall be filled with bread; and ye shall know that I am the LORD your God.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 6:7",
+        "Exodus 20:2",
+        "Numbers 11:31",
+        "Psalm 103:14"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "God now states his own verdict on the murmuring: “I have heard the murmurings of the children of Israel.” What follows is not a punishment but a promise. “At even ye shall eat flesh, and in the morning ye shall be filled with bread.” The two gifts match what Moses announced, and the words “filled with bread” use the same verb of satisfaction as the people’s complaint about hunger. God has listened to the specific grievance and will meet it.\n\nThe purpose clause is the heart of the verse: “and ye shall know that I am the LORD your God.” This repeats the knowledge promised in verse 6 and ties it to the covenant name, the name revealed in 3:14-15 and unfolded in 6:2-8. The feeding is a demonstration of who God is. A people who had begun to think of him as a predator are to know him as a provider. The covenant formula “I am the LORD your God” will open the Ten Commandments (20:2), and the sequence is telling: he proves himself in the wilderness before he gives the law at the mountain.\n\nThere is also a note of patience. The murmuring was a rebellion, and God could justly have answered in judgment, as he later does in Numbers 11 and 14. Here, early in the journey, he answers with a gift. The same God who disciplines also bears with weakness, as Psalm 103:13-14 says: he knows our frame and remembers that we are dust.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "תִּשְׂבְּעוּ־לָחֶם (tisbe‘u-lahem) — you shall be filled with bread",
+          "explanation": "The verb sava means to be satisfied, and Scripture often uses it of God’s generous provision. It answers the complaint about hunger directly. Psalm 105:40 recalls that God satisfied Israel with the bread of heaven, and Jesus later fed a multitude so that they were filled (John 6:12).",
+          "scriptureReferences": [
+            "Psalm 105:40",
+            "John 6:12"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 16:13",
+      "bibleText": "And it came to pass, that at even the quails came up, and covered the camp: and in the morning the dew lay round about the host.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 11:31",
+        "Psalm 105:40",
+        "Psalm 78:27",
+        "Exodus 16:8"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The promise is kept to the hour. “At even the quails came up, and covered the camp.” Migrating quail cross the Sinai peninsula in large numbers in spring, flying low and exhausted after crossing the sea from Africa, and they can be caught by hand. The date, the second month, fits this seasonal flight. What is striking is not the species, which Israel would have known, but the timing and the quantity. The birds arrive exactly when God said and blanket the whole camp. A natural event has been placed in service of a promise, and the promise makes it a miracle of providence.\n\nThe morning brings a second provision: “the dew lay round about the host.” Dew is a normal feature of desert dawns where the night air is cool, and it is the carrier here for something stranger that verse 14 will describe. Israel wakes to a camp ringed with moisture, and beneath the moisture lies the new food.\n\nNotice the order. God did not wait for Israel to praise him before feeding them. The meat came while the complaint was still fresh. Later, in Numbers 11, a similar gift of quail comes wrapped in judgment, because the people demanded it out of craving. Here it arrives without such a warning, because the need was real and the complaint came from fear rather than lust. The same bird can be a mercy or a rebuke depending on the heart that receives it.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הַשְּׂלָו (hassalaw) — the quail",
+          "explanation": "The word selav names a small migratory game bird. The Hebrew uses the definite article, as if the quail were already a known visitor of the region. Psalm 105:40 sings of God asking for it and bringing it, and Numbers 11:31 describes a wind driving the birds in from the sea.",
+          "scriptureReferences": [
+            "Psalm 105:40",
+            "Numbers 11:31"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 16:14",
+      "bibleText": "And when the dew that lay was gone up, behold, upon the face of the wilderness there lay a small round thing, as small as the hoar frost on the ground.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Psalm 78:24",
+        "Psalm 105:40",
+        "Isaiah 51:3",
+        "Numbers 11:7"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "When the dew evaporates, a “small round thing” remains, “as small as the hoar frost on the ground.” The writer struggles to describe it, because there is no word for something that has never been seen. The Hebrew term for the flakes is rare and means fine or scale-like. The likeness to frost conveys its delicacy and whiteness, and also the way it seems to cover the ground in a thin even layer. It looks like something that should vanish with the sun, but it can be gathered and baked.\n\nThe scene has a shape of its own. First the dew, then the frost-like layer beneath it, and the whole wilderness lying under a fine white covering. After weeks of looking at bare sand and rock, the people see the ground itself transformed. The desert has been made a table. What had been an enemy of life becomes the source of it, a reversal that Isaiah would later promise for the age of restoration, when the wilderness would become like Eden (Isaiah 51:3).\n\nGod’s gifts can come in unfamiliar forms. Israel had asked for the pots of Egypt, and he sent something with no resemblance to them. Believers often ask for provision in the shape they already know, and God answers in a shape that must be learned. The next verse records the people’s puzzlement, and that puzzlement is part of the lesson.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מְחֻסְפָּס (mekhuspas) — a flaky or scaly thing",
+          "explanation": "This word occurs only here in the Hebrew Bible, so its precise sense must be drawn from the context and the comparison to frost. It evokes a fine, flake-like texture. Numbers 11:7 supplies other details, comparing the manna to coriander seed and to bdellium, both of which suggest small pale grains.",
+          "scriptureReferences": [
+            "Numbers 11:7",
+            "Exodus 16:31"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 16:15",
+      "bibleText": "And when the children of Israel saw it, they said one to another, It is manna: for they wist not what it was. And Moses said unto them, This is the bread which the LORD hath given you to eat.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 8:3",
+        "Nehemiah 9:15",
+        "John 6:32",
+        "1 Corinthians 10:3"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Israel’s first reaction is a question: “It is manna.” The Hebrew behind this is man hu, which most naturally means “What is it?” The ordinary word for “what” is mah, but man is an older form of the same particle, and the narrator’s explanation, “for they wist not what it was,” settles the sense. The name arose out of bewilderment. A people who had been murmuring now ask a question, and the question becomes the label for the daily gift that sustains them for forty years. The name is a record of their ignorance, and a mark of God’s kindness, since he gave them something that required no previous knowledge to receive.\n\nMoses answers the question with a statement: “This is the bread which the LORD hath given you to eat.” The word given is important. Manna could not be earned or produced, and Moses’ identification of its source rules out every other explanation. Later he tells the people that God fed them with a food “which thou knewest not, neither did thy fathers know,” in order to teach them that people live by every word out of God’s mouth (Deuteronomy 8:3).\n\nSome have tried to explain the manna as the sweet droppings of insects that feed on desert tamarisk trees. That substance does exist in Sinai, and it is a reminder that God often works through the materials of his own world. Yet it appears for only a few weeks in early summer, in small amounts, it keeps for days, and it cannot be baked. The manna of Exodus came all year, for a whole nation, for four decades, spoiled overnight on ordinary days, doubled on the sixth, vanished on the seventh, and stopped the morning after Israel ate the grain of Canaan (Joshua 5:12). No natural account meets all of those marks, and an insect that keeps the sabbath has yet to be found.\n\nJesus took up exactly this point in the synagogue at Capernaum. The crowd cited the manna as proof of Moses’ greatness, and he replied that it was the Father who gave the bread, and that the true bread had now come down (John 6:32-33). In every case the gift points back to the Giver.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מָן הוּא (man hu) — what is it? / it is manna",
+          "explanation": "The two Hebrew words can be read as a question, “What is it?”, using an older form of the interrogative, or as a statement, “It is manna.” The narrator’s explanation, that they did not know what it was, favors the question. Verse 31 shows the question hardening into a proper name for the food.",
+          "scriptureReferences": [
+            "Exodus 16:31",
+            "Numbers 11:6"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 16:16",
+      "bibleText": "This is the thing which the LORD hath commanded, Gather of it every man according to his eating, an omer for every man, according to the number of your persons; take ye every man for them which are in his tents.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 12:4",
+        "Exodus 16:36",
+        "Proverbs 30:8",
+        "Acts 4:34"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“This is the thing which the LORD hath commanded.” The sentence comes like a rule for a household. God is not content to give; he regulates the giving so that the gift forms a people. An omer for each person is the daily ration, a measure of roughly two litres of dry goods, and each head of a household is to take “for them which are in his tents.” Every tent has its own count, and no one is excluded because they cannot gather for themselves. The strong gather for the weak, the parent for the child, and the young for the old.\n\nThe instruction looks at first like a mere measurement, but it carries moral weight. In a hungry camp, those who could gather more might hoard, and those who could gather less would go without. A fixed ration for each person reverses the economics of scarcity. It also leaves no room for either pride or shame: everyone eats the same, and everyone eats from a gift.\n\nThe phrase “according to the number of your persons” places the household at the center. Provision is shared inside homes, and it is the head of the household who answers for it. This echoes the Passover, when a lamb was taken “according to the number of the souls” (12:4). Both events teach that God’s redemption and God’s provision are meant to reach every member of a family.\n\nThe command also carries an implicit promise. If the omer is the measure, then the supply will match it, and no one will be shortchanged. The next verses will show that this is exactly how it works.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "עֹמֶר (omer) — an omer",
+          "explanation": "The omer was a dry measure, defined in verse 36 as a tenth of an ephah, perhaps about two litres. The word can also mean a sheaf of grain, as in the firstfruits offering of Leviticus 23:10. Here it fixes a daily measure for each person and keeps the story concrete and fair.",
+          "scriptureReferences": [
+            "Exodus 16:36",
+            "Leviticus 23:10"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 16:17",
+      "bibleText": "And the children of Israel did so, and gathered, some more, some less.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 16:18",
+        "2 Corinthians 8:15",
+        "Acts 2:45",
+        "Exodus 24:7"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“And the children of Israel did so.” After a month of murmuring, the people obey. They go out and gather, and the narrator notes the unequal result: “some more, some less.” Some are quick and strong, some are slow, and the baskets differ. That variation sets up the miracle of verse 18.\n\nPaul quotes the passage in 2 Corinthians 8:15 to urge generosity between churches, so that abundance in one place meets lack in another. The manna becomes a picture of a fellowship in which no one has too much and no one too little, and the first step toward it is the humble act of going out each morning to receive what God has given.\n\nCooperation inside the household appears here in an early form. Verse 16 had told each head of a tent to gather for those in it, so the quick supply what the slow lack, and the result is measured only at the end of the day, when everyone’s need has been met.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הַמַּרְבֶּה וְהַמַּמְעִיט (hammarbeh wehammam‘it) — the one gathering more and the one gathering less",
+          "explanation": "The two participles in verse 17 and the parallel pair in verse 18 stress the contrast between abundant and scant gathering. Paul uses the Greek translation of this phrase in 2 Corinthians 8:15, applying it to the relief of poorer believers, so that what one has is shared with another.",
+          "scriptureReferences": [
+            "Exodus 16:18",
+            "2 Corinthians 8:15"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 16:18",
+      "bibleText": "And when they did mete it with an omer, he that gathered much had nothing over, and he that gathered little had no lack; they gathered every man according to his eating.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "2 Corinthians 8:15",
+        "Acts 4:34",
+        "Philippians 4:19",
+        "Proverbs 30:8"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“When they did mete it with an omer, he that gathered much had nothing over, and he that gathered little had no lack.” The miracle is hidden in the measuring bowl. Every household brought home what it had gathered, and every household found exactly what it needed. No one could leave a surplus, and no one could fall short. God was not only creating the food; he was adjusting the quantity at the moment of use so that the outcome matched the need.\n\nThe effect on the community is plain. In a society where the strong can enrich themselves at the weak’s expense, here the result of a day’s effort is leveled by God. It was not a command to share, though sharing would follow; it was an arrangement in which no one could take advantage. The gathering of greater skill produced no greater reward, and the gathering of lesser strength produced no loss. Each person ate “according to his eating.”\n\nPaul draws on this verse in 2 Corinthians 8:13-15, where he asks the wealthy Corinthian church to supply the need of the poor in Jerusalem “that there may be equality.” He cites Exodus 16:18 as a principle: God’s economy aims at enough for everyone. The same arrangement is reflected in the early church’s sharing, where “neither was there any among them that lacked” (Acts 4:34).\n\nThe lesson reaches the individual as well as the group. The omer measures need, not appetite, and Israel is taught to ask of God for what a day requires. That training is the first step in learning to say, “give us this day our daily bread.”",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וְלֹא הֶעְדִּיף (welo he‘dif) — he had no excess",
+          "explanation": "The verb adaf means to be left over or to have an excess. Its negation here is the miracle in a word: no household finished the measuring with more than it needed. Paul’s Greek quotation in 2 Corinthians 8:15 uses a close equivalent when he cites the passage in support of equality of provision.",
+          "scriptureReferences": [
+            "2 Corinthians 8:15",
+            "Exodus 16:23"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 16:19",
+      "bibleText": "And Moses said, Let no man leave of it till the morning.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Matthew 6:11",
+        "Matthew 6:25",
+        "Luke 12:24",
+        "Proverbs 30:8"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“Let no man leave of it till the morning.” The instruction is as short as a prohibition can be, and its purpose is to teach daily dependence. A household that has leftover manna has, in effect, a reserve, and a reserve is a form of independence. By forbidding overnight storage on six days of the week, God keeps Israel looking to him each morning. Nothing is taken from them; they simply cannot make themselves secure by their own planning.\n\nThe commandment fits the whole shape of the test announced in verse 4. A people who had come from a system of storehouses and quotas, building store cities for Pharaoh (1:11), now learn a different economy. In Egypt, bread was something that rulers stored and dispensed. In the wilderness, bread is something that God sends fresh. The difference is more than logistics; it is a lesson in where life comes from.\n\nJesus took the same principle into his teaching on worry. “Take no thought for your life, what ye shall eat,” he said, and pointed to birds that neither sow nor reap, yet are fed by the heavenly Father (Matthew 6:25-26). The one who says “give us this day our daily bread” has accepted the manna rule, that tomorrow’s bread is tomorrow’s gift.\n\nVerse 19 is also the first test in the chapter that can be failed, and it is simple enough that no one can say it was unclear. Moses speaks directly, and what follows depends on whether the people will heed.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "עַד־בֹּקֶר (ad-boqer) — until morning",
+          "explanation": "The phrase sets a limit of one night on the keeping of manna. Because the Hebrew day began at evening, the morning marked a new day and a new supply. Exodus 12:10 uses the same expression for the Passover lamb, which also could not be left over until morning, linking both gifts to a single day’s provision.",
+          "scriptureReferences": [
+            "Exodus 12:10",
+            "Exodus 23:18"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 16:20",
+      "bibleText": "Notwithstanding they hearkened not unto Moses; but some of them left of it until the morning, and it bred worms, and stank: and Moses was wroth with them.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Luke 12:16",
+        "Exodus 32:19",
+        "Numbers 20:10",
+        "Proverbs 21:20"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“Notwithstanding they hearkened not unto Moses.” After a verse of clear instruction comes a verse of plain disobedience, and the narrator does not soften it. “Some of them left of it until the morning, and it bred worms, and stank.” The manna that fed them when gathered according to God’s word turned to rot when hoarded against it. The same grain, the same hands, and the same hunger gave opposite results, and the only difference was obedience.\n\nThe decay is a picture of what disobedience does. A stockpile made in distrust becomes a source of corruption, and what was meant for nourishment becomes a stench. Jesus tells of a rich man whose barns were full and whose soul was demanded that night (Luke 12:16-21). Treasure laid up without regard for God does not last. The manna never needed a lecture to prove the point; it rotted.\n\n“Moses was wroth with them.” The anger is real and is not criticized by the narrator. Moses has just heard God speak, delivered the command faithfully, and watched it disregarded within hours. His wrath is a mirror of the grief of God, who was patient with the murmuring and now sees the first test failed. Moses is not above failing himself, as Numbers 20 will show, but here his anger is justified, because the people have despised God’s word through its mediator.\n\nThe people turn out to be a mixture. “Some of them” kept the manna overnight, not all. Obedience and disobedience live side by side in the same camp, and the story of the chapter will keep asking which way the congregation as a whole will go.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיִּרֻם תּוֹלָעִים (wayyarum tola‘im) — it bred worms",
+          "explanation": "The verb ruam occurs only here, and it describes a swarming or teeming of worms. The noun tola‘ is the ordinary word for worm or maggot, found also in Isaiah 14:11 for the fate of the proud. The decay is thorough and visible, so that no one can doubt the consequence of disobeying.",
+          "scriptureReferences": [
+            "Isaiah 14:11",
+            "Job 25:6"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 16:21",
+      "bibleText": "And they gathered it every morning, every man according to his eating: and when the sun waxed hot, it melted.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Isaiah 55:6",
+        "Proverbs 8:17",
+        "Psalm 63:1",
+        "Lamentations 3:22"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“And they gathered it every morning, every man according to his eating: and when the sun waxed hot, it melted.” This sentence closes the account of ordinary days. Each morning the people rose early, because the manna had to be collected before the heat turned it to liquid. The sun brought both the day’s work and the day’s deadline.\n\nA gift that melts cannot be gathered later, and so it cannot be postponed. “Seek ye the LORD while he may be found” (Isaiah 55:6) expresses the same urgency, and the proverb that those who seek God early find him (Proverbs 8:17) is acted out in bread. The weekday routine is also drawn evenly on purpose, so that the exception coming next, a day that breaks the pattern, will stand out clearly.\n\nPsalm 78:23-25 summarizes the whole routine as heaven’s doors opened and food rained down, and the early rising it required keeps the people from treating that wonder as a right.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וְנָמָס (wenamas) — and it melted",
+          "explanation": "The verb masas means to melt or dissolve, and it is used of hearts melting in fear (Joshua 2:11) as well as of substances that cannot hold their form. Here the sun makes the manna vanish, so whatever was not gathered by morning was gone, which reinforced the need for early rising.",
+          "scriptureReferences": [
+            "Joshua 2:11",
+            "Psalm 68:2"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 16:22",
+      "bibleText": "And it came to pass, that on the sixth day they gathered twice as much bread, two omers for one man: and all the rulers of the congregation came and told Moses.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 2:2",
+        "Exodus 5:5",
+        "Exodus 16:5",
+        "Exodus 20:11"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“On the sixth day they gathered twice as much bread, two omers for one man.” This is the first verse of the passage that shows the Sabbath at work, and it matters that the double portion comes before any commandment at Sinai. Without having been told to expect a new thing, the people find that the sixth day yields twice the usual amount, and the leaders of the congregation come to Moses to report it. The “rulers” are puzzled, not defiant. They have counted the omers and the numbers do not fit the rule that each should gather one.\n\nTheir question shows that the Sabbath was not yet a fully practiced custom among them. After generations of slavery, where Pharaoh had denied them rest (5:5), the weekly sabbath had been neglected, even though the Creator’s institution of the seventh day (Genesis 2:2-3) had been known to the patriarchs. What the manna does is reintroduce it by direct experience. God is restoring the weekly rhythm to a people who had been deprived of it, and doing so in a way that forces them to see.\n\nMoses had already been told in verse 5 to expect the double amount, and the people had obeyed the instruction as far as it went. Nothing had yet been said about how the surplus would be kept or that none would fall the next day. Their obedience to the first step is what brings the next step into view, and the leaders’ question draws out the rest of God’s plan. No one is rebuked here. The double portion is described as an observed fact first, with the explanation supplied after, as with the manna itself, which was named by wonder before it was named by command.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "נְשִׂיאֵי הָעֵדָה (nesi’ei ha‘edah) — rulers of the congregation",
+          "explanation": "The nasi is a chief or prince, often the head of a tribe. These tribal leaders served as intermediaries who brought matters to Moses before Sinai and are mentioned again in Numbers 7. Their coming to report shows an ordered community, in which the people’s concerns passed through trusted heads.",
+          "scriptureReferences": [
+            "Numbers 7:2",
+            "Exodus 34:31"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 16:23",
+      "bibleText": "And he said unto them, This is that which the LORD hath said, To morrow is the rest of the holy sabbath unto the LORD: bake that which ye will bake to day, and seethe that ye will seethe; and that which remaineth over lay up for you to be kept until the morning.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 2:3",
+        "Exodus 20:8",
+        "Exodus 31:15",
+        "Mark 2:27"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses answers: “This is that which the LORD hath said, To morrow is the rest of the holy sabbath unto the LORD.” Nothing in his tone suggests a new announcement. He speaks as though the sabbath were already familiar, and the wording is “rest” (shabbaton) and “holy sabbath,” a phrase that links the day to the Creator’s own rest in Genesis 2:2-3, where God blessed and sanctified the seventh day. The sabbath is therefore not first given here, and certainly not first given at Sinai. It is an institution from the beginning, being recalled to a people who had lost the practice.\n\nTwo small details support this. Verse 5 spoke of “the sixth day,” a phrase that had occurred only once before, at the close of creation week (Genesis 1:31), so the weekly count is assumed from the start. And among the days of the week, only the seventh has a name; the others are simply counted. A day that carries its own name before any law is given was evidently known. The Hebrew here reads “a sabbath,” while verse 29 and the fourth commandment read “the sabbath,” and the two forms describe the day from two sides: how it differs from the six working days, and what it commemorates in the Creator’s rest.\n\nThis is the earliest narrative in Exodus where the seventh day is kept by Israel, and it stands about a month before the thunder of Sinai. The commandment of Exodus 20:8 begins with the word “Remember,” and the manna has already given the people something to remember. The Ten Commandments will not bring a new day but will write down, in stone, a day that Israel has been living for weeks. The Sabbath comes before the law at Sinai; the law at Sinai confirms it. Nothing in the account shifts the day to another point in the week. It is the seventh day that is holy, the same day whether the manna falls or not.\n\nMoses gives practical directions: bake and boil what is needed on the sixth day, and store the surplus overnight. The leftovers that spoiled on other days will keep on this one. The principle is that work which can be done beforehand should not be left for the holy hours, and the day is honored by the preparation made for it. Jesus later healed on the sabbath and defended it as a day made for the good of people (Mark 2:27), but he never set it aside.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "שַׁבָּתוֹן שַׁבַּת־קֹדֶשׁ (shabbaton shabbat-qodesh) — a rest, a holy sabbath",
+          "explanation": "Shabbaton intensifies shabbat, marking a day of complete cessation. The pairing with qodesh, holiness, shows the day belongs to the LORD by his own declaration. The same combination is used for the weekly rest in Exodus 31:15 and 35:2, and the Sabbath’s link to creation is explicit in Exodus 20:11.",
+          "scriptureReferences": [
+            "Exodus 31:15",
+            "Exodus 35:2"
+          ]
+        },
+        {
+          "term": "מָחָר (machar) — tomorrow",
+          "explanation": "The adverb places the sabbath in the immediate future, as something Moses can announce for the next day. It shows that the instruction came from God before the double portion was reported, as verse 5 implies. The exact date is fixed by the week, and not by a human calendar.",
+          "scriptureReferences": [
+            "Exodus 8:10",
+            "Exodus 9:5"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 16:24",
+      "bibleText": "And they laid it up till the morning, as Moses bade: and it did not stink, neither was there any worm therein.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 16:20",
+        "Exodus 16:35",
+        "Deuteronomy 29:5",
+        "Nehemiah 9:21"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“And they laid it up till the morning, as Moses bade: and it did not stink, neither was there any worm therein.” After the failure of verse 20, this verse records obedience. The manna kept overnight stays sweet, the reverse of what the people had seen before. God marks the day by suspending the rule that applied to the other six.\n\n“Stink” and “worm” return from verse 20, this time negated. The same substance, the same storage, and the same night, but a different outcome, because the command differed. On six days saving was disobedience and brought decay; on the sixth saving was obedience and brought preservation. For forty years this weekly wonder trained Israel to make the sixth day a day of preparation, and the seventh a day of true rest.\n\nThe contrast also settles the question the leaders raised in verse 22. Their worry was how to keep the extra omer, and the answer is given in the experience itself: obedience to the command, however odd it sounded, is what the surplus needed in order to last.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיַּנִּיחוּ (wayyannihu) — and they laid it up",
+          "explanation": "The verb nuach means to rest, to set down, and to leave in peace. It is related to the noun for rest, and the wordplay is natural: the manna is allowed to rest overnight on the day before the sabbath. The same root appears in Exodus 20:11, where God rested on the seventh day.",
+          "scriptureReferences": [
+            "Exodus 20:11",
+            "Exodus 23:12"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 16:25",
+      "bibleText": "And Moses said, Eat that to day; for to day is a sabbath unto the LORD: to day ye shall not find it in the field.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 31:17",
+        "Hebrews 4:3",
+        "Isaiah 58:13",
+        "Mark 2:27"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“Eat that to day; for to day is a sabbath unto the LORD: to day ye shall not find it in the field.” Moses speaks on the morning of the seventh day, and the sabbath is named again, twice, as the reason for what is to happen. The people eat what was kept, and nothing is waiting outside the tents. The word “to day” appears three times in one sentence, and the insistence makes the day feel immediate and set apart.\n\nTwo things are going on. First, the provision of the sabbath is complete in advance, so that no one has to work to eat. Rest is not a luxury that only the well-stocked can afford; God has loaded the sixth day so that the seventh may truly be free. Second, the field is empty. The same wilderness that gave a daily gift on six mornings gives none on the seventh. God himself keeps the sabbath by withholding the manna, and so the day teaches that rest is not a human achievement but a divine pattern in which his people share.\n\nBecause the manna had always been connected with God’s word, the sabbath morning is a day on which Israel eats by promise alone. They look at an empty field and eat what yesterday’s obedience provided. That pattern anticipates the New Testament’s picture of entering God’s rest by faith (Hebrews 4:3), in which believers cease from their own works and rest in what God has already finished.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "שַׁבָּת לַיהוָה (shabbat laYHWH) — a sabbath to the LORD",
+          "explanation": "The phrase marks the day as belonging to God, not simply as a day off. Exodus 20:10 repeats it as the seventh day is a sabbath to the LORD your God, and Exodus 31:15 gives the weekly rest the same ownership. The day’s holiness comes from whose it is.",
+          "scriptureReferences": [
+            "Exodus 20:10",
+            "Exodus 31:15"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 16:26",
+      "bibleText": "Six days ye shall gather it; but on the seventh day, which is the sabbath, in it there shall be none.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 2:2",
+        "Exodus 20:9",
+        "Exodus 34:21",
+        "Luke 23:56"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“Six days ye shall gather it; but on the seventh day, which is the sabbath, in it there shall be none.” The sentence sets out the week in two halves, and the shape is that of the fourth commandment, which will command six days of labor and a seventh of rest (20:9-10). Here the pattern is announced before the law is spoken at Sinai. Israel already knows that the week has six work days and one that is different, and that the seventh is called “the sabbath” as a known name.\n\nThe Hebrew of this clause carries the definite article, so it reads “the sabbath,” the institution itself and not just a day of idleness. The Creator’s rest in Genesis 2:2-3 had given the day its character, and the fourth commandment will later say that God blessed “the sabbath day” because he rested on the seventh. The manna story does not say that Moses invented the sabbath or that God was establishing it for the first time. It treats it as an arrangement that the people should recognize, and rests it on the nature of the seventh day itself.\n\nThe first half of the sentence deserves equal notice. The six days are as much God’s provision as the seventh: they are given for gathering, working, and providing, and the fourth commandment will say the same. Work is not a curse laid on the week to be endured until the day of rest. Labor and rest are both parts of the pattern God ordained, and each is rightly placed only when the other is kept. The seventh day is also not left as mere idleness; elsewhere the weekly sabbath is a holy convocation (Leviticus 23:3), a day set apart for the LORD.\n\nThe promise “there shall be none” has the force of a divine guarantee. Anyone who goes to the field will find nothing, and so the day will demonstrate by evidence what Moses has taught by word. The weekly cycle, announced here without apology or explanation, is rooted in creation and not in the Sinai covenant.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הַשְּׁבִיעִי (hashshevi‘i) — the seventh",
+          "explanation": "The ordinal sheva, seven, gives its name to the seventh day, and the word for sabbath, shabbat, sounds close to it. The seventh day is the one the Creator set apart in Genesis 2:2-3, so the text’s reference to it here points back to that origin. Exodus 20:10 repeats the term when the commandment is written.",
+          "scriptureReferences": [
+            "Genesis 2:2",
+            "Exodus 20:10"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 16:27",
+      "bibleText": "And it came to pass, that there went out some of the people on the seventh day for to gather, and they found none.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 16:5",
+        "Numbers 15:32",
+        "Nehemiah 13:15",
+        "Jeremiah 17:21"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“There went out some of the people on the seventh day for to gather, and they found none.” After the clear instruction and the clear sign, some Israelites go out anyway. The text gives no reason; it is enough that they went. Perhaps they doubted the promise, or perhaps habit and appetite overruled what they had heard. The result is immediate: “they found none.” Moses had said there would be none, and there was none.\n\nThe verse is brief, but it shows a truth that the whole chapter has been building. A person can be told the truth and still test it. The empty field is not a punishment so much as a proof, and the people who search it prove by their hunting that God’s word was true. Their effort is wasted, not because they were forbidden to look, but because there was nothing to find. The day belongs to the LORD, and the earth responds to its Maker.\n\nWhat is also notable is that the failure is the failure of “some,” not all. The leaders had come with careful questions, many had stored the manna, and the congregation as a whole had obeyed. But some tested the day, and their conduct leads directly to God’s reproach in the next verse. The law that was spoken before Sinai had already been broken before Sinai, which shows how soon a people forgets, and how much they will need the law written in stone.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "לִלְקֹט (liloqet) — to gather",
+          "explanation": "The verb laqat means to gather or glean, the work of picking up what has been provided in the field, as Ruth gleaned barley (Ruth 2:2). Here it names the exact activity forbidden on the seventh day. The ban is directed at the weekly food-gathering, which was the ordinary work of the camp.",
+          "scriptureReferences": [
+            "Ruth 2:2",
+            "Exodus 16:26"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 16:28",
+      "bibleText": "And the LORD said unto Moses, How long refuse ye to keep my commandments and my laws?",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 26:5",
+        "Numbers 14:11",
+        "Psalm 119:21",
+        "Jeremiah 7:25"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“And the LORD said unto Moses, How long refuse ye to keep my commandments and my laws?” The rebuke is addressed to Moses but speaks to the whole people, even though only some went out to gather. The verb “refuse” is plural, so God treats the failure as the nation’s, with its disobedient individuals in view. The question, “How long?”, is one of God’s grieved asking, and it will return when the people refuse to enter Canaan (Numbers 14:11). It suggests that the people had broken the day more than once, and had known it was wrong.\n\nThe vocabulary is telling: “my commandments and my laws.” These are the words later used for the Ten Commandments and their related statutes, and here they appear before Sinai. God speaks as though his commandments and laws are already in place. The people are not accused of ignorance of a code they have never received; they are accused of refusing to keep what has been plainly stated. That alone shows that the commandments, including the sabbath, existed before they were engraved on stone tables. The tablets would confirm what had been spoken since creation.\n\nAbraham “kept my charge, my commandments, my statutes, and my laws” (Genesis 26:5), which uses the same terms. The patriarch’s obedience and Israel’s refusal stand on opposite sides of the same line. The commandments are not a Sinai invention, but an expression of God’s character that his people were meant to live by from the start.\n\nThere is a sharper edge too. Only once before had a similar question been put in Exodus, when Moses asked Pharaoh how long he would refuse to humble himself (10:3). To hear the same verb applied to Israel is a warning that grumbling and defiance can make a redeemed people resemble the Egypt they left.\n\nYet “How long” is not the language of one ready to destroy, but of one who has borne a pattern and asks for change. Instead of punishing, God goes on in verse 29 to reason with them. Mercy and demand are joined, as they are in the gospel.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מִצְוֺתַי וְתוֹרֹתָי (mitzvotai wetorotai) — my commandments and my laws",
+          "explanation": "Mitzvah means a command given with authority, and torah means instruction. Together they cover God’s whole will for his people. Genesis 26:5 uses the same words of Abraham’s obedience, which shows that the terms were already part of the covenant vocabulary and were not coined at Sinai.",
+          "scriptureReferences": [
+            "Genesis 26:5",
+            "Deuteronomy 11:1"
+          ]
+        },
+        {
+          "term": "מֵאַנְתֶּם (me’antem) — you refuse",
+          "explanation": "The verb ma’en means to refuse, and it describes a stubborn unwillingness, not a lapse. God also uses it of Pharaoh refusing to let Israel go (10:3). Here the same verb is turned on Israel, a sign that disobedience is serious wherever it is found.",
+          "scriptureReferences": [
+            "Exodus 10:3",
+            "Numbers 20:21"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 16:29",
+      "bibleText": "See, for that the LORD hath given you the sabbath, therefore he giveth you on the sixth day the bread of two days; abide ye every man in his place, let no man go out of his place on the seventh day.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Mark 2:27",
+        "Genesis 2:3",
+        "Ezekiel 20:12",
+        "Deuteronomy 5:14"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“See, for that the LORD hath given you the sabbath.” The word “given” is the key. The sabbath is a gift, not a burden. God did not take the day from Israel’s week; he gave it. The Hebrew order puts “See” at the head, an urgent call to look at the evidence of the sixth-day double portion as proof that the gift is real. The sabbath is a present from the Creator to those he has redeemed.\n\n“Therefore he giveth you on the sixth day the bread of two days.” The weekly miracle is God’s own provision for the sabbath. He does not ask for rest and then leave the people to find the means; he supplies in advance. In this the sabbath is like the whole gospel, which commands what it first enables. The people have only to receive.\n\nThe practical instruction follows: “abide ye every man in his place, let no man go out of his place on the seventh day.” Israel’s tents were the place of rest. The command does not forbid ordinary movement within the camp, but it rules out the labor of the field, which the gathering of manna stood for. The seventh day is to be spent at home, resting and receiving.\n\nJesus’ words in Mark 2:27, that the sabbath was made for man, echo this verse. It is a day made for the blessing of people, given as a gift. And because it was given at creation, as Genesis 2:3 shows, and renewed here before the law came to Sinai, the sabbath belongs to the whole human family and to the whole story of redemption.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "נָתַן (natan) — he has given",
+          "explanation": "The verb natan is the ordinary word for giving, and its use of the sabbath is notable: God presents the day as a gift, and not as a requirement laid on a reluctant people. Ezekiel 20:12 repeats the idea, saying God gave Israel his sabbaths as a sign between them, a gift that marked the relationship.",
+          "scriptureReferences": [
+            "Ezekiel 20:12",
+            "Exodus 16:15"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 16:30",
+      "bibleText": "So the people rested on the seventh day.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 2:2",
+        "Exodus 20:8",
+        "Luke 4:16",
+        "Isaiah 66:23"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“So the people rested on the seventh day.” The sentence is short and almost bare, and it closes the sabbath narrative with the simplest possible statement of obedience. After the double portion, the explanation, the failure, and the rebuke, the congregation rests. The Hebrew verb, vayyishbetu, is the verb from which the word sabbath comes, so the narrator in effect says that the people sabbathed. The very word of the seventh day becomes the verb of their conduct.\n\nThe verse completes a movement that began in verse 4. There God said he would test whether Israel would walk in his law, and the test turned on the sixth and seventh days. Here the test is answered. The people who murmured and hoarded and went looking in the field now do what God asked, and the sabbath is kept. This is the first recorded keeping of the sabbath by the nation, and it comes before Sinai, before the tabernacle, and before the covenant was ratified.\n\nThat sequence matters for the whole of Scripture. God rested on the seventh day at creation (Genesis 2:2), Israel rested on it in the wilderness, and the fourth commandment would later tell them to remember it. Jesus kept it (Luke 4:16), and the disciples kept it after his death (Luke 23:56). The thread runs unbroken, and the manna week stands in the middle of it as a witness that the seventh day is the Creator’s day and has never been replaced.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיִּשְׁבְּתוּ (vayyishbetu) — and they rested",
+          "explanation": "The verb shavat means to cease, to stop working, and it gives the sabbath its name. It is used of God resting from creation (Genesis 2:2) and of Israel resting here. The identical root links the Creator’s rest, the wilderness observance, and the fourth commandment’s memorial of creation.",
+          "scriptureReferences": [
+            "Genesis 2:2",
+            "Exodus 23:12"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 16:31",
+      "bibleText": "And the house of Israel called the name thereof Manna: and it was like coriander seed, white; and the taste of it was like wafers made with honey.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 11:7",
+        "Psalm 119:103",
+        "Ezekiel 3:3",
+        "Psalm 78:25"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“And the house of Israel called the name thereof Manna.” The question of verse 15 has hardened into a name. What began as bewilderment is now the people’s word for the daily gift. The narrator then supplies a description for the reader: “like coriander seed, white; and the taste of it was like wafers made with honey.” Coriander seed is small, round and pale, and honey wafers are sweet and thin. The food was plain to look at and pleasant to eat. God gave nourishment and also something agreeable to the palate.\n\nThe note of sweetness stands against the opening complaint. The people had spoken of the flesh pots and imagined that the wilderness could offer only starvation. Now they eat a food that tastes of honey, and the contrast between their fear and God’s provision is gentle. Psalm 119:103 would later say of God’s words that they are sweeter than honey to the taste, and Ezekiel was given a scroll that was in his mouth as honey for sweetness (Ezekiel 3:3). The pairing of divine provision and sweetness is a recurring theme.\n\nNumbers 11:6-8 supplies the other side of the picture. After years of eating the same food, the people grew weary of it and called it light bread. The same manna that tasted like honey on the first morning was despised in time. This shows how quickly the gifts of God lose their wonder when received without gratitude.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "גַּד (gad) — coriander",
+          "explanation": "Gad is a small round seed, from a plant known in the ancient Near East as a spice and a flavoring. The comparison conveys the size and color of the manna and not its taste, which is said to be like honey cakes. Numbers 11:7 repeats the likeness to coriander seed in its own description of the manna.",
+          "scriptureReferences": [
+            "Numbers 11:7",
+            "Exodus 16:14"
+          ]
+        },
+        {
+          "term": "צַפִּיחִת בִּדְבָשׁ (tzappichit bedvash) — wafers with honey",
+          "explanation": "Tzappichit is a flat cake or wafer, and the phrase pictures a thin, sweet bread. Numbers 11:8 gives another taste, like cakes baked with oil. The two descriptions together show a food of delicate and varied flavor, adequate for years of daily eating.",
+          "scriptureReferences": [
+            "Numbers 11:8",
+            "Psalm 19:10"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 16:32",
+      "bibleText": "And Moses said, This is the thing which the LORD commandeth, Fill an omer of it to be kept for your generations; that they may see the bread wherewith I have fed you in the wilderness, when I brought you forth from the land of Egypt.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 12:26",
+        "Joshua 4:6",
+        "Deuteronomy 8:2",
+        "Psalm 78:4"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“Fill an omer of it to be kept for your generations; that they may see the bread wherewith I have fed you in the wilderness.” The command seems strange after the ban on keeping manna overnight. God now directs that one omer should be preserved for centuries. The exception shows how completely the ban was tied to the daily test; once the lesson is secured, the manna may be kept as a memorial, and it is not spoiled by being kept. Its decay on other days was a result of disobedience, and its preservation here is a result of command.\n\nThe purpose is stated plainly. Future generations “may see.” The memorial is a visual aid, a sample of the bread that fed a nation. Parents in Israel could point to it and tell the story of the wilderness and the Lord who had provided. The command resembles the commands to teach children the meaning of Passover (12:26-27) and to keep the stones at the Jordan (Joshua 4:6-7). God builds remembrance into the national life.\n\nThe key phrase is “when I brought you forth from the land of Egypt.” The manna is bound up with the exodus. It was not a stray kindness in the desert but part of the same deliverance. The God who broke Pharaoh’s power also fed the freed slaves. Redemption and provision come from the same hand, and the memorial keeps both before the eyes.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "לְמִשְׁמֶרֶת (lemishmeret) — to be kept",
+          "explanation": "Mishmeret means something kept under guard or in trust, and it often refers to a duty or charge. Applied to the omer of manna, it makes the jar a trusted possession of the people for later ages. The same word is used of the Passover keeping in 12:6, where the lamb was kept until the fourteenth day.",
+          "scriptureReferences": [
+            "Exodus 12:6",
+            "Numbers 17:10"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 16:33",
+      "bibleText": "And Moses said unto Aaron, Take a pot, and put an omer full of manna therein, and lay it up before the LORD, to be kept for your generations.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Hebrews 9:4",
+        "Revelation 2:17",
+        "Exodus 25:16",
+        "1 Kings 8:9"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“Take a pot, and put an omer full of manna therein, and lay it up before the LORD.” The command to Aaron gives the memorial a shape. A pot holds the omer, and the pot is placed “before the LORD,” in the place that will later be the sanctuary. At this point there is no tabernacle yet; the text anticipates it, as chapter 25 will describe the ark and the chamber in which the Testimony will rest. The narrator writes from a later vantage point, telling the reader that the jar would be housed with the most sacred things.\n\nHebrews 9:4 says that the golden pot that had manna was in the ark’s tent with the rod of Aaron and the tables of the covenant. The three objects remind Israel of divine provision, divine appointment of priesthood, and divine law. Manna stands first among them, as if bread were part of the covenant record. The God of the law is also the God who feeds.\n\nThe word for “pot” is a unique one, found only here, and the Greek Old Testament calls it a golden jar. Whatever its material, its function is clear. It makes a daily mercy into a perpetual witness. Later generations would not need to wonder whether the wilderness story was true, because a sample of the bread lay in the holiest place, kept by the priest.\n\nJesus applies the image in the letter to Pergamum, promising “hidden manna” to the one who overcomes (Revelation 2:17). The memorial in the holy place becomes a promise of the spiritual food reserved for those who endure.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "צִנְצֶנֶת (tzintzenet) — a jar",
+          "explanation": "This noun occurs only here in the Hebrew Bible. The Greek translation renders it a golden jar, which is how Hebrews 9:4 describes the vessel that held the manna. Its rarity underlines that the container was a special vessel prepared for a unique contents.",
+          "scriptureReferences": [
+            "Hebrews 9:4",
+            "Exodus 16:34"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 16:34",
+      "bibleText": "As the LORD commanded Moses, so Aaron laid it up before the Testimony, to be kept.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 25:16",
+        "Exodus 40:20",
+        "Numbers 17:10",
+        "Hebrews 9:4"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“As the LORD commanded Moses, so Aaron laid it up before the Testimony, to be kept.” The narrator reports Aaron’s obedience with the formula that appears often in Exodus: as the LORD commanded, so it was done. The formula is the narrator’s way of saying that the commandment was fulfilled to the letter. What is unusual is that the jar is placed “before the Testimony,” a term that points to the tables of the law. The phrase is often connected with the ark, in which the tables were deposited (25:16), and it shows that the writer has the finished sanctuary in view.\n\nThe Testimony is the Ten Commandments, the law that God wrote with his own finger. Placing the manna before it joins two things in memory: the law given at the mountain and the bread given in the wilderness. The people who kept the sabbath by the manna test would soon stand before the tables that commanded it. The memorial of provision lies beside the record of obedience, each completing the meaning of the other.\n\nThe wording reflects the time of writing. Moses is recording these events with later events in mind, and the naming of the Testimony anticipates the instructions for the sanctuary. Such a note does not undermine the story. It shows how the narrative looks forward, so that the gift of the manna points not only to a past deliverance but to the worship that the nation will soon be given.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הָעֵדֻת (ha‘edut) — the Testimony",
+          "explanation": "Edut means witness or testimony, and in the sanctuary texts it names the two tables of the law, which witnessed to the covenant and to the people’s duty. The ark that held them is the ark of the Testimony (25:22). The word makes the law a standing witness before the LORD.",
+          "scriptureReferences": [
+            "Exodus 25:22",
+            "Exodus 31:18"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 16:35",
+      "bibleText": "And the children of Israel did eat manna forty years, until they came to a land inhabited; they did eat manna, until they came unto the borders of the land of Canaan.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 5:12",
+        "Deuteronomy 8:2",
+        "Nehemiah 9:21",
+        "Hebrews 11:16"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“And the children of Israel did eat manna forty years, until they came to a land inhabited.” The chapter ends with a summary that stretches far past the events of the story. The manna was no short-term emergency measure. It fed the nation for four decades, through every stage of the wilderness journey, until the day it stopped. Joshua 5:12 records the day: the manna ceased the morning after they ate the produce of Canaan. God supplied exactly what was needed for exactly as long as it was needed.\n\nFor forty years, therefore, the weekly pattern held. Six days of gathering, a double portion on the sixth, a rest on the seventh. A whole generation grew up with the sabbath marked by a miracle, and this fits the way the chapter has presented it, as a continuing sign. The seventh day was not a custom Israel might choose; it was built into the physical experience of every household each week.\n\nThe repeated phrase “until they came” gives the verse a sense of journey. The wilderness is not the destination, and the manna is not the final gift. It carries the people from slavery to inheritance, from dependence in the desert to the fullness of the land. In the same way, the gifts of grace sustain the believer on the way to a better country, the heavenly one that Hebrews 11:16 describes.\n\nThe two clauses near the end almost repeat each other, “a land inhabited” and “the borders of the land of Canaan.” The doubling reinforces the promise: the end is real, and God will bring his people to it.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אַרְבָּעִים שָׁנָה (arba‘im shanah) — forty years",
+          "explanation": "Forty years marks the span of the wilderness generation, as in Numbers 14:33-34, where each year corresponds to a day the spies spent in the land. The number represents a full period of testing and training, and Deuteronomy 8:2-4 interprets it as a time when God humbled and fed his people.",
+          "scriptureReferences": [
+            "Numbers 14:33",
+            "Deuteronomy 8:4"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 16:36",
+      "bibleText": "Now an omer is the tenth part of an ephah.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Leviticus 5:11",
+        "Numbers 28:5",
+        "Ezekiel 45:11",
+        "Exodus 16:16"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“Now an omer is the tenth part of an ephah.” The chapter closes with a short remark that explains the measure to a later reader. The omer, the unit used throughout the story, was apparently falling out of use, and the narrator gives the equivalent in the better-known ephah, which was a standard dry measure for grain.\n\nThe tenth of an ephah appears elsewhere as the measure of fine flour in the grain offering (Leviticus 5:11) and in the daily offering (Numbers 28:5). Manna and offering share a measure, a quiet link between the food God gave and the worship his people would bring. In both a small, defined portion is received or presented as sufficient, which is how God’s economy works.\n\nThe plain tone of the note is worth keeping in mind. A chapter that has dealt with grumbling, glory, miracle, and the Sabbath ends with arithmetic, as though to say that these wonders happened at a particular measure, on particular mornings, to a particular household of real people.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "עִשָּׂרוֹן (issaron) — a tenth part",
+          "explanation": "Issaron is a fraction, one tenth, applied to the ephah to define the omer. It is the same measure used for the flour of offerings in the tabernacle service, as in Leviticus 14:10. The notice thus ties the daily food to the sanctuary’s later measures.",
+          "scriptureReferences": [
+            "Leviticus 14:10",
+            "Numbers 15:4"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    }
+  ],
+  "symbols": [],
+  "charts": [],
+  "images": [],
+  "crossReferences": [
+    "Genesis 2:2",
+    "Deuteronomy 8:3",
+    "Psalm 78:24",
+    "John 6:35",
+    "Hebrews 9:4",
+    "Revelation 2:17"
+  ],
+  "relatedConnections": [
+    {
+      "sourceText": "Exodus 16:4-5",
+      "relatedText": "Matthew 6:11",
+      "sources": []
+    },
+    {
+      "sourceText": "Exodus 16:15",
+      "relatedText": "John 6:32",
+      "sources": []
+    },
+    {
+      "sourceText": "Exodus 16:23",
+      "relatedText": "Genesis 2:3",
+      "sources": []
+    }
+  ],
+  "teachingNotes": {
+    "openingQuestion": "What do we do with hunger, whether for bread or for security, when God seems to have led us into a dry place?",
+    "mainPoint": "God answers a murmuring people with daily bread and tests their trust through a weekly rhythm that reveals the seventh-day Sabbath was already known and kept before the law was given at Sinai.",
+    "keyVerses": [
+      "Exodus 16:4",
+      "Exodus 16:15",
+      "Exodus 16:23",
+      "Exodus 16:29"
+    ],
+    "importantTerms": [
+      "murmur",
+      "manna",
+      "omer",
+      "the glory of the LORD",
+      "sabbath",
+      "Testimony"
+    ],
+    "discussionQuestions": [
+      "Why do the people remember Egypt as a place of plenty, and what does that show about how fear shapes memory?",
+      "What does the rule against keeping manna overnight teach about trusting God for tomorrow?",
+      "How do verses 22-30 show that the Sabbath was known before the Ten Commandments were spoken at Sinai?",
+      "What does it mean that the Sabbath is called a gift in verse 29, and how does that change our view of it?",
+      "How does Jesus use the manna in John 6, and what does he claim about himself?"
+    ],
+    "commonMisunderstandings": [
+      "The Sabbath did not begin at Sinai; verses 22-30 show Israel being brought back to a day set apart at creation, a month before the commandments were spoken.",
+      "The manna is not a natural product of desert plants; its timing, quantity, double portion, and silence on the seventh day mark it as a miracle.",
+      "God’s patience in verses 4-12 is not approval of the murmuring; later wilderness stories show that persistent complaint met judgment.",
+      "The command about the omer is not an argument for forced equality of income; it shows God’s provision meeting need, which Paul applies to voluntary generosity."
+    ],
+    "emphasis": "Hold the chapter together as a test of trust. Show how murmuring, hoarding, and gathering on the seventh day all arise from the same doubt, and how the Sabbath, as a gift God loads in advance, answers that doubt. Point out that the law of God is already in force in verse 4 and verse 28.",
+    "closingAppeal": "The God who rained bread on a grumbling camp has sent the true Bread from heaven. Receive him each day, rest in what he has finished, and keep the day he blessed at creation as a sign of that trust."
+  },
+  "evangelisticNotes": {
+    "mainDoctrinalTheme": "God provides for undeserving people, and the weekly Sabbath rests on his creation and care; Christ is the true bread from heaven who satisfies the hunger of the soul.",
+    "keyBibleTexts": [
+      "Exodus 16:4",
+      "John 6:35",
+      "Genesis 2:3",
+      "Matthew 4:4"
+    ],
+    "flow": [
+      "A hungry people doubted the God who had freed them and accused his servants of leading them to death.",
+      "God answered with bread from heaven, given daily as a gift and not as a wage.",
+      "He tested whether they would trust and obey, and the sixth and seventh days made the test visible each week.",
+      "The seventh day was already known from creation, and the manna confirmed it before Sinai.",
+      "Christ is the living bread; whoever comes to him is fed, and rests in his finished work."
+    ],
+    "simpleIllustrations": [
+      "A parent who lays out tomorrow’s lunch the night before a busy morning is like God loading the sixth day so that the seventh can be free.",
+      "A bank balance can be saved or spent, but a daily gift of food must be received fresh each morning, as manna was.",
+      "A sealed letter delivered before its writer arrives shows that what is announced at Sinai was already in the world."
+    ],
+    "appealQuestion": "Will you come to Christ, the bread from heaven, and rest in the Creator’s gift of the seventh day?",
+    "cautions": [
+      "Do not present the Sabbath as a way to earn God’s favour; the chapter shows it as a gift he supplies in advance.",
+      "Do not mock the murmuring Israelites as if the reader were free from the same fear of want.",
+      "Do not argue from the verses alone; place them with Genesis 2 and Exodus 20 so the Sabbath’s origin and meaning are clear."
+    ],
+    "sources": []
+  },
+  "reflectionQuestions": [
+    "When have I interpreted a time of need as proof that God had failed me?",
+    "What do I try to store up so that I will not need to trust him tomorrow?",
+    "How do I receive the seventh day, as a gift that God has prepared, or as a rule I carry out?",
+    "Where have I tested God’s word by going out to look for what he said would not be there?",
+    "How am I feeding on Christ, the bread from heaven, each day?"
+  ],
+  "sources": []
+}

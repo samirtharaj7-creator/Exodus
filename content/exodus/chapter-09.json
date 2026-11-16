@@ -1,0 +1,1995 @@
+{
+  "chapterNumber": 9,
+  "title": "Murrain, Boils, and Hail",
+  "summary": "God strikes Egypt’s livestock, then its bodies, then its fields, sparing Israel, warning the fearful, and exposing Pharaoh’s shallow confession and hardened heart.",
+  "historicalContext": "The contest of chapters 7-11 now moves into its second and third rounds. Egypt depended on its herds for farming, transport, food, and war, and several of its deities were pictured as bulls, cows, or rams, so a disease that emptied the pastures struck at both wealth and worship. Furnaces fired the bricks Israel had been forced to make (1:14; 5:7-19), and Egypt’s priests and healers were looked to as guardians of the body, yet boils settle even on the magicians. Rain is scarce in the Nile valley, especially in the south, so a violent storm of hail, lightning, and thunder lay far outside common experience. The note about flax in bloom and barley in the ear places the hail in late winter, some weeks before the Passover month that Israel would call Abib (13:4). Pharaoh, honoured as the son of the sun god and keeper of cosmic order, is shown to rule nothing in the sky above him.",
+  "literaryContext": "Chapter 9 completes the second cycle of three plagues (8:20-9:12) and opens the third (9:13-10:29). The cycles share a pattern: the first plague of each is announced at dawn by the river or before Pharaoh, the second is announced at court, and the third comes without warning. Murrain and boils follow that design with brevity, while the hail receives the longest treatment of any plague so far, slowing down for a divine speech that explains the purpose of the whole series (9:14-16). Two developments mark a turning point. In verse 12 the narrator says for the first time that “the LORD hardened the heart of Pharaoh,” fulfilling 4:21 and 7:3 after Pharaoh had repeatedly hardened himself. And for the first time Egyptians are divided, some fearing the word of the LORD (9:20). Pharaoh’s confession in verse 27, followed by renewed defiance in verse 34, anticipates the pattern of chapter 10 and the final break of chapters 11-14.",
+  "themes": [
+    "The LORD who distinguishes His people",
+    "Judgment that climbs from property to persons",
+    "Hardening as the fruit of resisted light",
+    "God’s name declared through a proud king",
+    "Mercy offered in the midst of judgment",
+    "Confession without repentance"
+  ],
+  "outline": [
+    {
+      "range": "9:1-7",
+      "title": "The Fifth Plague: Murrain on the Herds",
+      "summary": "God announces a pestilence on Egypt’s livestock for the next day, keeps Israel’s cattle untouched, and Pharaoh confirms the difference yet stays unmoved."
+    },
+    {
+      "range": "9:8-12",
+      "title": "The Sixth Plague: Boils from the Furnace",
+      "summary": "Furnace ashes scattered before Pharaoh become boils on man and beast, the magicians cannot stand, and the LORD now hardens Pharaoh’s heart."
+    },
+    {
+      "range": "9:13-21",
+      "title": "Warning Before the Hail",
+      "summary": "God explains why He has spared Pharaoh, announces an unprecedented hailstorm, and in mercy tells Egypt to shelter; some officials obey and others ignore the word."
+    },
+    {
+      "range": "9:22-26",
+      "title": "The Seventh Plague: Hail and Fire",
+      "summary": "At Moses’ outstretched rod thunder, hail, and lightning devastate Egypt’s fields, people, and trees, while Goshen remains untouched."
+    },
+    {
+      "range": "9:27-35",
+      "title": "Pharaoh’s Confession and Relapse",
+      "summary": "Pharaoh confesses sin and promises release, Moses prays and the storm stops, and the king sins again by hardening his heart."
+    }
+  ],
+  "verses": [
+    {
+      "verse": "Exodus 9:1",
+      "bibleText": "Then the LORD said unto Moses, Go in unto Pharaoh, and tell him, Thus saith the LORD God of the Hebrews, Let my people go, that they may serve me.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 8:1",
+        "Exodus 5:1-2",
+        "Exodus 4:22-23",
+        "Romans 6:22"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The fifth plague begins with the same commission Moses has carried since chapter 5: “Go in unto Pharaoh.” No early morning meeting at the river is mentioned this time; Moses goes into the palace, as he did before the frogs (8:1). The message is familiar almost word for word, and the repetition itself is part of the point. God does not lower His demand as Pharaoh hardens. Each new plague arrives with the same simple condition, and each refusal makes Pharaoh more responsible for what follows.\n\n“Thus saith the LORD God of the Hebrews.” The title is pointed. To Egyptian ears the Hebrews were a despised labour force, and their God, Pharaoh supposed, was a minor patron of slaves (5:2). Yet this God speaks with the formula of a sovereign addressing a subject: “Thus saith.” The prophets later used the same messenger formula to declare the word of the King of Israel to kings and nations (Isaiah 37:21; Amos 1:3).\n\n“Let my people go, that they may serve me.” The demand has two halves, and both matter. Israel belongs to the LORD, not to Pharaoh, and the purpose of release is service, which in Exodus means worship and obedience. The same verb describes Israel’s forced labour for Egypt (1:13-14) and their service of God. The question running through the book is whom Israel will serve. Redemption does not free the people to serve themselves; it transfers them from a cruel master to their rightful Lord, who will soon give them His law at Sinai (20:2).\n\nThat pattern carries into the New Testament. Paul speaks of believers who were servants of sin and have become servants of righteousness and of God (Romans 6:17-22). The God who claimed Israel from Pharaoh claims those whom Christ has redeemed.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "שַׁלַּח אֶת־עַמִּי (shallach ’et-‘ammi) — let my people go",
+          "explanation": "Shallach is the intensive imperative of shalach, to send, and means to send away or release. Pharaoh’s refusals use the same verb, so the whole contest turns on whether he will “send” Israel. The possessive “my people” stands at the heart of the demand: Israel is the LORD’s firstborn son, not Pharaoh’s property.",
+          "scriptureReferences": [
+            "Exodus 4:22-23",
+            "Exodus 5:1",
+            "Exodus 7:16"
+          ]
+        },
+        {
+          "term": "וְיַעַבְדֻנִי (veya‘avduni) — that they may serve me",
+          "explanation": "From ‘avad, to work or serve. The verb describes slave labour in Egypt (1:13) and the worship of God in the wilderness. Exodus deliberately sets the two kinds of service side by side: Israel is freed from bondage to Pharaoh in order to serve the LORD freely.",
+          "scriptureReferences": [
+            "Exodus 1:13",
+            "Exodus 3:12",
+            "Joshua 24:15"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 9:2",
+      "bibleText": "For if thou refuse to let them go, and wilt hold them still,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 8:2",
+        "Exodus 10:3-4",
+        "Exodus 3:19-20"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“For if thou refuse to let them go, and wilt hold them still.” The warning is conditional. Pharaoh is not told that disaster is inevitable; he is told what will happen if he persists. This shape, a demand followed by an “if” and a consequence, runs through the announced plagues (8:2, 21; 10:4). It keeps the door of decision open until the last moment and makes the outcome rest on Pharaoh’s own response.\n\nThe word “still” matters. Pharaoh has already refused four times and twice broken promises he made under pressure (8:8, 15, 28, 32). God names what he is doing: holding on to people who are not his. The Hebrew verb for “hold” comes from the same root used throughout these chapters for the hardening of Pharaoh’s heart. His grip on Israel and the firmness of his heart are two sides of one stubbornness. The hand that will not release the slaves belongs to a heart that will not bend, and the narrative is about to show the LORD’s hand overpowering both (3:19-20).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מַחֲזִיק (machaziq) — wilt hold them still",
+          "explanation": "A participle of chazaq, to be strong or firm, in the causative stem: to seize, keep a strong grip on. The same root describes the firmness of Pharaoh’s heart in 7:13 and 9:35, and the LORD’s “strong hand” in 3:19 and 6:1. Pharaoh’s strong grip on Israel will be broken by a stronger hand.",
+          "scriptureReferences": [
+            "Exodus 3:19",
+            "Exodus 6:1",
+            "Exodus 7:13"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 9:3",
+      "bibleText": "Behold, the hand of the LORD is upon thy cattle which is in the field, upon the horses, upon the asses, upon the camels, upon the oxen, and upon the sheep: there shall be a very grievous murrain.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "1 Samuel 5:6",
+        "Exodus 8:19",
+        "Exodus 12:12",
+        "Psalm 78:48-50",
+        "Amos 4:10"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“Behold, the hand of the LORD is upon thy cattle which is in the field.” Until now the plagues had brought pollution, swarms, and misery; the flies had begun to ruin the land (8:24). Now the blow falls on Egypt’s wealth itself. The phrase “the hand of the LORD” is a vivid way of naming God’s direct action, and it often accompanies pestilence in Scripture, as when the Philistines suffered while holding the ark (1 Samuel 5:6, 9). The magicians had already confessed “the finger of God” (8:19); now the whole hand is laid on the herds.\n\nThe list is deliberate: horses, asses, camels, oxen, and sheep. Horses had become common in Egypt’s New Kingdom and were prized chiefly for chariots, the pride of Pharaoh’s army (14:9). Asses carried goods and people, camels were known though less common, and oxen ploughed the fields and threshed the grain. Sheep and goats supplied wool, meat, and milk. A disease in the pastures therefore threatened farming, trade, transport, and military strength at once. The animals also carried religious meaning. Egypt revered the Apis bull at Memphis, the cow-goddess Hathor, and the ram associated with Amun and Khnum. A pestilence striking cattle in the open field would have looked like a defeat of the sacred herds. The narrative itself names the gods of Egypt only at the last plague (12:12; Numbers 33:4), so a link between this blow and any one deity is a likely background rather than something the text presses. What it presses is that the hand laying waste Egypt’s herds is the LORD’s.\n\n“There shall be a very grievous murrain.” Murrain is an old English word for cattle disease. The Hebrew noun means pestilence, an epidemic that kills. Livestock diseases were not unknown in Egypt, yet this one is announced in advance, timed to the day, unusually severe, and selective in its victims (vv. 4-6). Those marks show that the LORD is acting, not chance. The qualification “which is in the field” also matters: the stroke falls on animals outdoors, which explains why Egyptian cattle are again mentioned in verses 19-21.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "דֶּבֶר (dever) — murrain",
+          "explanation": "The common Hebrew word for pestilence or plague, a deadly epidemic. Here it falls on animals; in verse 15 God says He could have struck the people with it. Elsewhere it often appears with sword and famine as one of the instruments of covenant judgment, and the psalmist names it among the dangers from which the LORD shields those who trust Him.",
+          "scriptureReferences": [
+            "Leviticus 26:25",
+            "Jeremiah 14:12",
+            "Psalm 91:3"
+          ]
+        },
+        {
+          "term": "יַד־יְהוָה (yad-YHWH) — the hand of the LORD",
+          "explanation": "A figure for God’s power in action. In this chapter the hand strikes in judgment; later Moses’ hands are spread in prayer to end the hail (9:29). The image ties the plagues to the promise that God would stretch out His hand and smite Egypt with wonders.",
+          "scriptureReferences": [
+            "Exodus 3:20",
+            "Exodus 7:4-5",
+            "Deuteronomy 4:34"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 9:4",
+      "bibleText": "And the LORD shall sever between the cattle of Israel and the cattle of Egypt: and there shall nothing die of all that is the children's of Israel.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 8:22-23",
+        "Exodus 11:7",
+        "Malachi 3:18",
+        "Psalm 91:7-10"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“And the LORD shall sever between the cattle of Israel and the cattle of Egypt.” This is the second plague in which God draws an explicit line between His people and their oppressors. In the plague of flies He set apart Goshen (8:22-23); now the line runs through the herds themselves. Israel’s animals grazed in the same country under the same sky, yet the disease would not cross the boundary God drew.\n\nThe verb “sever” means to set apart or make distinct, and it carries the idea of something marked out as wonderful. It reappears at the death of the firstborn, “that ye may know how that the LORD doth put a difference between the Egyptians and Israel” (11:7). The distinction is not based on Israel’s merit, for the people had been slow to listen (6:9). It rests on God’s covenant choice and His promise to the fathers.\n\n“There shall nothing die of all that is the children’s of Israel.” The promise is absolute, and verse 6 records its exact fulfilment. Such precision forms part of the evidence. A natural epidemic would not stop at an ethnic boundary. God’s word specified the result before it happened, so that Pharaoh could test it and know who was acting.\n\nThe principle of distinction runs through Scripture. Malachi speaks of a day when men will discern between the righteous and the wicked (Malachi 3:18), and Psalm 91 pictures the one who dwells under God’s shadow while plague walks in darkness. Such protection does not exempt God’s people from every hardship, yet it assures them that they are known, marked, and kept by Him in the hour of judgment.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וְהִפְלָה (vehiflah) — and shall sever",
+          "explanation": "From palah, to be distinct or set apart, here in the causative stem: to make a distinction. The root is close in form and sound to pala’, to be wonderful, and the two ideas meet in this narrative, for God’s separation of Israel is itself a marvel. Moses uses the same verb when he asks that Israel be distinguished by God’s presence.",
+          "scriptureReferences": [
+            "Exodus 8:22",
+            "Exodus 33:16",
+            "Psalm 4:3"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 9:5",
+      "bibleText": "And the LORD appointed a set time, saying, To morrow the LORD shall do this thing in the land.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 8:23",
+        "Exodus 9:18",
+        "2 Peter 3:9"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“And the LORD appointed a set time, saying, To morrow the LORD shall do this thing in the land.” As with the flies (8:23), the plague is scheduled. A fixed time strips away any explanation based on coincidence. If the herds sicken on the very day announced, after a warning delivered in the palace, Pharaoh cannot plausibly blame the season or the river.\n\nThe interval also served mercy. A day’s notice gave Egyptians who believed Moses time to bring their animals out of the open fields, since the pestilence would strike “cattle which is in the field” (v. 3). The same feature becomes explicit before the hail (vv. 19-21). God’s judgments in Exodus are not ambushes. They are announced, explained, and accompanied by opportunity to respond, reflecting the patience Peter describes when he says the Lord is not willing that any should perish (2 Peter 3:9).\n\nThe repetition of “the LORD” in the verse is emphatic: the LORD appointed, the LORD will do. No intermediary rod is mentioned for this plague, and no human action triggers it. The God whose name Pharaoh claimed not to know is setting the calendar in Pharaoh’s own land.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מוֹעֵד (mo‘ed) — a set time",
+          "explanation": "An appointed time or place, from ya‘ad, to appoint. The word later names Israel’s appointed feasts and the tent of meeting, where God met His people by appointment. Here the God who keeps appointments with His people also keeps one with Pharaoh, though in judgment.",
+          "scriptureReferences": [
+            "Genesis 18:14",
+            "Leviticus 23:2",
+            "Habakkuk 2:3"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 9:6",
+      "bibleText": "And the LORD did that thing on the morrow, and all the cattle of Egypt died: but of the cattle of the children of Israel died not one.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 9:19-21",
+        "Exodus 11:5",
+        "Exodus 12:38",
+        "Psalm 78:50-52"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“And the LORD did that thing on the morrow.” The narrator records fulfilment with the same words used in the promise, stressing exact correspondence between God’s word and God’s deed. The LORD said “to morrow,” and on the morrow it came.\n\n“And all the cattle of Egypt died.” The word “all” must be read in its context. Verse 3 limited the stroke to the animals “in the field,” and Egyptian livestock reappear in the plague of boils (v. 9), in the warning before the hail (vv. 19-21), and among the firstborn (11:5). Hebrew narrative regularly uses “all” for sweeping, overwhelming effect. Every herd in the open pastures was hit, and the loss was staggering; animals sheltered or kept apart survived to be counted later. Recognizing this usage protects the text from charges of contradiction and helps the reader feel the scale of the disaster as the first hearers would have.\n\n“But of the cattle of the children of Israel died not one.” The contrast is sharpened by the phrase “not one,” which Pharaoh’s messengers will echo in the next verse. The same God who could empty the fields of Egypt could keep every Israelite ox alive. In the psalms Israel remembered that He spared not their enemies from death but led His own people forth like sheep (Psalm 78:50-52). The loss of livestock struck at the means of life itself. Without oxen the fields could not be ploughed, and without herds there would be little milk, meat, or leather. The Egypt that had grown rich on Israel’s labour now saw its wealth die in the fields, while the slaves’ animals grazed untouched. Later Israel would leave Egypt with “very much cattle” (12:38), while Pharaoh’s kingdom was left impoverished.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מִקְנֶה (miqneh) — cattle",
+          "explanation": "From qanah, to acquire or possess, so the word means livestock as acquired property, a measure of wealth. It covers the whole range of domestic animals listed in verse 3. Abraham and Jacob were rich in miqneh, and Israel will leave Egypt with flocks and herds, while Egypt’s possessions are struck down.",
+          "scriptureReferences": [
+            "Genesis 13:2",
+            "Genesis 47:17",
+            "Exodus 10:26"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 9:7",
+      "bibleText": "And Pharaoh sent, and, behold, there was not one of the cattle of the Israelites dead. And the heart of Pharaoh was hardened, and he did not let the people go.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 8:32",
+        "Exodus 5:2",
+        "Luke 16:31",
+        "Romans 1:20-21"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“And Pharaoh sent, and, behold, there was not one of the cattle of the Israelites dead.” For the first time Pharaoh investigates. He sends officials to Goshen, perhaps hoping to find that Israel had suffered as well, which would let him dismiss the plague as a natural outbreak. The report confirms Moses’ word to the letter: “not one.” The narrator’s “behold” lets the reader stand beside the messengers and see what they saw.\n\nThe evidence changes nothing. “And the heart of Pharaoh was hardened, and he did not let the people go.” The statement is simple and chilling. A man who asks for proof and receives it, yet refuses to act on it, shows that his problem was never a lack of information. Pharaoh may have explained Israel’s escape by the healthier pastures of Goshen or by the shepherding skill of the Hebrews. Unbelief always finds reasons. Jesus described the same condition when He said that some will not be persuaded though one rose from the dead (Luke 16:31).\n\nIt is also worth noticing what Pharaoh does not do. In earlier plagues he summoned Moses and bargained for relief (8:8, 25). Here he makes no request and no promise. The loss fell largely on his subjects’ herds, and Pharaoh appears unmoved by suffering that did not touch him directly. A ruler who once said “Who is the LORD?” (5:2) now has the answer in front of him and turns away.\n\nThe hardening statement uses the verb meaning to be heavy, in a form that describes Pharaoh’s heart as being in a state of heaviness without naming who caused it. The narrator has already shown Pharaoh making his own heart heavy (8:15, 32). This is the fifth plague, and still no verse has said that God hardened him. That sequence is important for understanding what verse 12 is about to say. Pharaoh’s heart has been growing heavier by his own repeated choice, and each refusal made the next one easier.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיִּכְבַּד (vayyikbad) — was hardened",
+          "explanation": "From kavad, to be heavy. A heavy heart is one that has become dull and unresponsive, as heavy ears cannot hear and heavy eyes cannot see. The same root describes the “very grievous” pestilence in verse 3, so the heavy plague meets a heavy heart. Here the simple stem describes a condition; in 8:15 and 9:34 Pharaoh actively makes his heart heavy.",
+          "scriptureReferences": [
+            "Exodus 8:15",
+            "Isaiah 6:10",
+            "Zechariah 7:11"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 9:8",
+      "bibleText": "And the LORD said unto Moses and unto Aaron, Take to you handfuls of ashes of the furnace, and let Moses sprinkle it toward the heaven in the sight of Pharaoh.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 1:14",
+        "Exodus 5:7-8",
+        "Genesis 19:28",
+        "Exodus 8:16",
+        "Psalm 135:9"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The sixth plague comes with no warning to Pharaoh at all. After the repeated formula of earlier rounds (“Let my people go”), this blow is simply commanded to Moses and Aaron, and Pharaoh learns of it only by watching. This sixth plague closes the second round of three, and like the gnats that closed the first round (8:16-19), it needs no audience with the king beforehand.\n\nThe instruction is homely and pointed: “handfuls of ashes of the furnace.” The Hebrew word for furnace is the one used for a brick or lime kiln, and Exodus has already shown what fires of that kind meant for Israel. Their lives had been made bitter with “hard bondage, in morter, and in brick” (1:14). The soot that came from that forced labour is now to become the instrument of judgment. What Egypt used to crush the Hebrews is gathered by the Hebrew leaders and thrown into the air.\n\nThe rare Hebrew noun behind “ashes” is better understood as fine soot, the residue of the kiln, and the form of “handfuls” is dual, so each man gathers a full measure. Both are told to take it, but Moses alone is told to scatter it. He is to do it “toward the heaven in the sight of Pharaoh,” so that the king is a direct witness and cannot later say the affliction was a natural accident. Heaven is the direction of the act because heaven is where the true God reigns, in contrast to the sky deities of Egypt whom the court would invoke. The gesture is also a small acted prophecy: what goes up as ash will come down as a curse spread over the land. Nothing in the passage suggests any power in ash itself. The ashes are ordinary, as the rod and the dust were ordinary earlier. The command and the Lord who gives it carry all the force, and the simplicity of the means keeps attention on Him.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "כִּבְשָׁן (kivshan) — furnace",
+          "explanation": "This noun names a kiln or smelting oven, a place where bricks were baked or lime burned. It appears again in the smoking furnace seen from a distance over the ruined cities of the plain, when Abraham looked toward Sodom, and at Sinai, where the mountain smoked like a furnace. Here it ties the plague to the brick labour of Israel, so the ash comes out of the very place of their oppression.",
+          "scriptureReferences": [
+            "Genesis 19:28",
+            "Exodus 19:18"
+          ]
+        },
+        {
+          "term": "מְלֹא חָפְנֵיכֶם (melo chofneykhem) — the fullness of your two fists",
+          "explanation": "The phrase means as much as both hands can hold. A cognate word for the cupped hand is used where the priest takes a handful of incense or of flour, so the act is physical and measured. The leaders are asked to stand together and carry the ash, which makes the sign a shared obedience before it is a sign to Pharaoh.",
+          "scriptureReferences": [
+            "Leviticus 16:12",
+            "Leviticus 2:2"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 9:9",
+      "bibleText": "And it shall become small dust in all the land of Egypt, and shall be a boil breaking forth with blains upon man, and upon beast, throughout all the land of Egypt.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 28:27",
+        "Deuteronomy 28:35",
+        "Exodus 15:26",
+        "Job 2:7",
+        "2 Kings 20:7"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The Lord states the effect before the act: the ash “shall become small dust in all the land of Egypt, and shall be a boil breaking forth with blains upon man, and upon beast.” The announcement is addressed to Moses, so the miracle is set down as a promise first and then watched as it is kept (v. 10). Prediction followed by fulfilment is how the plagues establish that the events come from a personal will and not from circumstance.\n\nThe word for dust here is a fine, drifting powder, which suggests that a handful scattered in one place settles over an entire country. The earlier plague of gnats rose from the dust of the ground (8:16-17). Now the Lord uses ash in the same way, and what could be gathered by two men is multiplied until it covers the land. The difference between a handful and a nation is the measure of divine power, and Pharaoh is left with no way of explaining it.\n\nA boil with blisters is the description of a skin disease that breaks open into sores. It strikes both people and animals, so that the plague attacks two classes of victims at once. Such sores are named among the curses of the covenant, where Moses later warns that if Israel despised the Lord, He would smite them with “the botch of Egypt” (Deuteronomy 28:27). The dreaded disease of Pharaoh’s land is therefore not a remote punishment but one Israel could invite upon itself by faithlessness. The same God who judges Egypt asks obedience from His own people.\n\nThe text names only Egypt as the victim, and it is silent about Goshen here, though the pattern of 8:22 and 9:26 suggests that Israel was again set apart.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "שְׁחִין (shechin) — boil",
+          "explanation": "This word names an inflamed, festering skin sore. It describes the affliction of Hezekiah, which was healed by a poultice of figs, and the sores Satan inflicted on Job from head to foot. Moses later speaks of it as the “boil of Egypt” among the covenant curses, and the same affliction is promised as a sign of what Israel would suffer if the nation turned away.",
+          "scriptureReferences": [
+            "2 Kings 20:7",
+            "Job 2:7",
+            "Deuteronomy 28:27"
+          ]
+        },
+        {
+          "term": "אָבָק (avak) — fine dust",
+          "explanation": "Avak means powder light enough to hang in the air and be carried by the wind. The word is used where Moses ground the golden calf to powder and cast it into the brook, and where the rain of the land is warned to become dust. The thin ash of Egypt’s furnace becomes a covering over the entire land, though it began as two handfuls.",
+          "scriptureReferences": [
+            "Deuteronomy 9:21",
+            "Deuteronomy 28:24"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 9:10",
+      "bibleText": "And they took ashes of the furnace, and stood before Pharaoh; and Moses sprinkled it up toward heaven; and it became a boil breaking forth with blains upon man, and upon beast.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 7:19",
+        "Exodus 8:5",
+        "Exodus 4:10-12",
+        "Exodus 3:11",
+        "Deuteronomy 34:10-12"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The narrative reports obedience in a few quick clauses: “they took ashes of the furnace, and stood before Pharaoh; and Moses sprinkled it up toward heaven.” The plainness is part of the message. No ceremony surrounds the act and no incantation is spoken. Two men who had once begged to be excused from speaking to the king now stand in the royal presence and carry out an order they know will bring pain to the whole land.\n\nThe verse tracks the earlier command nearly word for word, and then the result is stated with the same words used in the promise of verse 9: “it became a boil breaking forth with blains.” The repetition is deliberate. The writer wants the reader to see that what the Lord said would happen is exactly what happened. Where Egypt’s own religion needed rituals to produce results, the God of Israel simply speaks and the world answers.\n\nMoses, not Aaron, carries out the gesture, and from this point forward the plagues increasingly come at his hand alone. Aaron had been the spokesman and the one who held the rod in the early signs (7:19; 8:5), but the final plagues are marked by the leadership of one servant of God who has been trained for forty years in the desert. The man who once hid his face before a burning bush now acts for the Lord in the presence of the king. The afflictions of man and beast show that no part of Egypt’s living world is outside His reach. The gnats had already troubled people and animals (8:17), but boils go beneath the surface of that nuisance and attack the body itself, and they fall on every man who had stood against God’s word.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אֲבַעְבֻּעֹת (abaabuot) — blisters, pustules",
+          "explanation": "This rare word, found only in this passage, describes the swollen bubbles that rise on the skin when a boil breaks out. It is built from a root for bubbling up, which gives a sense of eruption. The writer sets this unusual term next to the familiar shechin, so the picture is of a boil that erupts into running blisters.",
+          "scriptureReferences": [
+            "Exodus 9:9"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 9:11",
+      "bibleText": "And the magicians could not stand before Moses because of the boils; for the boil was upon the magicians, and upon all the Egyptians.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "2 Timothy 3:8-9",
+        "Exodus 7:11",
+        "Exodus 8:18-19",
+        "Leviticus 13:45-46",
+        "Acts 13:8-11"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The magicians appear for the last time in Exodus, and they appear as patients. “The magicians could not stand before Moses because of the boils.” They had once matched the rod and the blood and the frogs (7:11, 22; 8:7), then admitted defeat with the gnats and told Pharaoh, “This is the finger of God” (8:19). In this verse even their place in the contest is gone. They cannot approach, and they cannot oppose, because their bodies are covered in sores.\n\nThe phrase “stand before” carries more weight than it first seems. To stand before a king or a priest is to serve in his presence. Egypt’s priestly class placed great weight on ritual cleanness, shaving the body and washing repeatedly to be fit for the temple. A priest with running sores was ceremonially disqualified. The very men whose purity was a mark of their office now cannot enter the palace or the shrines, and they are removed from the stage without a word being said against them.\n\nThe verse also says the boil was “upon all the Egyptians.” The contest began as a duel between Moses and the court sorcerers, and it ends with the sorcerers sharing the sufferings of the people they had helped to keep in darkness. Their arts offered no protection to themselves, which leaves their claim to power empty.\n\nThe New Testament uses this moment as an image of folly exposed. Paul names Jannes and Jambres, the traditional names of those opponents of Moses, and says their foolishness became plain to all (2 Timothy 3:8-9). The pattern recurs in every age: falsehood can imitate for a while, but it cannot stand when the living God acts.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "עָמַד (amad) — to stand",
+          "explanation": "Amad means to take a position, hold one’s ground, or present oneself as a servant before a master. It is the ordinary word for standing before a king or a judge, and later for the priests who stand to minister before the Lord. When the magicians cannot stand before Moses, the writer says more than that they are weak: they have lost their standing in the contest and in the court.",
+          "scriptureReferences": [
+            "Deuteronomy 10:8",
+            "1 Kings 10:8"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 9:12",
+      "bibleText": "And the LORD hardened the heart of Pharaoh, and he hearkened not unto them; as the LORD had spoken unto Moses.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 4:21",
+        "Exodus 7:3",
+        "Exodus 8:15",
+        "Romans 1:24",
+        "Hebrews 3:13"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“And the LORD hardened the heart of Pharaoh, and he hearkened not unto them.” This is the first time in the plague narrative that the writer says God Himself hardened the king’s heart in the execution of a plague, although it had been announced at the burning bush (4:21) and again before the first signs (7:3).\n\nThe timing matters. By now the account has already said several times that Pharaoh’s heart was hard, and twice that he made it so himself, once after the frogs and once after the flies (8:15, 32); at the close of the murrain his heart is again said to be heavy (9:7).\n\nThat sequence sets the right reading. God’s act here is not the first cause of Pharaoh’s resistance but the confirmation of a choice the king has made over and over. A person who repeatedly shuts the door to light finds that the door begins to stay shut. The same pattern appears in the New Testament, where those who refused the truth were “given up” to the course they had chosen (Romans 1:24, 26, 28). Scripture holds both statements without contradiction: Pharaoh hardened himself, and God finally let that hardening settle.\n\nThe verse also shows that God’s sovereignty is not an arbitrary shove. Each earlier plague was an offer of mercy as well as a judgment. The refusal was met by more evidence, and the evidence was refused again. By the sixth blow the light had been rejected so thoroughly that the judgment on the heart took the form of letting it have what it wanted.\n\nThe sorcerers who had stiffened the court’s defiance have just been carried off the stage by their own sores, and the narrator says the LORD Himself now stood behind the king’s will. The closing clause, “as the LORD had spoken unto Moses,” returns to the theme of prediction. The outcome was foreseen, which is different from being forced. God knew the road Pharaoh would choose, and He told Moses beforehand so that Israel would not lose heart when the king did not yield.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיְחַזֵּק (vayechazzeq) — and he made strong",
+          "explanation": "The verb means to strengthen, make firm, or make resolute. It is used of courage and of sound walls as readily as of stubbornness, so the meaning must come from the context. Here the heart already set against God is made firmer in its stand. Two other terms occur in the account: kaved, to make heavy or dull, and qashah, to make hard or stiff. All three describe a heart that refuses to be moved.",
+          "scriptureReferences": [
+            "Exodus 4:21",
+            "Exodus 8:15",
+            "Exodus 14:4"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 9:13",
+      "bibleText": "And the LORD said unto Moses, Rise up early in the morning, and stand before Pharaoh, and say unto him, Thus saith the LORD God of the Hebrews, Let my people go, that they may serve me.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 7:15",
+        "Exodus 8:20",
+        "Exodus 5:1-2",
+        "Romans 6:17-18",
+        "Exodus 4:22-23"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "A new cycle begins with an old instruction: “Rise up early in the morning, and stand before Pharaoh.” The first plague in each group is announced at dawn, near the water where the king walked out (7:15; 8:20), and the seventh plague follows that rhythm. Verses 13 to 35 and chapter 10 form the third and last cycle, the one that ends in darkness. It is also the longest, because the Lord is now about to remove every excuse that remains.\n\nThe message is the same demand heard from the first audience with Pharaoh: “Let my people go, that they may serve me.” The demand has not grown louder or been changed. What changes is what stands behind it. The title “the LORD God of the Hebrews” introduces Himself to a king who once asked who the LORD was (5:2), and the plagues have been the answer. The title is also the claim of a God who is bound to a people by covenant and will act for their release.\n\nThe repetition has a purpose. Every plague gives Pharaoh the same clear choice, and every refusal makes the next choice weightier. Mercy can be repeated; so can the demand. The same words said at the start carry now a heavier cost for rejecting them.\n\nThe verb “serve” gives the reason for the exodus. Israel is released in order to worship the Lord, not simply to be free from labour. Freedom in Exodus has a direction: from Pharaoh’s service into the service of the One who redeems. Paul’s language of being freed from slavery to sin to become servants of righteousness is built on this shape of deliverance (Romans 6:17-18).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הַשְׁכֵּם בַּבֹּקֶר (hashkem baboqer) — rise early in the morning",
+          "explanation": "The verb is built from the word for shoulder and pictures a person loading a beast at first light. It is the language of an urgent errand, and in Scripture it describes those who are eager to carry out God’s will. Abraham went early to see the place of judgment, and the Lord sent His prophets with the same sense of urgency, rising early to call a people back.",
+          "scriptureReferences": [
+            "Genesis 22:3",
+            "Jeremiah 7:25"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 9:14",
+      "bibleText": "For I will at this time send all my plagues upon thine heart, and upon thy servants, and upon thy people; that thou mayest know that there is none like me in all the earth.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 8:10",
+        "Exodus 8:22",
+        "Exodus 15:11",
+        "Isaiah 46:9",
+        "Jeremiah 10:6"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“For I will at this time send all my plagues upon thine heart.” The Lord’s message shifts at this point from description to diagnosis. The earlier plagues fell on the river, the frogs’ habitat, the livestock, and the skin. The aim now is the heart, the seat of the will and conscience in Hebrew thought. Judgment that reaches the heart is the kind that the earlier ones were meant to bring about, and it has been resisted.\n\nThe phrase “all my plagues” is difficult to measure, since the writer has already described six and three remain before the tenth. It is better read as the full force of what God can do rather than a countdown. The coming storm is the heaviest yet, and the Lord says it is in some sense the whole of His judgment in a single stroke. Pharaoh, his servants, and his people are all named: the king who ordered, the officers who carried out his policy, and the nation that benefited.\n\nThe stated purpose is knowledge: “that thou mayest know that there is none like me in all the earth.” Earlier statements had been narrower. Moses had told Pharaoh that he would know there was none like the Lord “our God” (8:10), and the Lord had said Pharaoh would know He was “in the midst of the earth” (8:22). Now the circle widens to the whole earth. The contest has stopped being a regional dispute and has become a testimony to every nation. The claim concerns incomparability more than bare existence: nothing and no one can be set beside Him, including the gods of the royal court. The Song of the Sea will later answer this line with a question of praise: “Who is like unto thee, O LORD, among the gods?” (15:11). What Pharaoh was told in warning, Israel will sing in thanksgiving.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אֵין כָּמֹנִי (ein kamoni) — there is none like me",
+          "explanation": "The phrase is the language of uniqueness, a statement that no rival can be compared with the Lord. Moses had already told Pharaoh there is none like the Lord, and in the prophets the exact words “none like me” come from the Lord’s own mouth as a challenge to idols that cannot save. In this verse it is stated to a king who was considered divine himself, which makes the claim direct and personal.",
+          "scriptureReferences": [
+            "Exodus 8:10",
+            "Isaiah 46:9"
+          ]
+        },
+        {
+          "term": "מַגֵּפֹת (maggefot) — plagues, strikes",
+          "explanation": "The noun is built on a verb meaning to strike, often with a sudden blow that stops its object. It is used for the plague sent on Israel after the golden calf and in the war with Midian, as well as for the plagues of Egypt. In this verse it gathers the whole sequence into a single word, a warning of how complete the coming stroke will be.",
+          "scriptureReferences": [
+            "Exodus 32:35",
+            "Numbers 25:8"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 9:15",
+      "bibleText": "For now I will stretch out my hand, that I may smite thee and thy people with pestilence; and thou shalt be cut off from the earth.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Romans 2:4-5",
+        "2 Peter 3:9",
+        "Ezekiel 33:11",
+        "Exodus 9:3",
+        "Psalm 78:50"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“For now I will stretch out my hand, that I may smite thee and thy people with pestilence; and thou shalt be cut off from the earth.” The Hebrew verbs are in the completed form, not the future, so the sentence looks back instead of ahead: by this time the LORD could have put out His hand and swept the king and his people from the earth. The plague of verse 3 killed only animals, and the same pestilence could as easily have fallen on the Egyptians. The earlier blows were a restrained form of judgment, each one a pause in which Pharaoh might have turned.\n\nThe King James Version takes the verbs as a threat, and the choice matters, because it makes the next verse sound as though God had planned the king’s ruin from the start. Read as a statement of what was held back, the verse says the opposite. Pharaoh’s survival is a matter of divine forbearance, not of his own strength, and a gift of that kind should have led him to repentance.\n\nThat is how the apostle Paul reasons about God’s kindness: it is meant to lead to repentance, and those who despise it store up wrath for themselves (Romans 2:4-5). Peter speaks the same truth when he says the Lord is not slack but patient, “not willing that any should perish” (2 Peter 3:9). Judgment in Exodus is not the opposite of mercy. It is what remains when mercy has been refused repeatedly.\n\nThe phrase “cut off from the earth” suggests death, the end of a name and a house. Scripture often speaks of the wicked in this way, as those who are removed. The Egyptians stood on the edge of such an end and did not know it.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "דֶּבֶר (dever) — pestilence",
+          "explanation": "This is the noun used for the plague on livestock in verse 3. It describes a deadly epidemic and is often paired with sword and famine as one of the standard instruments of divine judgment. Pharaoh is told that the pestilence which killed the cattle could just as easily have been turned against him and his people.",
+          "scriptureReferences": [
+            "Exodus 9:3",
+            "Leviticus 26:25"
+          ]
+        },
+        {
+          "term": "וַתִּכָּחֵד (vattikkached) — and you would be cut off",
+          "explanation": "The verb means to be hidden, wiped out, or erased, as when a name is removed from a record. It is used for the peoples whom the Lord promised to remove before Israel in the land, and in Job for wicked men whose substance is destroyed. It points here to complete removal, as if a nation were taken off the map.",
+          "scriptureReferences": [
+            "Exodus 23:23",
+            "Job 22:20"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 9:16",
+      "bibleText": "And in very deed for this cause have I raised thee up, for to shew in thee my power; and that my name may be declared throughout all the earth.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Romans 9:17",
+        "Joshua 2:9-10",
+        "1 Samuel 4:8",
+        "Psalm 106:8",
+        "Exodus 14:4"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“And in very deed for this cause have I raised thee up, for to shew in thee my power; and that my name may be declared throughout all the earth.” Paul quotes this verse in Romans 9:17, and it is among the best known lines of Exodus. It is easily misread as proof that God made Pharaoh for destruction, but the chapter itself says otherwise. The Lord kept offering Pharaoh a way out. The king’s fate was set by his choices, and God’s purpose was to use even a hostile king to make His name known.\n\nThe opening Hebrew word is a strong “and yet,” set against the verse before: Pharaoh deserved to be struck down, but he has been kept standing for a purpose. The Hebrew verb is not the one used for creation or birth. It is a form of the verb “to stand,” and it means to cause someone to remain standing. The thought is that the Lord has let Pharaoh stand when he could have been struck down, as the previous verse explained.\n\nThe Greek Old Testament renders it as “you were preserved,” which fits the sense of sparing. Paul’s Greek wording, “raised thee up,” can also describe putting a person on the stage of history. In either sense the point is that Pharaoh’s place is a gift of God’s forbearance, used for the revelation of His glory.\n\nTwo purposes are given: to show power and to proclaim the name. These are not abstractions, because the effect can be traced. Rahab in Jericho, forty years later, still spoke of the Lord drying up the sea (Joshua 2:9-10), and the Philistines remembered the God who struck Egypt with plagues (1 Samuel 4:8). The nations heard, and some believed.\n\nPaul’s use of the line does not rewrite the story. The same letter says that people fail because they stumbled in unbelief and because they met an outstretched hand with disobedience (Romans 9:32; 10:21). Pharaoh’s tragedy was to stand at the centre of a great demonstration of God’s power and learn nothing from it. Those who were nearest to the evidence refused it, while those far away, like Rahab, drew the right conclusion.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הֶעֱמַדְתִּיךָ (heemadtikha) — I have caused you to stand",
+          "explanation": "The verb is the causative form of amad, to stand. It can mean to appoint, to station, or to preserve alive. The Septuagint renders it with a verb of keeping, and Paul uses another that describes raising up for a role. The common thread is that God has the king standing in front of Him for a purpose, whether in sparing him or in setting him on display.",
+          "scriptureReferences": [
+            "Daniel 11:11",
+            "Romans 9:17"
+          ]
+        },
+        {
+          "term": "סַפֵּר (sapper) — to recount, declare",
+          "explanation": "The word means to tell a story in order, to give a full account. The name of the Lord is to be rehearsed, not merely mentioned, and the Psalms use the same verb for those who tell of His works. The plagues become a narrative that travels across the earth.",
+          "scriptureReferences": [
+            "Psalm 78:4",
+            "Psalm 96:3"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 9:17",
+      "bibleText": "As yet exaltest thou thyself against my people, that thou wilt not let them go?",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 12:3",
+        "Zechariah 2:8",
+        "Proverbs 16:18",
+        "Isaiah 14:13-14",
+        "Daniel 4:37"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“As yet exaltest thou thyself against my people, that thou wilt not let them go?” After a long run of weighty statements, the verse is a single sharp charge. English reads it as a question, but the Hebrew is a plain statement of fact, and its form implies continuing action: “you are still raising yourself up.” It is the Lord’s own summary of Pharaoh’s posture across six plagues, a king standing on his pedestal while the ground gives way beneath him.\n\nThe verb used for exalting is related to a word for building up a roadway. The picture can be of one who piles up an embankment against another, making himself an obstacle in the path. Pharaoh has set his throne across God’s road for the redemption of Israel. He does not only decline to help; he blocks the way.\n\nThe verse says the opposition is “against my people.” God takes the oppression of Israel as an assault on Himself. The covenant bond means that whoever strikes the people strikes the One who owns them, an idea later stated plainly in the promise that the Lord would curse those who cursed Abraham’s line (Genesis 12:3). Zechariah would speak of touching God’s people as touching the apple of His eye (Zechariah 2:8).\n\nThe line also describes the old pattern of pride. The proud do not simply fail; they climb, and the climb is the cause of the fall. Scripture sets this beside every proud ruler, from Babylon’s king to the one who exalts himself above all that is called God (Isaiah 14:13-14; 2 Thessalonians 2:4). The question is addressed to Pharaoh, yet it applies to every heart that treats its own will as the highest authority.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מִסְתּוֹלֵל (mistolel) — exalting oneself, standing as an obstacle",
+          "explanation": "This participle comes from a verb that is related to the building of a raised highway. In the reflexive form it describes a person who sets himself up as a barrier on the road. The ongoing sense suggests that Pharaoh is not making a single error but keeping up a posture of resistance.",
+          "scriptureReferences": [
+            "Isaiah 62:10",
+            "Job 19:12"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 9:18",
+      "bibleText": "Behold, to morrow about this time I will cause it to rain a very grievous hail, such as hath not been in Egypt since the foundation thereof even until now.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 10:11",
+        "Job 38:22-23",
+        "Isaiah 30:30",
+        "Psalm 105:32",
+        "Revelation 16:21"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The warning is precise: “to morrow about this time I will cause it to rain a very grievous hail.” As with the murrain (v. 5), a fixed hour shows that the storm does not come from the weather but from the speaker. A forecast that turns out right to the day is a signature, and Pharaoh is given a full day to prepare for it. Hail was a rarity in Egypt. The country lies in a band where rain is scanty, falling mainly along the northern coast in winter, and a storm of hail with thunder over the Nile valley would have been a startling event. The Lord describes it as unlike anything “since the foundation thereof even until now,” a phrase that reaches back across the whole history of the nation. Egypt prided itself on its antiquity and its ordered seasons, so the claim lands on that pride directly.\n\nEgyptian religion peopled the sky with deities such as Nut, the heavens personified, and Shu, the air, and a storm that obeys the God of Hebrew slaves fits that setting well. The text itself says only that the Lord controls what the sky delivers: He names the hour, and it comes. Heaven belongs to Him, and hail and fire are His armoury.\n\nScripture comes back to this image of hail as a weapon of God. It was used at Beth-horon against the Canaanite kings (Joshua 10:11), is pictured in Job as stored in the treasuries (Job 38:22-23), and in Revelation the last plague of the seven again descends as hail of great weight (Revelation 16:21). The hail of Egypt is a first sign of a pattern that carries to the end of the age.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "בָּרָד (barad) — hail",
+          "explanation": "This is the ordinary noun for hail and is used in poetry of the Lord’s weapons in war. It occurs in the Psalms for the judgment on Egypt and in the prophets for the storm that sweeps away every refuge of lies. In this chapter it appears at least eight times, enough to give the plague a hammering rhythm of its own.",
+          "scriptureReferences": [
+            "Psalm 78:47",
+            "Isaiah 28:17"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 9:19",
+      "bibleText": "Send therefore now, and gather thy cattle, and all that thou hast in the field; for upon every man and beast which shall be found in the field, and shall not be brought home, the hail shall come down upon them, and they shall die.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 7:1",
+        "Hebrews 11:7",
+        "Ezekiel 33:4-5",
+        "Proverbs 22:3",
+        "Ezekiel 33:11"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "A threat of death is joined here to an offer of life. “Send therefore now, and gather thy cattle, and all that thou hast in the field.” The Lord does not merely announce what is coming; He tells Pharaoh how to escape it. Anyone in the open field, man or beast, would be killed. Anyone who brought his possessions under cover would live. Judgment in Scripture is rarely delivered without such a way of escape.\n\nThe warning also assumes that Egypt still has animals in its fields after the murrain (v. 6). The herds had been rebuilt, or had survived under cover, or had been brought in from elsewhere, and the new warning gives their owners a day to protect them.\n\nThere is something deeply practical in the instruction. Moses is not asked to teach theology to the Egyptians but to tell them to bring in their animals. The word of the Lord can be tested by an action. Those who believe it will move; those who do not will leave things as they are. The days of Noah offer a parallel. A warning of flood was given for a hundred and twenty years and met with indifference, while Noah acted on what he could not yet see (Genesis 6:22; Hebrews 11:7).\n\nThe offer shows God’s character in the midst of judgment. He had no pleasure in the death of the wicked, as Ezekiel later said, and He spoke clearly in order that people might turn and live (Ezekiel 33:11). The coming storm is severe, but the shelter is real, and it is offered to Egyptians as well as to Hebrews.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הָעֵז (haez) — bring to safety",
+          "explanation": "The imperative comes from a verb meaning to seek refuge or to strengthen, and it carries the sense of moving something into a place of strength. Egyptians are told to take their possessions into protection. The related noun for stronghold is used in the Psalms of the Lord as a refuge for those who trust Him, so even in this verse the language hints at a safe place.",
+          "scriptureReferences": [
+            "Isaiah 30:2",
+            "Psalm 52:7"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 9:20",
+      "bibleText": "He that feared the word of the LORD among the servants of Pharaoh made his servants and his cattle flee into the houses:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Hebrews 11:7",
+        "James 2:17-18",
+        "Exodus 12:38",
+        "Proverbs 1:7",
+        "Acts 10:34-35"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“He that feared the word of the LORD among the servants of Pharaoh made his servants and his cattle flee into the houses.” The Egyptian court is divided by a single sentence. Some of Pharaoh’s officers, who had watched the earlier plagues and heard the message, now take God at His word. They act in the day before the storm, and they save people and animals alike.\n\nThe verse is short but striking, because for the first time someone in the court of the king who denies God takes the warning seriously. The wording is “feared the word of the LORD,” a slightly unusual phrase that may describe respect for what He had said without yet knowing Him as the only God, and the singular suggests that at first these were few. They had seen enough to conclude that the Lord of Israel meant what He said. Their fear showed itself in action, while the dread Pharaoh would later show produced only promises. When the Israelites left Egypt, a “mixed multitude” went with them (12:38), and the people sheltering in their houses here are probably among the earliest of them.\n\nThe New Testament recognises the same combination of fear and action as the mark of faith. Noah, “moved with fear,” prepared an ark (Hebrews 11:7), and James argues that a faith which does not move to obedience is empty (James 2:17-18). The officers’ obedience was not a way of earning rescue but the form their trust took. The verse also shows that God’s word is addressed to individuals, not just to nations or kings. Pharaoh could not decide for his servants, and no one could believe for another. Each person had to respond in the field or the stable before the sky darkened.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הַיָּרֵא (hayare) — the one who fears",
+          "explanation": "The participle describes a person who stands in awe before God, a fear that includes reverence and obedience. The same term describes Abraham when the Lord affirmed that he feared God, and the midwives of Egypt who feared God and spared the Hebrew boys. The Egyptian servant is placed in the company of those who responded to God without being Israelites.",
+          "scriptureReferences": [
+            "Genesis 22:12",
+            "Exodus 1:17"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 9:21",
+      "bibleText": "And he that regarded not the word of the LORD left his servants and his cattle in the field.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Matthew 7:24-27",
+        "James 1:23-24",
+        "Hebrews 2:3",
+        "Proverbs 29:1",
+        "Luke 12:47-48"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The mirror image follows at once: “he that regarded not the word of the LORD left his servants and his cattle in the field.” The phrase is literally that he did not set his heart to the word. The same news was heard by both men; the difference lay in what each did with it. One took it in and moved. The other let it pass and went on with his work.\n\nThe verse is a miniature of the whole contest. Pharaoh himself was the great example of this disregard, and here his servants split into two groups along that line. The outcome is not stated, but the context makes it unmistakable: the people left in the field would be struck down when the hail fell. The writer lets the reader supply the grim consequence.\n\nIn a land that scarcely knows rain, a warning of killing hail must have sounded absurd, much as Lot’s warning sounded like a joke to his sons-in-law (Genesis 19:14). Ignoring it was easy. This is how Jesus describes the two builders. One hears and does; the other hears and does not, and the storm that comes alike on both houses exposes the foundations (Matthew 7:24-27). James says hearing without doing is like seeing a face in a mirror and forgetting what one looks like on walking away (James 1:23-24). Neither Jesus nor James is concerned with those who had not heard, but with those who heard and did not take it to heart.\n\nThere is a sober kindness in the arrangement of these verses. Judgment is not a trap set for the unaware. A way is given, the warning is plain, and the day is fixed. Those who ignored the word had no one but themselves to blame for what they left in the open.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "לֹא־שָׂם לִבּוֹ (lo-sam libbo) — he did not set his heart",
+          "explanation": "The Hebrew idiom is to place the heart upon something, to give it serious attention. It is used when God invites a person to consider His servant Job, and when Pharaoh turns and goes into his house without taking the miracle to heart. The phrase here describes a failure of attention that is also a failure of obedience.",
+          "scriptureReferences": [
+            "Job 1:8",
+            "Exodus 7:23"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 9:22",
+      "bibleText": "And the LORD said unto Moses, Stretch forth thine hand toward heaven, that there may be hail in all the land of Egypt, upon man, and upon beast, and upon every herb of the field, throughout the land of Egypt.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 7:19",
+        "Exodus 10:12",
+        "Exodus 14:21",
+        "Psalm 148:8",
+        "Job 37:11-13"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“Stretch forth thine hand toward heaven, that there may be hail in all the land of Egypt.” The storm is called down by a gesture that Moses has made before. His hand lifted with the rod had turned water to blood, filled the land with frogs, and brought gnats from the dust. This time the hand is lifted to the sky, and the response is not from the earth beneath but from the heavens above.\n\nThe list of what will suffer is full: man, beast, and “every herb of the field.” The herds were struck by the murrain and the bodies of men by boils; this storm adds the crops, so that nothing of Egypt’s livelihood remains outside the contest. The phrase “in all the land of Egypt” defines the extent of the blow, and verse 26 will name the one region that lay outside it. The line between Egypt and Goshen is drawn again in the same words that marked the flies and the murrain.\n\nPsalm 148 includes “fire, and hail; snow, and vapours; stormy wind fulfilling his word” among the things that praise the Lord (Psalm 148:8). The language shows how Israel came to think of storms as servants of God, not independent powers. The hail of Egypt is the same weather that elsewhere calls for praise, here directed at those who would not give it.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "עֵשֶׂב (esev) — herb, green plant",
+          "explanation": "The word names the green plants of the field, especially those that grow for food. It is the first category of vegetation God gave to humanity in creation, and it is what the locusts will later strip away. Hail destroying every herb of the field is a reversal of that creation gift, a strike at the food supply.",
+          "scriptureReferences": [
+            "Genesis 1:29",
+            "Exodus 10:12"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 9:23",
+      "bibleText": "And Moses stretched forth his rod toward heaven: and the LORD sent thunder and hail, and the fire ran along upon the ground; and the LORD rained hail upon the land of Egypt.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Psalm 29:3-4",
+        "Exodus 19:16",
+        "Exodus 20:18",
+        "Psalm 77:17-18",
+        "Psalm 18:13-14"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“And Moses stretched forth his rod toward heaven: and the LORD sent thunder and hail, and the fire ran along upon the ground.” The report follows the command exactly, and the rod, now the sign of God’s authority, is raised once more. What follows is a terrifying burst of weather that combines sound, ice, and flame, so that every sense of those who stood outside would have been overwhelmed.\n\nThe Hebrew says the Lord “gave voices,” which is how the language speaks of thunder. In Scripture the voice of God is bound to storms. The Psalmist hears it in the thunder over the waters (Psalm 29:3-4), and Sinai will tremble with the same sounds when God speaks His law (19:16; 20:18). The thunder of Egypt is an early hearing of that voice, loud enough that even Pharaoh will call it by the name of God’s voices (v. 28).\n\nThe fire that “ran along upon the ground” was lightning striking in a long line across the fields. The verb is the one used for walking, so the picture is of flame moving over the land at a steady pace as though on an errand. This is not a stray strike but a visitation passing through the crops and the open country.\n\nWhat is also clear is who is in control. The Lord “rained” the hail, and the word brings out His direct act. Egypt had gods of storm and sky, but the one who sent this storm answered to no other power. It came when Moses lifted the rod and left when he lifted his hands (v. 33).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "קֹלֹת (qolot) — voices, thunder",
+          "explanation": "The plural of qol, voice or sound, is the regular Hebrew way to name thunder. The Psalmist builds a whole hymn on the repeated phrase “the voice of the LORD,” heard over water and cedars and wilderness. When this word appears in connection with the storm, it hints that the thunder is not simply noise but speech.",
+          "scriptureReferences": [
+            "Psalm 29:3",
+            "Exodus 19:16"
+          ]
+        },
+        {
+          "term": "וַתִּהֲלַךְ (vattehalakh) — and it walked, ran",
+          "explanation": "The verb is the ordinary one for walking or going, here applied to fire. The picture is of lightning moving along the surface of the ground as a living thing. It suggests intention and direction, in keeping with the idea that the storm is sent on a mission and does not drift at random.",
+          "scriptureReferences": [
+            "Psalm 97:3",
+            "Psalm 50:3"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 9:24",
+      "bibleText": "So there was hail, and fire mingled with the hail, very grievous, such as there was none like it in all the land of Egypt since it became a nation.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Psalm 78:47-48",
+        "Psalm 105:32",
+        "Revelation 8:7",
+        "Revelation 16:21",
+        "Exodus 9:18"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The writer pauses to describe the storm in superlatives: “hail, and fire mingled with the hail, very grievous, such as there was none like it in all the land of Egypt since it became a nation.” Fire and ice are opposites, and the storm joins them. The Hebrew picture is of flame flashing back and forth within the hailstones, a sight that no Egyptian had known and that no Egyptian could have produced.\n\nThe line “since it became a nation” repeats and extends the warning of verse 18. A land that counted its history in thousands of years learns that nothing in its records matched this. The measure of the plague is made against Egypt’s own memory, and the king’s court, which kept careful records, could verify the claim.\n\nThe mixture of fire and hail is also an early sample of the Lord’s judgments in creation. Psalm 78 recalls that He gave over their cattle to the hail and their flocks to hot thunderbolts (Psalm 78:47-48), and Psalm 105 says He “gave them hail for rain, and flaming fire in their land” (Psalm 105:32).\n\nIn Revelation, the first of the trumpets pours hail and fire mingled with blood upon the earth (Revelation 8:7), and the seventh bowl drops hailstones of enormous weight (Revelation 16:21). The imagery of Egypt thus becomes a pattern for the last judgments on those who refuse the gospel.\n\nThis connection does not make Exodus a code for the future. It gives readers a way to see that the God who acted in Egypt is the same God who will act at the end, and that both stories are meant to lead people to repentance while time remains.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מִתְלַקַּחַת (mitlaqqachat) — flashing continually, taking hold of itself",
+          "explanation": "The reflexive form of the verb pictures fire that keeps catching and re-igniting, so that the flame seems to feed itself. The same word is used in the opening vision of Ezekiel, where a great cloud brings fire folding itself in. In Egypt it describes lightning that does not flicker out but flashes within the storm in a continuous blaze.",
+          "scriptureReferences": [
+            "Ezekiel 1:4"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 9:25",
+      "bibleText": "And the hail smote throughout all the land of Egypt all that was in the field, both man and beast; and the hail smote every herb of the field, and brake every tree of the field.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Psalm 78:47",
+        "Psalm 105:33",
+        "Haggai 2:17",
+        "Isaiah 28:2",
+        "Exodus 9:19"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The damage is described in three sweeping clauses: the hail “smote throughout all the land of Egypt all that was in the field, both man and beast; and the hail smote every herb of the field, and brake every tree of the field.” After the warnings of verses 19 to 21, this is the first plain statement of loss of life in the storm. Those who ignored the word were exposed, and the hail did what the Lord had said.\n\nThe mention of trees is a detail that fits Egypt’s landscape. The sycamore fig, the date palm, and fruit trees along the canals gave shade, fruit, and timber, and the loss of them would be felt for years. The Psalmist remembers that the Lord destroyed vines with hail and sycamores with frost (Psalm 78:47). Crops could be replanted within a season, but a tree took years to replace, so this blow reaches far beyond the harvest.\n\nThe repeated phrase “of the field” holds the stress on the open ground. The people and animals that were sheltered survived, which keeps the earlier offer of mercy in view. Judgment here has edges. It strikes those who stayed outside the shelter and spares those who obeyed.\n\nThe picture is grave without being gloomy for its own sake. Death among people is reported in a single phrase, with no gloating, and the weight is left with the reader. Elsewhere Scripture draws the lesson that God’s judgments are rarely His first word. Haggai later reminded Israel that the Lord had struck them with blasting, mildew, and hail, and yet they did not turn to Him (Haggai 2:17). That description of a people hit by hail and still unmoved is another portrait of Pharaoh.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיַּךְ (vayyak) — and it struck",
+          "explanation": "This verb for striking is the one used throughout Exodus for decisive blows, from the Egyptian who struck a Hebrew to the staff that struck the river. The verb is used twice in this verse, once for creatures and once for plants, which suggests a storm that keeps hitting everything in its path.",
+          "scriptureReferences": [
+            "Exodus 2:11",
+            "Exodus 7:20"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 9:26",
+      "bibleText": "Only in the land of Goshen, where the children of Israel were, was there no hail.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 8:22",
+        "Exodus 10:23",
+        "Exodus 11:7",
+        "Malachi 3:18",
+        "Psalm 91:7-8"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“Only in the land of Goshen, where the children of Israel were, was there no hail.” After the long list of destruction, a single sentence draws a line. The same region that had been spared from the flies (8:22) and the murrain (9:4) is spared once more. Egyptians a few miles away would have seen the sky black over their fields and then, looking east or north toward the settlements of the Hebrews, found the air clear.\n\nThis separation continues the point of the whole cycle. The Lord is able to direct a storm so precisely that it falls on one field and not the next. The same weather system which covered Egypt stopped at the borders of Goshen. Only a God who rules the elements can make such a distinction, and the Egyptians were given the clearest possible sign that Israel belonged to Him.\n\nThe protection was not earned by Israel’s virtue. Many in Goshen had worshipped the gods of Egypt, and the people’s faith at this stage was weak (Ezekiel 20:7-8). The line was drawn because of God’s covenant with Abraham, Isaac, and Jacob, whose descendants He had promised to bring out with great substance (Genesis 15:13-14). This is a matter of grace, and Exodus keeps showing that Israel is spared by a promise and not by any claim of its own.\n\nA later prophet describes the same principle in a time of final judgment: the people will again “discern between the righteous and the wicked, between him that serveth God and him that serveth him not” (Malachi 3:18). Goshen stands in the story as a sign of God’s care for His people in the middle of His wrath.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "גֹּשֶׁן (goshen) — Goshen",
+          "explanation": "The name belongs to the district in the eastern Nile delta where Jacob’s family settled under Joseph. It was fertile pastureland, well suited to flocks. Because the Israelites lived in a defined area apart from most Egyptians, the plagues could be seen to fall on one region and pass the other by.",
+          "scriptureReferences": [
+            "Genesis 47:6",
+            "Genesis 46:28"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 9:27",
+      "bibleText": "And Pharaoh sent, and called for Moses and Aaron, and said unto them, I have sinned this time: the LORD is righteous, and I and my people are wicked.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "1 Samuel 15:24-30",
+        "Matthew 27:4",
+        "2 Samuel 12:13",
+        "2 Corinthians 7:10",
+        "Joshua 7:20"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“And Pharaoh sent, and called for Moses and Aaron, and said unto them, I have sinned this time: the LORD is righteous, and I and my people are wicked.” For the first time the king speaks words that sound like repentance. He summons the men he had once driven from his presence, admits sin, names the Lord as righteous, and counts himself and his people among the wicked. Never before has a plague drawn such language from him.\n\nThe confession deserves a careful hearing, and a careful hearing finds cracks in it. “This time” limits the admission to one occasion, as if the earlier refusals had been reasonable. The sentence says nothing of a change of purpose, of what he will now do about the Hebrews. The Hebrew also uses the definite article for both verdicts, so he pronounces the Lord the righteous party and his own nation the guilty party, a sentence that sounds complete but commits Pharaoh to nothing.\n\nScripture knows many confessions of this kind. Saul said “I have sinned” and asked to be honoured before the elders (1 Samuel 15:24-30), and Judas said it and went away to despair (Matthew 27:4). David’s “I have sinned against the LORD” was followed by a broken heart and a changed life (2 Samuel 12:13; Psalm 51:4). Paul draws the distinction between godly sorrow that leads to repentance and the sorrow of the world that works death (2 Corinthians 7:10). Pharaoh’s sorrow is of the second kind: it is sorrow over thunder.\n\nYet the words themselves were true. The Lord is righteous, and Egypt had acted wickedly. Other foreigners praise the LORD in similar terms and mean it, as Jethro did after the deliverance (18:10-11) and Nebuchadnezzar after his humbling (Daniel 4:34-35). A conviction that goes no further than words remains a conviction, and God is patient with it. What was missing was the surrender that makes confession real.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "חָטָאתִי הַפָּעַם (chatati happaam) — I have sinned this time",
+          "explanation": "The verb means to miss the mark, to fail in obligation to another. The confession is a standard formula, found on the lips of Achan and Saul as well. The qualifier happaam, “this time,” narrows the scope and gives the admission a bargaining tone, as if one lapse were being conceded.",
+          "scriptureReferences": [
+            "Joshua 7:20",
+            "1 Samuel 26:21"
+          ]
+        },
+        {
+          "term": "הַצַּדִּיק (hatstsaddiq) — the righteous one",
+          "explanation": "The article makes the claim definite: the Lord is the righteous one, the one in the right. Pharaoh uses the same article for the wicked, so that the contrast is stated as a verdict. Righteousness here is a legal and moral category, the judge being in the right and the accused in the wrong.",
+          "scriptureReferences": [
+            "Deuteronomy 32:4",
+            "Psalm 145:17"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 9:28",
+      "bibleText": "Intreat the LORD (for it is enough) that there be no more mighty thunderings and hail; and I will let you go, and ye shall stay no longer.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 8:8",
+        "Exodus 8:28",
+        "Numbers 21:7",
+        "1 Kings 13:6",
+        "Acts 8:24"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“Intreat the LORD (for it is enough) that there be no more mighty thunderings and hail; and I will let you go, and ye shall stay no longer.” Pharaoh’s sorrow turns quickly into a request, and the request into a bargain. He asks Moses to pray, which is a notable step: he now acknowledges that the Lord answers prayer. He then promises release in exchange for relief.\n\nThe parenthesis “for it is enough” is revealing. In Hebrew the word means “much, plenty,” and Pharaoh uses it to mean that he has suffered enough. The measure is taken from his own comfort. He has not yet asked what the Lord requires, only what he can bear.\n\nThe phrase translated “mighty thunderings” is literally “voices of God.” Pharaoh calls the thunder by this name, which means that he has seen the storm for what it is. He recognizes the voice of God in the thunder and does not obey it. The same error is described in the Gospels when the crowd heard a voice from heaven and said it had thundered (John 12:28-29).\n\nHis promise is repeated twice, “I will let you go” and “ye shall stay no longer,” and both times it stands conditional on the storm ending. Earlier he had bargained the same way after the frogs and the flies (8:8, 28), and each time the promise lasted only as long as the relief. Pharaoh was willing to use the prayers of God’s servant, but he was not willing to be changed by them. Later, Simon the sorcerer asks the apostles to pray that nothing befall him, yet his heart is still bound in iniquity (Acts 8:24).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הַעְתִּירוּ (haatiru) — entreat, pray earnestly",
+          "explanation": "The verb belongs to the vocabulary of intercession and is used when a person asks another to plead on his behalf. Pharaoh had used it after the frogs and now repeats it, and Moses answers it with prayer each time. It is the word later used for Isaac’s prayer for Rebekah, so it names real prayer and not just polite asking.",
+          "scriptureReferences": [
+            "Exodus 8:8",
+            "Genesis 25:21"
+          ]
+        },
+        {
+          "term": "קֹלֹת אֱלֹהִים (qolot Elohim) — voices of God",
+          "explanation": "The phrase puts the plural of voice beside the word for God, and the King James Version renders it as mighty thunderings. The Hebrew can intensify a noun by adding God’s name, yet the literal wording stays in the ear: Pharaoh describes the thunder as God speaking. That is a striking admission from a king who had said he did not know the LORD.",
+          "scriptureReferences": [
+            "Exodus 5:2",
+            "1 Samuel 12:17"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 9:29",
+      "bibleText": "And Moses said unto him, As soon as I am gone out of the city, I will spread abroad my hands unto the LORD; and the thunder shall cease, neither shall there be any more hail; that thou mayest know how that the earth is the LORD'S.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "1 Kings 8:22",
+        "Ezra 9:5",
+        "Psalm 24:1",
+        "1 Corinthians 10:26",
+        "Exodus 17:11-12"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“As soon as I am gone out of the city, I will spread abroad my hands unto the LORD; and the thunder shall cease.” Moses accepts the request and promises the result, and he says exactly when and where he will pray. He will go out of the city. The city was crowded with temples, and praying outside it may have marked a clean break from that setting. At the least it ensured that the answer could not be credited to any shrine inside the walls.\n\nThe gesture of spread hands is the posture of Israelite prayer, palms open and lifted toward heaven. Solomon would pray this way at the dedication of the temple, and Ezra at his confession (1 Kings 8:22; Ezra 9:5). Moses’ hands had before been raised with a rod to bring judgment, and now they are raised empty to ask for mercy. The same hands that call down the storm can stop it, and in both cases the power is the Lord’s.\n\nMoses states the purpose of the miracle: “that thou mayest know how that the earth is the LORD’S.” Here is the root claim behind the contest. Egypt’s gods claimed the Nile, the sky, and the soil. Moses says all of it belongs to the Lord. The Psalmist puts the same claim in song, “The earth is the LORD’S, and the fulness thereof” (Psalm 24:1), and Paul uses the line to settle how Christians should view creation’s gifts (1 Corinthians 10:26).\n\nThe offer shows Moses’ trust that the storm will obey the moment he prays. It also shows his integrity: he does not use his power to press a bargain. He prays so that Pharaoh will learn who owns the world, whatever the king decides next.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "פָּרַשׂ כַּפַּיִם (paras kappayim) — to spread the palms",
+          "explanation": "The phrase describes the open-handed posture of prayer. The verb is used for spreading a net or a cloth, so the hands are laid open like a spread cloth before God. It is the picture of someone who comes with nothing in his hands and asks for help from heaven.",
+          "scriptureReferences": [
+            "1 Kings 8:38",
+            "Isaiah 1:15"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 9:30",
+      "bibleText": "But as for thee and thy servants, I know that ye will not yet fear the LORD God.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Proverbs 1:7",
+        "Isaiah 26:10",
+        "Exodus 10:3",
+        "James 2:19",
+        "John 12:37"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“But as for thee and thy servants, I know that ye will not yet fear the LORD God.” Moses answers Pharaoh’s promise with a plain statement of what he expects. He will pray and the storm will end, and he does not expect repentance to follow. The reply avoids two traps: it does not pretend the confession was sincere, and it does not refuse the prayer on that ground.\n\nThe word “yet” gives the verse a measure of hope. It reads “not yet,” which leaves open the possibility that the fear of the Lord might arrive later, though the pattern so far makes it unlikely. Moses has watched the king long enough to know the rhythm of his responses. The servants are included because they will share in the hardening, as verse 34 shows.\n\nMoses joins the covenant name to the general word for God, a pairing that is rare outside the opening chapters of Genesis. In verse 27 Pharaoh used the covenant name alone; Moses answers with the fuller title, as though the One whom the king has just called righteous is also the God who made and rules all things. The fear in question is not terror. Pharaoh was terrified, yet even the demons believe and shudder (James 2:19), and neither gives obedience. Fear of the LORD that is real shows itself as the servants’ did in verse 20, by doing what He says.\n\nThe fear of the Lord, Proverbs says, is the beginning of knowledge (Proverbs 1:7). Pharaoh had been given knowledge without the beginning that makes it live. Isaiah observes the same pattern when he says that even if favour is shown to the wicked, he will not learn righteousness (Isaiah 26:10). Moses prays knowing this, since mercy does not wait for a good outcome before it acts.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "טֶרֶם (terem) — not yet",
+          "explanation": "The particle looks forward from the present and marks a point that has not yet been reached. It is often used for events still to come, so in this verse it leaves the door barely open for a change of heart that the king has not shown. Its force is gentle but accurate, a realistic forecast and not a final verdict.",
+          "scriptureReferences": [
+            "Genesis 2:5",
+            "Exodus 10:7"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 9:31",
+      "bibleText": "And the flax and the barley was smitten: for the barley was in the ear, and the flax was bolled.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 13:4",
+        "Exodus 12:2",
+        "Ruth 1:22",
+        "Exodus 9:25",
+        "Joel 1:10-11"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“And the flax and the barley was smitten: for the barley was in the ear, and the flax was bolled.” The narrator steps aside from the main line to give a note on agriculture, and the note carries information about the season. Barley was in the ear and flax was in flower or in stalk, a combination that fits the end of winter in Egypt, around late January or February. The storm fell at the one moment when these two crops were most exposed.\n\nBoth crops mattered. Flax produced linen, the cloth of Egyptian priests, of mummy wrappings, and of fine clothing across the land. Barley supplied bread for the poor and the common grain for beer, which was a staple of the Egyptian diet. The loss of both struck at clothing, food, and drink, along with some of the temple supplies.\n\nThe word for “in the ear” is aviv, which gives the name to the month of Abib in which Israel will leave Egypt (13:4). Barley in the ear marks the start of the spring season, and later Israel’s calendar would be set by it. A word now used for a ruined crop soon becomes the name of the month of deliverance. The same season that brought the plague also brought the exodus, and the barley that was struck in this chapter would be waving in the field when the people marched out.\n\nThe detail also shows the writer’s accuracy. The storm is dated by what it destroyed, and what survived is named in the next verse. This is the work of someone who lived close to the land and knew its rhythm, and not of a later author tidying up a legend.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אָבִיב (aviv) — ear of grain, young barley",
+          "explanation": "Aviv names barley in its green, ripening stage, when the ear has formed but the grain is soft. It later gives its name to the month in which Israel left Egypt and to the spring season. In this verse it dates the plague, and in the following chapters it links the story of the plagues to the story of the Passover.",
+          "scriptureReferences": [
+            "Exodus 13:4",
+            "Exodus 23:15"
+          ]
+        },
+        {
+          "term": "פִּשְׁתָּה (pishtah) — flax",
+          "explanation": "The word names the plant that gave linen. Flax is mentioned again when Rahab hid the spies under stalks of it on her roof, and in Proverbs where a capable woman works wool and flax. The linen it provided was central to Egyptian priestly dress, so the loss of the flax is felt in the temples as well as in the markets.",
+          "scriptureReferences": [
+            "Joshua 2:6",
+            "Proverbs 31:13"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 9:32",
+      "bibleText": "But the wheat and the rie were not smitten: for they were not grown up.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 10:5",
+        "Exodus 10:12",
+        "Isaiah 28:25",
+        "Ezekiel 4:9",
+        "Exodus 9:31"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“But the wheat and the rie were not smitten: for they were not grown up.” The sentence is short and counts as a mercy. Two grains that ripened later in the season were still low in the field, and the hail passed over them. The Hebrew describes them as “late” or “dark,” a word that points to the way they sprouted after the barley and flax. Their lateness saved them.\n\nThe second crop, which the King James Version calls rye, was most likely spelt or emmer, a hardy wheat that was common in Egypt. Rye was not a crop of the Nile valley. The older English word has misled many readers, and the more probable identification is a type of wheat that grew in the same field as the other.\n\nThe survival of these crops keeps the plague within bounds. Egypt is left with food, which means that the nation is not yet at the end of its resources. The Lord disciplines with measure. Each blow has taken away something and left something, giving the people time to reflect on what they have lost and what they still have. It also sets up the next plague: the locusts will come and eat what the hail had left (10:5, 12).\n\nThere is a lesson about timing here. The same storm that wrecked the ripe plants spared the unripe ones, and what looked like weakness became protection. The little detail shows a world in which the Lord’s judgments take account of the seasons He made. No part of the plague is random. It reaches exactly as far as His word has set it.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אֲפִילֹת (afilot) — late-growing",
+          "explanation": "This adjective appears only here. It comes from a root for darkness or lateness, and it describes crops whose growth lagged behind the others. Because of the delay they were still tender and low when the storm struck, and so they were saved.",
+          "scriptureReferences": [
+            "Exodus 9:31"
+          ]
+        },
+        {
+          "term": "כֻּסֶּמֶת (kussemet) — spelt, emmer",
+          "explanation": "This is a hardy wheat that tolerated poor soil. It appears in Isaiah’s description of a farmer sowing his fields in order, and in Ezekiel’s list of grains for a siege loaf. The King James rendering as rye is a guess from a time when the plant was not well identified.",
+          "scriptureReferences": [
+            "Isaiah 28:25",
+            "Ezekiel 4:9"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 9:33",
+      "bibleText": "And Moses went out of the city from Pharaoh, and spread abroad his hands unto the LORD: and the thunders and hail ceased, and the rain was not poured upon the earth.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "James 5:16-18",
+        "1 Samuel 12:17-18",
+        "Exodus 8:12",
+        "Exodus 8:30",
+        "Numbers 11:2"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“And Moses went out of the city from Pharaoh, and spread abroad his hands unto the LORD: and the thunders and hail ceased, and the rain was not poured upon the earth.” The prayer of verse 29 is now told in one sentence, and the answer is as quick as the promise. Moses had said that when he left the city he would pray, and the narrator confirms that he did exactly that. The storm stopped when he asked, which settles the question of who had been sending it.\n\nThe verse carries an irony. Moses himself had lifted his rod to call the storm, and now with open hands he calls it off. Egypt’s court had seen a man who could command thunder and who could also stop it. Neither action was done by his own strength. Both were petitions answered, a point that Moses has already made by saying the earth is the Lord’s.\n\nThe verb for the rain being “poured” describes liquid flowing out in torrents. It is used elsewhere of the Lord’s anger being poured out, so the cessation of the rain is the cessation of wrath, and the sudden calm is a mercy that follows a prayer. James holds up Elijah’s rain and drought as proof of the power of a righteous man’s prayer (James 5:16-18), and Samuel also called for thunder and rain in answer to Israel’s sin (1 Samuel 12:17-18). Moses’ prayer belongs in that line.\n\nThe point is not that prayer controls the weather but that God hears. His servant asked in faith, and the Lord granted the request, giving Pharaoh one more occasion to see His goodness.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "נִתַּךְ (nittakh) — was poured out",
+          "explanation": "The verb describes something flowing out in a stream. It is used for metal melted and poured, for rain that streams down, and in the prophets for the Lord’s anger poured out on a city. When the rain stops, the word suggests that a stream of judgment has been shut off, and the wrath that was poured out is withdrawn.",
+          "scriptureReferences": [
+            "Jeremiah 42:18",
+            "2 Chronicles 34:21"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 9:34",
+      "bibleText": "And when Pharaoh saw that the rain and the hail and the thunders were ceased, he sinned yet more, and hardened his heart, he and his servants.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Ecclesiastes 8:11",
+        "Romans 2:5",
+        "Hebrews 3:13-15",
+        "Exodus 8:15",
+        "Proverbs 28:14"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“And when Pharaoh saw that the rain and the hail and the thunders were ceased, he sinned yet more, and hardened his heart, he and his servants.” The test of the confession arrives the moment relief does. The king who had said “I have sinned” now sins again, and the writer uses the word “more” to show that this is an increase, not a repeat. He adds a fresh refusal to the earlier ones.\n\nThe key phrase is that Pharaoh “saw” the storm ended. His action follows his observation: he reads the calm as a release from obligation, and the pressure that had pulled out a confession had gone. The verb for hardened is the one meaning to make heavy or dull, and it is Pharaoh who does it. This is a plain statement that he hardened his own heart, and it comes after the LORD’s act in verse 12. Divine hardening did not remove his choice; he was still able to make his own heart heavy afterward, and the narrator shows him doing it.\n\nThe Lord had given the relief as mercy, and the king took it as permission. Ecclesiastes names the effect: because the sentence against an evil work is not executed quickly, the heart of the sons of men is fully set in them to do evil (Ecclesiastes 8:11). Paul speaks of a hard and impenitent heart storing up wrath against the day of wrath (Romans 2:5), and the writer to the Hebrews warns his readers not to harden their hearts as in the rebellion, while it is still called Today (Hebrews 3:13-15).\n\nThe servants share in his stubbornness. Those who had been warned to protect their cattle and who now see the storm gone join their master in hardness. A court that follows its king into refusal ends by sharing his fate, and the mercy once received becomes the weight that sinks them.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיֹּסֶף לַחֲטֹא (vayyosef lachato) — and he added to sin",
+          "explanation": "The verb means to add or to do again, so the phrase describes sin that piles on sin. It is used elsewhere for Israel adding to its sins by asking for a king, as Samuel noted, and for Pharaoh’s next step. The wording shows that he moved beyond his earlier faults rather than remaining where he stood.",
+          "scriptureReferences": [
+            "1 Samuel 12:19",
+            "Isaiah 30:1"
+          ]
+        },
+        {
+          "term": "וַיַּכְבֵּד (vayakhbed) — and he made heavy",
+          "explanation": "The verb comes from the root meaning heavy, weighty, or dull. In the hiphil it says that Pharaoh made his own heart slow to respond, as a limb becomes numb. The subject is the king himself, which matches the earlier statements that he hardened his heart after the frogs and flies.",
+          "scriptureReferences": [
+            "Exodus 8:15",
+            "Exodus 8:32"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 9:35",
+      "bibleText": "And the heart of Pharaoh was hardened, neither would he let the children of Israel go; as the LORD had spoken by Moses.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 4:21",
+        "Exodus 7:4",
+        "Exodus 10:1",
+        "Romans 9:18",
+        "Proverbs 29:1"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“And the heart of Pharaoh was hardened, neither would he let the children of Israel go; as the LORD had spoken by Moses.” The chapter closes with the same refusal that opened the cycle. The sixth and seventh plagues had been heavy blows and a full confession had been spoken, yet the result was the same as before. The king’s heart is firm, and the people stay in Egypt.\n\nThe verb here is the one that means made strong, so Pharaoh’s heart is stiffened into a fixed position. It differs from the verb of verse 34, which describes the king’s own act. The narrator moves from what Pharaoh did to what he became, and the language is passive, which leaves room for the Lord’s confirming hand without cancelling the king’s responsibility. The two statements stand side by side because both are true.\n\nThe final phrase, “as the LORD had spoken by Moses,” looks back to the warnings at the burning bush and at the first meeting. Literally it says “by the hand of Moses,” which links the prophecy to the human servant who carried it. God’s foreknowledge is not the same as compulsion. He told Moses what the king would do, and the king did it. The foretelling let Israel see that its release did not depend on Pharaoh’s change of heart but on God’s own power.\n\nFrom the next chapter on, the narrator names the LORD as the one who hardens (10:1, 20, 27; 11:10), and Pharaoh’s own act is not named again in the plague accounts, as though the window for his choosing were closing. The closing of the chapter leaves the story open and sharpens its tension. Seven plagues have failed to move a hard heart, and three remain. Paul sums up this pattern in his teaching that God has mercy on whom He wills and hardens whom He wills (Romans 9:18), a statement that has to be read together with the Lord’s repeated invitations in this story. The door of mercy was open throughout, and the hardening closed it only after it had been resisted.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "בְּיַד־מֹשֶׁה (beyad-Moshe) — by the hand of Moses",
+          "explanation": "The Hebrew idiom speaks of speaking or acting through someone’s hand, meaning by his agency. It is used for the law that came through Moses and for the Lord’s word carried by prophets. Here it says that the word of God was delivered through a human servant who stood as His messenger and whose hand also did the signs.",
+          "scriptureReferences": [
+            "Leviticus 10:11",
+            "Numbers 4:37"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    }
+  ],
+  "symbols": [],
+  "charts": [],
+  "images": [],
+  "crossReferences": [
+    "Romans 9:17-18",
+    "Psalm 78:47-51",
+    "Psalm 105:32-33",
+    "1 Samuel 6:6",
+    "Hebrews 3:12-15",
+    "Revelation 16:21",
+    "Joshua 2:9-11"
+  ],
+  "relatedConnections": [
+    {
+      "sourceText": "Exodus 9:16",
+      "relatedText": "Romans 9:17",
+      "sources": []
+    },
+    {
+      "sourceText": "Exodus 9:12",
+      "relatedText": "Hebrews 3:13",
+      "sources": []
+    },
+    {
+      "sourceText": "Exodus 9:23-24",
+      "relatedText": "Revelation 16:21",
+      "sources": []
+    }
+  ],
+  "teachingNotes": {
+    "openingQuestion": "What happens inside a person who keeps saying no to God after the evidence has become plain?",
+    "mainPoint": "The LORD reveals His power and justice over Egypt’s wealth, bodies, and skies, protects His people, and offers mercy even in judgment, while Pharaoh’s repeated self-hardening ripens into a fixed resistance that God finally confirms.",
+    "keyVerses": [
+      "Exodus 9:12",
+      "Exodus 9:16",
+      "Exodus 9:20-21",
+      "Exodus 9:27"
+    ],
+    "importantTerms": [
+      "murrain",
+      "sever",
+      "hardened",
+      "raised thee up",
+      "feared the word of the LORD",
+      "I have sinned this time"
+    ],
+    "discussionQuestions": [
+      "Why does Pharaoh send to check on Israel’s cattle (v. 7), and why does the evidence change nothing?",
+      "How does the order of hardening statements before and after verse 12 help us understand God’s part in Pharaoh’s stubbornness?",
+      "What does verse 16, as Paul uses it in Romans 9:17, teach about God’s sovereignty, and what does it not teach?",
+      "What does the warning to shelter (vv. 19-21) reveal about God’s character, and how did different Egyptians respond?",
+      "How can we tell the difference between Pharaoh’s confession in verse 27 and true repentance?"
+    ],
+    "commonMisunderstandings": [
+      "God did not create Pharaoh to be lost; Pharaoh hardened his own heart repeatedly before the LORD confirmed the course he had chosen.",
+      "Romans 9:17 does not teach that individuals are decreed to damnation; it shows God’s freedom to use even a proud ruler’s resistance to make His name known.",
+      "Saying “I have sinned” is not the same as repenting; Pharaoh’s words came from fear of the storm and vanished when it ended.",
+      "The word “all” in verses 6 and 25 describes sweeping devastation of what was in the field, not the death of every animal in Egypt, as later verses show."
+    ],
+    "emphasis": "Keep God’s patience and mercy in view alongside His judgment. The plagues escalate, yet each comes with warning, and the hail comes with instructions for escape. Show that hardening is a process the human heart begins and God at last confirms, so the urgent call of Hebrews 3 applies: today, if you hear His voice, do not harden your heart.",
+    "closingAppeal": "The God who warned Egypt to shelter still warns before judgment and still provides a refuge in Christ. Will you take His word to heart while it can still soften you?"
+  },
+  "evangelisticNotes": {
+    "mainDoctrinalTheme": "God patiently sends light and warning before judgment; those who fear His word find shelter, while persistent refusal hardens the heart until it is confirmed in its choice.",
+    "keyBibleTexts": [
+      "Exodus 9:19-21",
+      "Exodus 9:34",
+      "Hebrews 3:15",
+      "2 Peter 3:9"
+    ],
+    "flow": [
+      "God gave Pharaoh repeated evidence and repeated opportunity to obey.",
+      "Each refusal made the next one easier, until God confirmed the course Pharaoh had chosen.",
+      "Even in judgment God warned the Egyptians how to be saved, and some feared His word and lived.",
+      "Pharaoh confessed his sin under pressure, yet returned to it the moment relief came.",
+      "Today God offers shelter in Christ and calls every hearer not to harden the heart."
+    ],
+    "simpleIllustrations": [
+      "The same sun that melts wax hardens clay. The difference lies in the material. God’s light fell on Pharaoh again and again, and his resistance turned it into hardening.",
+      "A storm warning on the radio saves only those who act on it. Some Egyptians drove their cattle into barns; others left them in the field because they did not believe the forecast."
+    ],
+    "appealQuestion": "God’s warning has reached you; will you take shelter in Christ now, while your heart is still tender to His voice?",
+    "cautions": [
+      "Do not present the hardening as arbitrary; stress Pharaoh’s repeated choices and God’s repeated mercies.",
+      "Do not use Romans 9:17 to teach that some are born doomed; Scripture says God desires all to repent.",
+      "Avoid fear-driven appeals that produce Pharaoh-like confessions; invite a response of trust and obedience."
+    ],
+    "sources": []
+  },
+  "reflectionQuestions": [
+    "Where have I said no to God so often that saying no has begun to feel natural?",
+    "Do I fear the word of the LORD enough to act on it before I see the storm?",
+    "When I confess sin, am I sorry for the sin itself or only for its consequences?",
+    "How does it steady me that God can sever between His people and the world in times of judgment?",
+    "What would it look like for me to hear God’s voice today with a soft heart?"
+  ],
+  "sources": []
+}

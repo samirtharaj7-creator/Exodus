@@ -1,0 +1,1331 @@
+{
+  "chapterNumber": 1,
+  "title": "Israel Multiplies Under Oppression",
+  "summary": "Jacob’s family becomes a teeming people in Egypt; a fearful new king enslaves them and orders infanticide, but God-fearing midwives defy him.",
+  "historicalContext": "The chapter bridges the generations between Jacob’s descent into Egypt and the birth of Moses. Jacob’s family had settled in Goshen, the pastoral land of the eastern Nile Delta, under the favour of Joseph’s Pharaoh (Genesis 47:11, 27). Genesis had already foretold that Abraham’s seed would be strangers in a land not theirs and be afflicted there before coming out with great substance (Genesis 15:13-14). Reckoning from 1 Kings 6:1, the Exodus falls in the middle of the fifteenth century BC, which places Joseph in the period when Asiatic Hyksos rulers held the Delta. When native Egyptian kings of the Eighteenth Dynasty drove the Hyksos out, suspicion of Asiatic settlers ran high, and a Semitic people favoured by the old regime would look like a security risk. State building projects relied on conscripted gangs; a Theban tomb painting from this dynasty shows foreign labourers moulding bricks while overseers stand by with rods.",
+  "literaryContext": "Exodus opens with “and,” continuing the story of Genesis rather than beginning a new one. Verses 1-7 form a prologue that echoes the family register of Genesis 46 and the creation blessing of Genesis 1:28, so that Israel’s growth reads as the promise to the patriarchs coming true. The rest of the chapter traces three escalating measures by an unnamed king: forced labour (vv. 8-14), secret murder through the midwives (vv. 15-21), and an open decree to drown every son (v. 22). Each measure fails, and the refrain of multiplication returns after the first two. God appears by name only when the midwives fear him, yet his hand is felt throughout. Several threads introduced here run through the book: knowing (the king knew not Joseph; later he will say he knows not the LORD, 5:2), serving Pharaoh or serving God, building for a tyrant or for the tabernacle, and the river as an instrument of death that becomes the scene of rescue in chapter 2.",
+  "themes": [
+    "God’s creation blessing on Abraham’s seed",
+    "Fear-driven tyranny against God’s people",
+    "Affliction that multiplies the faithful",
+    "The fear of God above the command of kings",
+    "Providence at work behind a silent heaven",
+    "The ancient war against the promised seed"
+  ],
+  "outline": [
+    {
+      "range": "1:1-7",
+      "title": "From Seventy Souls to a Filled Land",
+      "summary": "The sons of Jacob who entered Egypt are named, the founding generation dies, and their descendants multiply until the land is full of them."
+    },
+    {
+      "range": "1:8-14",
+      "title": "A New King and Bitter Bondage",
+      "summary": "A king who does not acknowledge Joseph treats Israel as a threat, conscripts them to build store cities, and, when they keep growing, makes their lives bitter with rigorous labour."
+    },
+    {
+      "range": "1:15-21",
+      "title": "Midwives Who Feared God",
+      "summary": "Shiphrah and Puah refuse the king’s order to kill Hebrew boys at birth, and God rewards their reverence with households of their own while the people grow mightier still."
+    },
+    {
+      "range": "1:22",
+      "title": "Death Decreed at the River",
+      "summary": "Pharaoh commands all his people to throw every newborn son into the Nile, setting the stage for the birth of Moses."
+    }
+  ],
+  "verses": [
+    {
+      "verse": "Exodus 1:1",
+      "bibleText": "Now these are the names of the children of Israel, which came into Egypt; every man and his household came with Jacob.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 46:8",
+        "Genesis 46:3-4",
+        "Genesis 32:28",
+        "Acts 7:14-15",
+        "Psalm 105:23"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Exodus begins with a small Hebrew conjunction, rendered “Now” in the KJV but meaning simply “and.” The word tells the reader that this book continues a story already under way. Its first line, “these are the names of the children of Israel, which came into Egypt,” repeats almost word for word the heading of the family register in Genesis 46:8. The reader is taken back to the day Jacob crossed into Goshen, still holding the Lord’s pledge from Beersheba: “I will there make of thee a great nation” (Genesis 46:3).\n\nBoth names of the patriarch stand in this single verse. “Israel” is the name God gave him after the night of wrestling at the Jabbok (Genesis 32:28), and here it already carries a hint of the nation his sons will become. “Jacob” keeps the aged father in view, the man who travelled south in the wagons Pharaoh sent. The phrase “every man and his household” shows that the move was a migration of whole families. Wives, children, servants, and flocks went down together (Genesis 46:5-7; 47:1). From Noah’s ark to Abraham’s circumcised household, God’s dealings had always gathered families, and this one is no exception.\n\nNames carry weight in this book. Its Hebrew title, Shemot, “Names,” is taken from this opening line. The king of Egypt will never be named in these chapters, while Jacob’s sons, two humble midwives, and the child drawn from the water all are. At the bush God will make his own name known (3:13-15). The Lord keeps a register of those who belong to him (Isaiah 49:16; Luke 10:20), and the story of redemption begins by calling a family by name before it is ever counted as a people.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וְאֵלֶּה שְׁמוֹת (we’elleh shemot) — Now these are the names",
+          "explanation": "The opening words give the book its Hebrew title, Shemot. The same formula heads the register of Jacob’s family in Genesis 46:8 and the Levite genealogy in Exodus 6:16. The leading “and” ties Exodus to Genesis as one continuing narrative. The Greek translators instead named the book after its great event, Exodos, “a going out,” the word Luke uses for the departure Jesus would accomplish at Jerusalem (Luke 9:31).",
+          "scriptureReferences": [
+            "Genesis 46:8",
+            "Exodus 6:16",
+            "Luke 9:31"
+          ]
+        },
+        {
+          "term": "וּבֵיתוֹ (uveto) — and his household",
+          "explanation": "Bayit means a house, but it often denotes the family that lives in it, servants included. Each son came with his own household, so the migration was larger than the twelve names suggest. The word will return at the end of the chapter, where God makes “houses” for the midwives (v. 21). Joshua later chose the same unit for covenant loyalty: “as for me and my house” (Joshua 24:15).",
+          "scriptureReferences": [
+            "Genesis 7:1",
+            "Exodus 1:21",
+            "Joshua 24:15"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 1:2",
+      "bibleText": "Reuben, Simeon, Levi, and Judah,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 29:31-35",
+        "Genesis 49:3-10",
+        "1 Chronicles 5:1-2",
+        "Hebrews 7:14"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The list opens with the first four sons Leah bore to Jacob (Genesis 29:31-35). The order follows the grouping by mothers found in Genesis 35:23-26, beginning with the senior wife.\n\nThese four names carry mixed histories. Reuben lost the birthright by defiling his father’s bed (Genesis 35:22; 49:3-4; 1 Chronicles 5:1-2). Simeon and Levi had butchered the men of Shechem (Genesis 34:25-30). Yet Levi’s line would produce Moses, Aaron, and the priesthood, and Judah would become the royal tribe from which, as Jacob foretold, the sceptre would not depart until Shiloh came (Genesis 49:10). From that tribe Christ himself sprang (Hebrews 7:14). God builds his people out of flawed men.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "יְהוּדָה (yehudah) — Judah",
+          "explanation": "Leah named her fourth son with the words “Now will I praise the LORD” (Genesis 29:35), linking the name with the verb for praise. Jacob’s blessing plays on the same sound: “thou art he whom thy brethren shall praise” (Genesis 49:8). The New Testament crowns the line with Christ, “the Lion of the tribe of Juda” (Revelation 5:5).",
+          "scriptureReferences": [
+            "Genesis 29:35",
+            "Genesis 49:8",
+            "Revelation 5:5"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 1:3",
+      "bibleText": "Issachar, Zebulun, and Benjamin,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 30:17-20",
+        "Genesis 35:16-19",
+        "Philippians 3:5"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Issachar and Zebulun complete the list of Leah’s sons. They were born after a pause in her childbearing, when the rivalry between the sisters had spilled into bargaining over mandrakes (Genesis 30:14-20). Benjamin, Rachel’s second son, follows. His birth on the road near Bethlehem cost his mother her life (Genesis 35:16-19).\n\nJoseph, Rachel’s firstborn, is missing from the line because he “was in Egypt already” (v. 5). Benjamin’s tribe would later give Israel its first king and, centuries afterward, the apostle Paul (Philippians 3:5).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "בִּנְיָמִן (binyamin) — Benjamin",
+          "explanation": "As her life ebbed away, Rachel called the child Ben-oni, “son of my sorrow,” but Jacob renamed him Benjamin, “son of the right hand” (Genesis 35:18). The right hand is the place of honour and strength, an idea a psalmist applies to the one God makes strong for himself (Psalm 80:17).",
+          "scriptureReferences": [
+            "Genesis 35:18",
+            "Psalm 80:17"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 1:4",
+      "bibleText": "Dan, and Naphtali, Gad, and Asher.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 30:1-13",
+        "Genesis 35:25-26",
+        "Numbers 2:25-31",
+        "Revelation 21:12"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The last four names belong to the sons of the two handmaids. Dan and Naphtali were born to Bilhah, Rachel’s maid, and Gad and Asher to Zilpah, Leah’s maid, during the years when the two wives competed for Jacob’s affection (Genesis 30:1-13). Their mothers had no standing as full wives, yet the sons appear in the register on equal footing with the rest. Each would head a tribe, receive an inheritance in the land, and later camp around the tabernacle under his own banner (Numbers 2).\n\nThe arrangement of the list—Leah’s sons, Rachel’s son, then the handmaids’ sons—reflects the household’s order without lowering anyone’s place in the covenant. The New Jerusalem bears the names of all the tribes on its gates (Revelation 21:12).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אָשֵׁר (asher) — Asher",
+          "explanation": "Leah greeted Zilpah’s second son with “Happy am I,” and named him Asher (Genesis 30:13). The name shares its sound with ’ashre, “blessed” or “happy,” the word that opens the Psalter (Psalm 1:1). Moses’ blessing later prays that Asher be “blessed with children” (Deuteronomy 33:24), fitting for a chapter about multiplication.",
+          "scriptureReferences": [
+            "Genesis 30:13",
+            "Psalm 1:1",
+            "Deuteronomy 33:24"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 1:5",
+      "bibleText": "And all the souls that came out of the loins of Jacob were seventy souls: for Joseph was in Egypt already.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 46:26-27",
+        "Deuteronomy 10:22",
+        "Acts 7:14",
+        "Genesis 45:5-8",
+        "Psalm 105:17"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The family’s size is stated so that its growth can be measured. “Seventy souls” came out of Jacob’s loins, a number taken from the register in Genesis 46:26-27, which counts sixty-six descendants who travelled with him and then adds Jacob, Joseph, and Joseph’s two sons. The Greek translation and Stephen’s speech give seventy-five (Acts 7:14), because the Greek text of Genesis 46:20 lists several additional grandsons of Joseph. The two figures reflect different ways of counting the same household, not a conflict over facts.\n\nThe number is small on purpose. Within a few centuries this household will leave Egypt with about six hundred thousand men on foot besides children (12:37), and Moses later reminds Israel of the contrast: “Thy fathers went down into Egypt with threescore and ten persons; and now the LORD thy God hath made thee as the stars of heaven for multitude” (Deuteronomy 10:22). The star-promise given to Abraham (Genesis 15:5) is being kept.\n\n“For Joseph was in Egypt already” compresses the whole Joseph story into a clause. God had sent him ahead, through betrayal, slavery, and prison, to preserve life (Genesis 45:5-8; Psalm 105:17). Before the family needed a refuge, God had placed their brother at Pharaoh’s right hand. The providence that prepares a place before the need arises is the same providence Jesus spoke of when he promised to go and prepare a place for his disciples (John 14:2-3).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "נֶפֶשׁ (nefesh) — souls",
+          "explanation": "Here the singular noun is used collectively for the whole company: “all the soul” that came from Jacob. Nefesh in such counts means living persons, individuals who can be numbered, as in Genesis 46:26. Since Adam “became a living soul” when God breathed into dust (Genesis 2:7), the word describes the whole living being and does not imply an immortal part that survives apart from the body. Stephen’s Greek equivalent, psychai, is used the same way in Acts 7:14.",
+          "scriptureReferences": [
+            "Genesis 46:26",
+            "Genesis 2:7",
+            "Acts 7:14"
+          ]
+        },
+        {
+          "term": "יֶרֶךְ (yerekh) — loins",
+          "explanation": "Literally “thigh,” used as a modest idiom for procreative power, so “those who came out of Jacob’s thigh” are his physical descendants (Genesis 46:26). The word recalls Peniel, where Jacob’s thigh was touched and he received the name Israel (Genesis 32:25-28). It also appears in oath-taking “under the thigh” (Genesis 24:2), an oath tied to posterity.",
+          "scriptureReferences": [
+            "Genesis 32:25-28",
+            "Genesis 24:2"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 1:6",
+      "bibleText": "And Joseph died, and all his brethren, and all that generation.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 50:24-26",
+        "Judges 2:8-10",
+        "Hebrews 11:22",
+        "Exodus 13:19",
+        "Daniel 12:2"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "In one sentence the narrator closes an era. “Joseph died,” at a hundred and ten years (Genesis 50:26), and so did his brothers and the whole generation that remembered the famine, the reunion, and the welcome of Pharaoh. The verse passes over many decades without comment. Death came to the patriarchs as it comes to all, and there is no hint here that it was a judgment; the generation that entered Egypt fared far better than the one that would later die in the wilderness.\n\nThe passing of that generation opened Israel to danger. Those who had personal ties to the Egyptian court were gone, and the reader senses that the old protections were going with them. The same pattern appears after Joshua, when “there arose another generation after them, which knew not the LORD” (Judges 2:10). Memory has to be handed on, or each new generation stands exposed.\n\nJoseph’s death was not the end of his hope. Before he died he had made his brothers swear to carry his bones up from Egypt when God visited them (Genesis 50:24-25), and Hebrews counts that request as faith (Hebrews 11:22). His coffin stayed among his people as a silent pledge of the coming exodus, and Moses would keep the promise (13:19). Scripture describes such deaths as a rest from which God’s servants will be raised at the resurrection (Daniel 12:2), and it does not picture the patriarchs living on as conscious spirits meanwhile. God’s purposes outlive the servants who carry them for a time.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיָּמָת (wayyamot) — and … died",
+          "explanation": "The verb is singular though its subject is a list: Joseph, all his brothers, and all that generation. Hebrew narrative often uses this construction to keep the leading figure at the centre, and Joseph is named first. His death completes the notice of Genesis 50:26, and the later carrying of his bones to Shechem (Joshua 24:32) shows that his faith in God’s promise was honoured.",
+          "scriptureReferences": [
+            "Genesis 50:26",
+            "Joshua 24:32"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 1:7",
+      "bibleText": "And the children of Israel were fruitful, and increased abundantly, and multiplied, and waxed exceeding mighty; and the land was filled with them.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 1:28",
+        "Genesis 35:11",
+        "Genesis 47:27",
+        "Psalm 105:24",
+        "Acts 7:17"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Against the backdrop of death in verse 6, verse 7 bursts with life. The Hebrew places “the children of Israel” first, marking a contrast: the founders died, but the people flourished. Five expressions pile up to describe the growth. They “were fruitful, and increased abundantly, and multiplied, and waxed exceeding mighty; and the land was filled with them.” No other verse in the Old Testament gathers so many words for increase in one place, and the closest parallel is the creation blessing: “Be fruitful, and multiply, and replenish the earth” (Genesis 1:28; compare 9:1, 7).\n\nThe echo is deliberate. What God spoke over the first human pair, and again over Noah’s family, he had narrowed into promises to Abraham, Isaac, and Jacob (Genesis 17:2, 6; 28:3; 35:11). In Egypt those promises were coming true. The phrase “exceeding mighty” doubles the Hebrew word for “very,” and the word behind “increased abundantly” is used elsewhere for the teeming of fish and swarming creatures. The family was multiplying so fast that observers could only compare it to a swarm. “The land” here is Goshen especially (Genesis 47:27), but the Hebrew word can also mean “the earth,” and the creation echo lets it ring with both senses.\n\nGod is not named in this verse, nor anywhere in the chapter until the midwives fear him. Yet the growth is his doing. A psalmist later summed it up: “he increased his people greatly; and made them stronger than their enemies” (Psalm 105:24). Stephen saw the same growth as a sign that “the time of the promise drew nigh, which God had sworn to Abraham” (Acts 7:17). The family of Abraham was becoming a small picture of what God intended for the whole human race, a people through whom all nations would be blessed (Genesis 12:3).\n\nThis is why Pharaoh’s opposition in the following verses is more than politics. He is setting himself against the Creator’s blessing. God’s purposes often advance without fanfare, through births in slave huts and ordinary households, long before anyone sees a burning bush or a parted sea.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיִּשְׁרְצוּ (wayyishretsu) — and increased abundantly",
+          "explanation": "The verb sharats means to swarm or teem. In Genesis it describes the waters bringing forth swarms of living creatures (Genesis 1:20) and the creeping things released from the ark (Genesis 8:17). Applied to Israel it pictures astonishing, almost uncountable growth. The same verb returns with irony in the plagues, when the river will “bring forth frogs abundantly” over Egypt (Exodus 8:3).",
+          "scriptureReferences": [
+            "Genesis 1:20",
+            "Genesis 8:17",
+            "Exodus 8:3"
+          ]
+        },
+        {
+          "term": "פָּרוּ (paru) — were fruitful",
+          "explanation": "The verb parah, to bear fruit, heads the creation blessing (Genesis 1:28) and the promise to Jacob, “be fruitful and multiply” (Genesis 35:11). Joseph had named his second son Ephraim because “God hath caused me to be fruitful in the land of my affliction” (Genesis 41:52). That phrase fits the experience of Israel in Egypt, fruitful in the very place of its suffering.",
+          "scriptureReferences": [
+            "Genesis 1:28",
+            "Genesis 35:11",
+            "Genesis 41:52"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 1:8",
+      "bibleText": "Now there arose up a new king over Egypt, which knew not Joseph.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Acts 7:18-19",
+        "Genesis 41:53-57",
+        "Exodus 5:2",
+        "Judges 2:10",
+        "John 1:10"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“Now there arose up a new king over Egypt” marks a turn in the story as sharp as any in Scripture. The verb “arose” often signals the start of a new era, and many readers take “new” to mean more than another man on the throne: a new ruling house with new policies. If the Exodus is dated, as 1 Kings 6:1 suggests, to the middle of the fifteenth century BC, Joseph’s rise most likely took place while Asiatic Hyksos kings ruled the Delta. Native Egyptian princes from Thebes later drove those foreign rulers out and founded the Eighteenth Dynasty. Such a king would view a Semitic population settled on the eastern frontier, honoured by the old regime, with suspicion. Ahmose, the founder of that line, or one of his early successors fits the description well.\n\nThe narrator never names him. Throughout Genesis and Exodus the kings of Egypt remain anonymous, while the God of Israel reveals his name and two slave midwives are remembered by theirs (v. 15). The most powerful ruler of his day is a nameless figure in God’s story.\n\n“Which knew not Joseph” is the hinge of the verse. The king may simply have lived long after Joseph, but the phrase carries more than ignorance of history. To “know” in Hebrew often includes acknowledging a claim, honouring a relationship, or owning an obligation. Joseph had saved Egypt from famine and enriched its crown (Genesis 41:53-57; 47:20). This king refused to let that debt shape his dealings with Joseph’s people. Stephen used the same words to describe the moment Israel’s fortunes turned (Acts 7:18).\n\nIngratitude has a way of becoming hostility. A nation that forgets what it owes to God’s servants will soon forget what it owes to God, and the same Pharaoh’s successor will say to Moses, “I know not the LORD” (5:2). The pattern reaches its climax in the One who came to his own and “the world knew him not” (John 1:10). Yet every attempt to erase the memory of God’s work in this book will end with Egypt being made to know that he is the LORD (7:5; 14:4).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "לֹא־יָדַע (lo’-yada‘) — knew not",
+          "explanation": "Yada‘ ranges from awareness of facts to personal acknowledgement and committed relationship. Here it explains the king’s hostility: Joseph’s service meant nothing to him. The verb becomes a theme in Exodus. Pharaoh will say “I know not the LORD” (Exodus 5:2), and God will act so that “the Egyptians shall know that I am the LORD” (Exodus 7:5). The same words describe the generation after Joshua that “knew not the LORD” (Judges 2:10).",
+          "scriptureReferences": [
+            "Exodus 5:2",
+            "Exodus 7:5",
+            "Judges 2:10"
+          ]
+        },
+        {
+          "term": "וַיָּקָם (wayyaqom) — arose up",
+          "explanation": "The ordinary verb for standing or rising is often used for the appearance of a new leader or generation, as in “there arose not a prophet since in Israel like unto Moses” (Deuteronomy 34:10) or Deborah’s “I Deborah arose” (Judges 5:7). Placed right after the notice of Joseph’s death, it signals that a new chapter of Egypt’s history had begun.",
+          "scriptureReferences": [
+            "Deuteronomy 34:10",
+            "Judges 5:7"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 1:9",
+      "bibleText": "And he said unto his people, Behold, the people of the children of Israel are more and mightier than we:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 1:7",
+        "Numbers 22:3-6",
+        "Psalm 105:24-25",
+        "Deuteronomy 26:5"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The king turns to “his people,” probably his officials and advisers first, though his words are framed to rally the nation. “Behold” calls attention to something he wants them to see as a crisis. Here, for the first time in Scripture, the descendants of Jacob are called “the people of the children of Israel,” and the title comes from the lips of their enemy. Two peoples now face each other: Pharaoh’s and Israel’s.\n\n“More and mightier than we” repeats the narrator’s language from verse 7 (“waxed exceeding mighty”). Pharaoh unwittingly confirms that God’s blessing is visible. The Hebrew allows either “more numerous than we” or “too many for us,” and either way the claim served his purpose. Egypt had been a great nation for centuries; a population of shepherds in Goshen hardly outnumbered it. Rulers who plan injustice often begin by inflating a threat. The same fear later grips Balak of Moab: “this people … are too mighty for me” (Numbers 22:6).\n\nThe psalmist looks behind the scene and sees that the Egyptians’ hearts were turned to hate God’s people (Psalm 105:25). That does not make God the author of their cruelty; their hostility was their own. It does mean that even their hatred could not move outside his purposes. The enemy’s alarm at Israel’s strength is the first sign that the conflict in Egypt is about more than land and labour. It is a contest between the blessing of God and the powers that resist it.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "רַב וְעָצוּם (rav we‘atsum) — more and mightier",
+          "explanation": "‘Atsum, “mighty” or “numerous,” comes from the same root as the verb in verse 7, “waxed … mighty.” The king’s alarm echoes the narrator’s praise. Deuteronomy’s confession recalls the same growth: the family “became there a nation, great, mighty, and populous” (Deuteronomy 26:5). Balak uses the same adjective of Israel (Numbers 22:6).",
+          "scriptureReferences": [
+            "Exodus 1:7",
+            "Deuteronomy 26:5",
+            "Numbers 22:6"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 1:10",
+      "bibleText": "Come on, let us deal wisely with them; lest they multiply, and it come to pass, that, when there falleth out any war, they join also unto our enemies, and fight against us, and so get them up out of the land.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 11:3-4",
+        "Psalm 83:3-4",
+        "Genesis 50:24",
+        "1 Corinthians 3:19",
+        "Acts 7:19"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“Come on, let us deal wisely with them.” The opening exclamation is the same one the builders of Babel used: “Go to, let us make brick … Go to, let us build us a city” (Genesis 11:3-4). In both scenes human planners band together to secure themselves against something they fear, and in both God overturns the plan. The verse is the first statement in Exodus of a wisdom that sets itself against God. A psalmist describes the same spirit in Israel’s later enemies: “They have taken crafty counsel against thy people” (Psalm 83:3).\n\nPharaoh names his fears. Israel might keep multiplying. If war broke out, they might side with Egypt’s enemies. Egypt’s eastern border, open to invaders from Asia, had long been its weak point, and a large Semitic population living on that frontier could be painted as a fifth column. Then comes the striking final clause: “and so get them up out of the land.” The king fears losing them as much as he fears their presence. He wants their labour without their freedom.\n\nThe irony is heavy. “Lest they multiply” sets Pharaoh directly against the blessing of verse 7, and “get them up out of the land” is exactly what God has promised to do. Joseph died saying, “God will surely visit you, and bring you out of this land” (Genesis 50:24). Pharaoh’s shrewd policy aims to prevent the very exodus that the whole book narrates.\n\nScripture has a verdict on such cleverness: God “taketh the wise in their own craftiness” (Job 5:13; 1 Corinthians 3:19). Later in Exodus, wisdom from God’s Spirit will fill Bezalel to build the tabernacle (31:3). The contrast is between wisdom used to crush people and wisdom given to make a dwelling place for God among them.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "נִתְחַכְּמָה (nitḥakkemah) — let us deal wisely",
+          "explanation": "A reflexive form of the verb ḥakam, “to be wise,” meaning to act cleverly or shrewdly toward someone. The Greek translation renders it “let us outwit them,” and Stephen uses that same Greek verb when he says the king “dealt subtilly with our kindred” (Acts 7:19). Human cunning of this kind stands opposite the God-given wisdom that later equips the tabernacle builders (Exodus 31:3) and is undone by God himself (Job 5:13).",
+          "scriptureReferences": [
+            "Acts 7:19",
+            "Exodus 31:3",
+            "Job 5:13"
+          ]
+        },
+        {
+          "term": "וְעָלָה מִן־הָאָרֶץ (we‘alah min-ha’arets) — and so get them up out of the land",
+          "explanation": "‘Alah, “to go up,” is the standard verb for leaving low-lying Egypt for Canaan. Joseph used it in his dying promise (Genesis 50:24), and God uses it at the bush: “I am come down … to bring them up out of that land” (Exodus 3:8). Pharaoh’s fear anticipates the language of redemption.",
+          "scriptureReferences": [
+            "Genesis 50:24",
+            "Exodus 3:8"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 1:11",
+      "bibleText": "Therefore they did set over them taskmasters to afflict them with their burdens. And they built for Pharaoh treasure cities, Pithom and Raamses.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 15:13-14",
+        "Exodus 2:11",
+        "Exodus 6:6-7",
+        "1 Kings 9:19",
+        "Exodus 12:37"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The plan takes shape. Egypt set over Israel “taskmasters,” officials of the forced-labour gangs, “to afflict them with their burdens.” State labour conscription was common in the ancient world, and Egypt used it on a massive scale for its temples, granaries, and fortresses. Wall paintings from the Eighteenth Dynasty show foreign workers mixing clay and stacking bricks under overseers who carry rods. What was new for Israel was the purpose behind it. Labour was meant to wear them down, break their spirit, and slow their growth while serving Pharaoh’s building programme.\n\n“Afflict” is the word God had used to Abraham four centuries earlier: “they shall afflict them four hundred years” (Genesis 15:13). The suffering was real and unjust, yet it had not caught God by surprise. He had named it in advance and promised to judge the nation that inflicted it (Genesis 15:14).\n\nThe cities were “treasure cities,” better understood as store cities, depots for grain and supplies, and perhaps military stores, on the eastern frontier (compare 1 Kings 9:19; 2 Chronicles 32:28). Pithom represents the Egyptian Per-Atum, “house of Atum,” most likely a site in the Wadi Tumilat, the valley running east from the Delta toward the wilderness. Raamses is generally linked with the great Delta city later called Pi-Ramesse, near the older Hyksos capital of Avaris. Because that name honours a later king, some date the oppression to his reign. Yet Genesis 47:11 already calls the region “the land of Rameses” in Joseph’s day, which shows that place names in these books can be updated for later readers. A familiar name for a site built on earlier foundations does not overturn the chronology of 1 Kings 6:1. Israel would later set out from Rameses on the night of the exodus (12:37).\n\nA wordplay frames the book. Israel begins Exodus building miskenot, store cities, for Pharaoh; it ends building a mishkan, a tabernacle, for the LORD (40:34-35). The first project was forced on slaves for the glory of a king; the second was offered willingly for the presence of God. The service of sin is a burden that crushes, and Christ calls the weary to a yoke that is easy (Matthew 11:28-30).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "שָׂרֵי מִסִּים (sare missim) — taskmasters",
+          "explanation": "Sar is an official or chief; mas is the forced labour levied by a state, the corvée. The phrase means supervisors of conscripted gangs. The term later describes Israel’s own levies, first on conquered Canaanites (1 Kings 9:21) and then on Israelites under Solomon (1 Kings 5:13). Rehoboam’s officer over the levy was stoned when the northern tribes revolted (1 Kings 12:18), a sign that Israel never forgot what forced labour felt like.",
+          "scriptureReferences": [
+            "1 Kings 9:21",
+            "1 Kings 5:13",
+            "1 Kings 12:18"
+          ]
+        },
+        {
+          "term": "עָרֵי מִסְכְּנוֹת (‘are miskenot) — treasure cities",
+          "explanation": "Miskenot are storehouses for grain, wine, and oil, and “cities of store” were royal supply centres (1 Kings 9:19; 2 Chronicles 32:28). The Greek translation calls them fortified cities. The word sounds like mishkan, “tabernacle” (Exodus 25:9), though the two come from different roots. The likeness is one of sound only, yet it frames Israel’s journey from building for Pharaoh to building for God.",
+          "scriptureReferences": [
+            "1 Kings 9:19",
+            "2 Chronicles 32:28",
+            "Exodus 25:9"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 1:12",
+      "bibleText": "But the more they afflicted them, the more they multiplied and grew. And they were grieved because of the children of Israel.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 28:14",
+        "Numbers 22:3",
+        "Acts 8:1-4",
+        "Acts 12:24",
+        "2 Corinthians 4:8-9"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“But the more they afflicted them, the more they multiplied and grew.” The Hebrew sets the two halves in strict proportion: as much as they oppressed, so much they increased. The verbs describe ongoing action. Each new turn of the screw was answered by more births and wider settlement. Pharaoh had said “lest they multiply” (v. 10); the narrator replies that they multiplied all the more. The contest was not really between Egypt and a slave population. It was between a king’s decree and God’s promise, and the promise kept winning.\n\nThe word translated “grew” means to break out or spread, the same verb God used when he told Jacob at Bethel, “thou shalt spread abroad to the west, and to the east” (Genesis 28:14). Israel was bursting the bounds Pharaoh tried to set for it.\n\n“And they were grieved because of the children of Israel.” The Egyptians’ reaction is more than annoyance. The verb, used with this construction, describes a sickening dread, the same reaction Moab had when Israel camped on its border (Numbers 22:3). Fear had driven the policy, and the failure of the policy deepened the fear. Oppression did not make the oppressors feel secure.\n\nThe pattern recurs throughout sacred history. When persecution scattered the church from Jerusalem, “they that were scattered abroad went every where preaching the word” (Acts 8:4). When Herod Agrippa struck at the apostles and then died under God’s hand, “the word of God grew and multiplied” (Acts 12:24). Paul could say of his own sufferings, “persecuted, but not forsaken; cast down, but not destroyed” (2 Corinthians 4:9). The great controversy is real, and the people of God may suffer grievously in it, but no weapon formed against God’s purpose for them will finally prosper (Isaiah 54:17).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיָּקֻצוּ (wayyaqutsu) — and they were grieved",
+          "explanation": "The verb qûts followed by “from before” expresses dread or loathing caused by someone, a mixture of fear and revulsion. Moab “was distressed because of the children of Israel” with the same expression (Numbers 22:3), and Isaiah uses it of a land whose kings Ahaz dreaded (Isaiah 7:16). With a different construction it describes Rebekah’s weariness of life (Genesis 27:46).",
+          "scriptureReferences": [
+            "Numbers 22:3",
+            "Isaiah 7:16",
+            "Genesis 27:46"
+          ]
+        },
+        {
+          "term": "יִפְרֹץ (yifrots) — grew",
+          "explanation": "Parats means to break through or break out, often of breaching a wall, and by extension to spread out or increase beyond limits. God promised Jacob that his seed would “spread abroad” in every direction (Genesis 28:14), and Isaiah uses the verb for Zion’s future growth: “thou shalt break forth on the right hand and on the left” (Isaiah 54:3).",
+          "scriptureReferences": [
+            "Genesis 28:14",
+            "Isaiah 54:3"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 1:13",
+      "bibleText": "And the Egyptians made the children of Israel to serve with rigour:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Leviticus 25:43",
+        "Ezekiel 34:4",
+        "Deuteronomy 24:17-18",
+        "Exodus 22:21"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Failure made the Egyptians harsher. “The Egyptians made the children of Israel to serve with rigour.” This verse and the next do not describe a new policy so much as the tightening of the old one. The causative verb stresses that Israel’s labour was imposed: they were made to serve.\n\nThe phrase “with rigour” would echo through Israel’s later law. When God set rules for Israelites who fell into debt and servitude, he forbade three times any ruling over a brother “with rigour” (Leviticus 25:43, 46, 53). Israel was not to do to one another what Egypt had done to them. When Israel’s own shepherds later ruled “with force and with cruelty,” Ezekiel used the same word to condemn them (Ezekiel 34:4). The memory of Egypt was meant to shape a people of mercy (Deuteronomy 24:18).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "בְּפָרֶךְ (befarekh) — with rigour",
+          "explanation": "Perekh is a rare noun for harsh, crushing treatment, related to words in neighbouring languages meaning to break or grind. It appears at the end of both verse 13 and verse 14, framing the description of slavery. Outside Exodus 1 it occurs only in the laws forbidding Israelites to treat one another this way (Leviticus 25:43) and in Ezekiel’s charge against cruel shepherds (Ezekiel 34:4).",
+          "scriptureReferences": [
+            "Leviticus 25:43",
+            "Ezekiel 34:4"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 1:14",
+      "bibleText": "And they made their lives bitter with hard bondage, in morter, and in brick, and in all manner of service in the field: all their service, wherein they made them serve, was with rigour.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 12:8",
+        "Deuteronomy 11:10",
+        "Deuteronomy 5:15",
+        "Exodus 4:23",
+        "John 8:34-36"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“They made their lives bitter with hard bondage.” The narrator now lets the reader feel the weight of slavery. The work was “in morter, and in brick,” the materials of Egypt’s granaries, walls, and lesser buildings, which were made from Nile mud mixed with straw and dried in the sun. The detail recalls the builders of Babel, who also made bricks to raise a monument to themselves (Genesis 11:3). Labour “in the field” would have included tending crops and the constant work of irrigation that the Nile valley demanded. Moses later reminded Israel that in Egypt they had watered their fields with the foot, by treading water-wheels or channels (Deuteronomy 11:10). It was relentless work under a hot sun.\n\nThe verse repeats words built on the Hebrew root for serving or labouring five times across verses 13 and 14. The repetition is not clumsy; it hammers home a question the whole book will answer. Whom will Israel serve? Pharaoh claims their service, but God will say to him, “Let my son go, that he may serve me” (4:23). The same word for “service” that describes their bondage here later describes the worship of Passover (12:25-26) and the work of building the tabernacle (35:24). Redemption does not end service; it changes the master.\n\nThe bitterness was never forgotten. Each Passover Israel ate bitter herbs with the lamb so that every generation would taste what slavery had been (12:8). The fourth commandment, as repeated in Deuteronomy, ties the Sabbath rest to that same memory: “remember that thou wast a servant in the land of Egypt” (Deuteronomy 5:15). A people once denied rest was given a weekly day of rest by their Deliverer.\n\nJesus described sin in the same terms: “Whosoever committeth sin is the servant of sin” (John 8:34). The service of sin promises much and ends in bitterness, while the freedom Christ gives leads to holiness and everlasting life (Romans 6:22).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיְמָרְרוּ (waymareru) — and they made … bitter",
+          "explanation": "The verb marar means to be bitter or to make bitter. It shares its root with merorim, the “bitter herbs” eaten at Passover (Exodus 12:8). Naomi used the same root when she renamed herself Mara because the Almighty had dealt “very bitterly” with her (Ruth 1:20). The Passover meal turned Israel’s bitter memory into a confession of God’s deliverance.",
+          "scriptureReferences": [
+            "Exodus 12:8",
+            "Ruth 1:20"
+          ]
+        },
+        {
+          "term": "עֲבֹדָה (‘avodah) — bondage, service",
+          "explanation": "‘Avodah is labour or service and can describe either crushing slavery or sacred worship. In verse 14 it marks Israel’s slavery to Egypt. In Exodus 12:25-26 the same word names the Passover “service” Israel would keep in the land, and in Exodus 35:24 it is used for the work of building the tabernacle. The book traces Israel’s move from forced service to Pharaoh to willing service to God.",
+          "scriptureReferences": [
+            "Exodus 12:25-26",
+            "Exodus 35:24"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 1:15",
+      "bibleText": "And the king of Egypt spake to the Hebrew midwives, of which the name of the one was Shiphrah, and the name of the other Puah:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 14:13",
+        "Genesis 39:14",
+        "Malachi 3:16",
+        "Hebrews 6:10"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Hard labour had failed, so the king moved from oppression to murder, and from public policy to a private order. He summoned “the Hebrew midwives,” women whose calling was to bring life into the world, and intended to turn them into instruments of death.\n\nThe Hebrew vowels, followed by the KJV, call them Hebrew midwives. The early Greek translation and some later Jewish retellings read the same consonants as “midwives to the Hebrew women,” which would make them Egyptians. The names favour the Hebrew reading. Shiphrah and Puah are Semitic names, not Egyptian ones, and the name Shiphrah appears in an Egyptian list of Asiatic household servants from about this era. Verse 17 adds that they “feared God,” which fits women who belonged to the covenant family. It is curious that a king would expect Hebrew women to kill Hebrew babies, but tyrants commonly assume that fear will override loyalty.\n\nTwo midwives could hardly attend every birth in a growing population, so they were most likely the chief midwives, responsible for others in their profession, or the two through whom the order was meant to spread. The narrative singles them out because their choice would decide the outcome.\n\nThe naming is pointed. The king of Egypt, master of armies and monuments, is never named in this chapter. Two slave women are, and their names have been remembered for over three thousand years. God sees and records those whom the world overlooks (Malachi 3:16). The first heroes of the exodus story are not warriors or prophets but women at the birthing stool.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "שִׁפְרָה … פּוּעָה (shifrah … pu‘ah) — Shiphrah … Puah",
+          "explanation": "Shiphrah is linked to the verb shafar, “to be fair” or “beautiful,” found in “I have a goodly heritage” (Psalm 16:6) and in the noun for the beauty God gave the heavens (Job 26:13). Puah is less certain; it may mean “girl” or “splendour,” as related words in neighbouring languages suggest. A man of Issachar bears a similar name (Judges 10:1). Both names are Semitic, which supports the reading that the women were Hebrews.",
+          "scriptureReferences": [
+            "Psalm 16:6",
+            "Job 26:13",
+            "Judges 10:1"
+          ]
+        },
+        {
+          "term": "הָעִבְרִיֹּת (ha‘ivriyyot) — the Hebrew (women)",
+          "explanation": "“Hebrew” is the name by which outsiders usually spoke of Abraham’s descendants, as when Abram is called “the Hebrew” (Genesis 14:13) or when Potiphar’s wife sneers at Joseph as “an Hebrew” (Genesis 39:14). Israelites used it of themselves mainly when speaking to foreigners, as Jonah did: “I am an Hebrew; and I fear the LORD” (Jonah 1:9).",
+          "scriptureReferences": [
+            "Genesis 14:13",
+            "Genesis 39:14",
+            "Jonah 1:9"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 1:16",
+      "bibleText": "And he said, When ye do the office of a midwife to the Hebrew women, and see them upon the stools; if it be a son, then ye shall kill him: but if it be a daughter, then she shall live.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 3:15",
+        "Genesis 12:12",
+        "Genesis 9:6",
+        "Revelation 12:4"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The king’s instructions were precise. “When ye do the office of a midwife to the Hebrew women, and see them upon the stools.” The word “stools” is literally “the two stones.” In Egypt women commonly gave birth seated or crouching on a pair of bricks or stones, and Egyptian texts speak of giving birth as sitting “on the bricks.” The detail fits the Egyptian setting closely. The midwife, positioned in front of the mother, would be the first to see whether the child was a boy or a girl.\n\n“If it be a son, then ye shall kill him: but if it be a daughter, then she shall live.” The plan was meant to be secret. A newborn who died at delivery could pass as a stillbirth, leaving no trail back to the palace. The selection by sex followed the logic of conquest: kill the males, who might one day bear arms (v. 10), and absorb the females into Egyptian households. Abram had once feared exactly this treatment in Egypt: “they will kill me, but they will save thee alive” (Genesis 12:12).\n\nThe order struck at the heart of the promise. The covenant blessing ran through Abraham’s seed, and in Israel’s households the line was traced through sons. Since Eden God had foretold enmity between the serpent and the woman’s seed (Genesis 3:15), and here a king makes war on that seed at the moment of birth. Revelation pictures the dragon standing before the woman, ready to devour her child as soon as it was born (Revelation 12:4). Behind Pharaoh’s cold calculation stands an older enemy.\n\nThe command also overturned the calling of the midwife, whose hands existed to receive life. God, who brings children to the birth (Isaiah 66:9), had already declared that the life of a human being, made in his image, is not to be shed by human hands (Genesis 9:6). Pharaoh was asking the midwives to choose between his word and that one.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הָאָבְנָיִם (ha’ovnayim) — the stools",
+          "explanation": "The word is a dual form related to ’even, “stone,” so “the pair of stones.” Its only other use is for the potter’s “wheels” (Jeremiah 18:3), probably the two stone discs of a potter’s wheel. Here it names the birth stones or bricks on which an Egyptian mother sat during delivery. The scene contrasts with the God who opens the womb and brings to birth (Isaiah 66:9).",
+          "scriptureReferences": [
+            "Jeremiah 18:3",
+            "Isaiah 66:9"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 1:17",
+      "bibleText": "But the midwives feared God, and did not as the king of Egypt commanded them, but saved the men children alive.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Acts 5:29",
+        "Hebrews 11:23",
+        "Daniel 3:16-18",
+        "Proverbs 29:25",
+        "Genesis 20:11"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“But the midwives feared God.” With these words God enters the narrative by name for the first time in Exodus, and he enters through the conscience of two women. They “did not as the king of Egypt commanded them, but saved the men children alive.” No vision had been given to them and no prophet had spoken. What they had was reverence for God, and it governed their hands.\n\nIn Genesis the fear of God marks a person whose conduct is restrained by awareness of God when no human authority is watching. Abraham assumed the fear of God was absent from Gerar and expected to be killed (Genesis 20:11). Abraham’s willingness to offer Isaac showed that he feared God (Genesis 22:12). Joseph, testing his brothers, assured them, “This do, and live; for I fear God” (Genesis 42:18). Such fear is the opposite of terror. It is a settled reverence that makes God’s will weigh more than any threat.\n\nThe midwives knew that killing infants was wrong long before the commandment “Thou shalt not kill” was spoken from Sinai (20:13). God had declared the sanctity of human life to Noah (Genesis 9:6), and the moral law was written on the consciences of those who knew him. Their refusal shows that the principles of God’s law were known and binding before they were engraved on stone.\n\nTheir courage should not be underestimated. In Egypt the king was honoured as a god, and his word was law. To ignore it was to risk death. Yet “the fear of man bringeth a snare: but whoso putteth his trust in the LORD shall be safe” (Proverbs 29:25). Their stand anticipates the faith of Moses’ parents, who “were not afraid of the king’s commandment” (Hebrews 11:23), the three Hebrews before Nebuchadnezzar’s image (Daniel 3:16-18), and the apostles who answered the council, “We ought to obey God rather than men” (Acts 5:29).\n\nScripture teaches respect for governing authorities (Romans 13:1-7). The midwives did not lead a revolt; they simply refused to commit murder. When a ruler commands what God forbids, loyalty to God comes first, and the believer must be prepared to bear the cost. The quiet refusal of two women did more to preserve Israel than any army could have done.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַתִּירֶאןָ … אֶת־הָאֱלֹהִים (wattire’na … ’et-ha’elohim) — feared God",
+          "explanation": "Yare’ can mean to be afraid, but with God as its object it usually means reverent awe that shapes behaviour. The phrase describes Abraham at Moriah (Genesis 22:12) and Joseph’s integrity (Genesis 42:18), and Jethro later advises Moses to choose leaders who “fear God” (Exodus 18:21). The midwives’ fear of God freed them from fear of the king.",
+          "scriptureReferences": [
+            "Genesis 22:12",
+            "Genesis 42:18",
+            "Exodus 18:21"
+          ]
+        },
+        {
+          "term": "וַתְּחַיֶּיןָ (wattechayyena) — and saved … alive",
+          "explanation": "This intensive form of ḥayah, “to live,” means to let live or preserve alive. Pharaoh had used the simple form, “she shall live,” of the daughters; the narrator uses the active, protective form for what the midwives did for the sons. The same form appears in Abram’s fear that the Egyptians would “save thee alive” (Genesis 12:12) and in Rahab’s plea that Israel “save alive” her family (Joshua 2:13).",
+          "scriptureReferences": [
+            "Genesis 12:12",
+            "Joshua 2:13"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 1:18",
+      "bibleText": "And the king of Egypt called for the midwives, and said unto them, Why have ye done this thing, and have saved the men children alive?",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Isaiah 5:20",
+        "Luke 12:11-12",
+        "Daniel 6:13",
+        "Proverbs 21:1"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The disobedience was noticed. Hebrew boys were still being born and surviving, and the king summoned the midwives for questioning: “Why have ye done this thing, and have saved the men children alive?” The midwives had simply refrained from killing, but Pharaoh speaks as if they had committed an offence. In his moral world, sparing a child’s life was the crime. Isaiah would later pronounce woe on those “that call evil good, and good evil” (Isaiah 5:20).\n\nThe danger was acute. The women stood before a ruler who held the power of life and death and who had already shown that human life meant little to him. Jesus told his disciples that when they were brought before rulers, they need not plan their defence in advance, for the Spirit would teach them what to say (Luke 12:11-12). The midwives had no such promise spoken to them, yet the God they feared stood with them in the palace.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מַדּוּעַ (maddua‘) — why",
+          "explanation": "Maddua‘ asks for a reason, often in reproach. Egyptian taskmasters later use it to demand why the Israelite foremen had not met their brick quota (Exodus 5:14). By contrast Moses uses the same word in wonder when he turns aside to see why the bush is not burnt (Exodus 3:3). The king’s “why” is an accusation; Moses’ “why” leads to an encounter with God.",
+          "scriptureReferences": [
+            "Exodus 5:14",
+            "Exodus 3:3"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 1:19",
+      "bibleText": "And the midwives said unto Pharaoh, Because the Hebrew women are not as the Egyptian women; for they are lively, and are delivered ere the midwives come in unto them.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Hebrews 11:31",
+        "James 2:25",
+        "1 Corinthians 1:25-27",
+        "Exodus 20:16"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The midwives answered, “Because the Hebrew women are not as the Egyptian women; for they are lively, and are delivered ere the midwives come in unto them.” Their explanation shifted the blame away from themselves: they could not kill what they were not present to see. It also played on the king’s own prejudice. He believed the Hebrews were different and dangerous, and the women told him that they were different indeed.\n\nWas the answer true? The text does not say. Women hardened by field labour may well have delivered quickly, and midwives were often called only when a birth proved difficult. A midwife who chose to arrive late would often find the child already born. The answer may have been substantially true, a selective account of a real situation, or a cover for their refusal. Pharaoh seems to have accepted it, since no punishment is recorded.\n\nWhat the narrative makes clear is the reason for God’s blessing. Verses 20 and 21 tie God’s favour to the midwives’ fear of him, stated twice, and say nothing in praise of their words to Pharaoh. Scripture records the speech of godly people without endorsing every word. Rahab is commended for her faith and for receiving the spies in peace (Hebrews 11:31; James 2:25), not for misleading the king’s men. The ninth commandment stands, and God never needs a lie to accomplish his purposes. The midwives were people of real faith living under terrible pressure, and God honoured the faith that led them to protect life.\n\nThere is also irony in the scene. The great king, who thought himself wise (v. 10), is outmanoeuvred by two women in a single exchange. “The foolishness of God is wiser than men” (1 Corinthians 1:25), and God often chooses the weak things of the world to confound the mighty.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "חָיוֹת (ḥayot) — lively",
+          "explanation": "This form occurs only here. It belongs to the family of ḥayah, “to live,” the verb that runs through these verses, where Pharaoh orders that daughters “shall live” (Exodus 1:16) and later that they be saved alive (Exodus 1:22). The sense is “full of life” or “vigorous.” With different vowels the same letters could mean “animals,” and some take the midwives to be using a demeaning comparison, but the traditional pointing and the earliest translations support “vigorous.”",
+          "scriptureReferences": [
+            "Exodus 1:16",
+            "Exodus 1:22"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 1:20",
+      "bibleText": "Therefore God dealt well with the midwives: and the people multiplied, and waxed very mighty.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Psalm 31:19",
+        "Ecclesiastes 8:12",
+        "Hebrews 6:10",
+        "Exodus 1:7"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“Therefore God dealt well with the midwives.” The king summoned them to account, but it was God who rendered the verdict. The women had risked their lives to do good to helpless infants, and God did good to them. The next verse spells out the form his kindness took.\n\nThe second half of the verse sounds the refrain once more: “and the people multiplied, and waxed very mighty.” The words echo verse 7 and verse 12. Hard labour had not stopped Israel’s growth, and now secret murder had failed as well. Each scheme ended the same way. Every attempt to reduce the people only led to a fresh notice of their increase. The midwives’ courage was the means God used to keep his promise alive.\n\nThe principle is woven through Scripture. “Oh how great is thy goodness, which thou hast laid up for them that fear thee” (Psalm 31:19). The Preacher, though he saw wickedness prosper for a time, was sure “that it shall be well with them that fear God” (Ecclesiastes 8:12). God’s kindness does not always come at once, and many faithful servants have suffered without seeing earthly reward. Yet he is not unrighteous to forget the labour of love shown toward his people (Hebrews 6:10).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיֵּיטֶב (wayyetev) — dealt well",
+          "explanation": "The causative form of yatav, “to be good,” means to do good to someone or treat them kindly. God promised Jacob, “I will surely do thee good” (Genesis 32:12). Moses invited Hobab to share the good the LORD would do to Israel (Numbers 10:32), and he told Israel that the wilderness trials were meant “to do thee good at thy latter end” (Deuteronomy 8:16).",
+          "scriptureReferences": [
+            "Genesis 32:12",
+            "Numbers 10:32",
+            "Deuteronomy 8:16"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 1:21",
+      "bibleText": "And it came to pass, because the midwives feared God, that he made them houses.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Ruth 4:11",
+        "2 Samuel 7:11",
+        "Psalm 113:9",
+        "Psalm 127:1",
+        "Mark 10:29-30"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“And it came to pass, because the midwives feared God, that he made them houses.” The reason for God’s blessing is repeated so that no reader can miss it: they feared God. The reward fits the deed. The midwives preserved the households of Israel by sparing its sons, and God established households for them. To “make a house” for someone in Hebrew means to give them a family and descendants, a lasting line. The elders of Bethlehem prayed that Ruth would be like Rachel and Leah, who “did build the house of Israel” (Ruth 4:11). God promised David, “the LORD … will make thee an house” (2 Samuel 7:11), meaning a dynasty, not a building.\n\nSome have suggested that “he” refers to Pharaoh and that the king confined the women to their homes. The flow of the verse points the other way. The subject is God, who had just dealt well with them, and the blessing is of the kind Scripture elsewhere describes as God’s gift: “He maketh the barren woman to keep house, and to be a joyful mother of children” (Psalm 113:9).\n\nThe king’s Egyptian title meant something like “great house.” The great house set out to tear down the homes of the Hebrews, while God built homes for two women who defied him. Whatever we give up for God’s sake, Jesus said, is returned many times over (Mark 10:29-30). The women did not act in order to be rewarded. They obeyed when obedience might have cost them everything. God’s faithfulness to them shows that no act of reverent obedience escapes his notice.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "בָּתִּים (battim) — houses",
+          "explanation": "The plural of bayit, here meaning households or families rather than buildings. The idiom “make a house” denotes founding a family line, as in the promise to David (2 Samuel 7:11) and the blessing on Ruth (Ruth 4:11). It answers the word “household” in Exodus 1:1: the chapter begins with households entering Egypt and ends with God building new ones.",
+          "scriptureReferences": [
+            "2 Samuel 7:11",
+            "Ruth 4:11",
+            "Exodus 1:1"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 1:22",
+      "bibleText": "And Pharaoh charged all his people, saying, Every son that is born ye shall cast into the river, and every daughter ye shall save alive.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Acts 7:19-20",
+        "Exodus 2:3",
+        "Matthew 2:16",
+        "Revelation 12:4-5",
+        "Revelation 12:9"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The chapter ends at its darkest point. Secret murder had failed, so Pharaoh made it public. He “charged all his people, saying, Every son that is born ye shall cast into the river.” Every Egyptian was now authorised, even required, to act as executioner. The Greek and Samaritan texts add “to the Hebrews,” which the context already implies; the decree was aimed at Israel. Stephen summed it up: the king compelled Israel to “cast out their young children, to the end they might not live” (Acts 7:19).\n\nThe river was the Nile, the source of Egypt’s life and prosperity, revered in its religion as a divine power. Pharaoh turned it into an instrument of death. God would answer with fitting justice. The very next chapter places a Hebrew baby in the river and draws him out alive to become Israel’s deliverer (2:3-10). The first plague will turn the Nile to blood (7:20), and in the end Pharaoh’s own army will sink in the waters “as a stone” (15:5). The power that drowned Israel’s sons would be drowned itself.\n\nThe decree evidently did not stay in force for long, or else many Egyptians ignored it, since Israel left Egypt with a great number of men of military age. Aaron, three years older than Moses, was apparently born before it took effect (7:7). But for a season, Hebrew parents lived in terror, and the cry that rose from Goshen would reach heaven (2:23-25).\n\nThis verse belongs to a long line of attacks on the promised Seed. The serpent’s enmity, announced in Eden (Genesis 3:15), shows itself here in a king who tries to wipe out the sons of Israel. Centuries later Herod would slaughter the boys of Bethlehem in an attempt to kill the newborn King, and that Child too would be carried to safety in Egypt and called out again (Matthew 2:13-16; Hosea 11:1). Revelation lifts the curtain on the conflict: the dragon, “that old serpent, called the Devil, and Satan” (Revelation 12:9), stands ready to devour the woman’s child, and the child is caught up to God (Revelation 12:4-5). Pharaoh was not the true enemy, and the decree at the river was not the last word. God’s answer to the murder of sons was the birth of a son.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הַיְאֹרָה (haye’orah) — into the river",
+          "explanation": "Ye’or is a word borrowed from Egyptian for the Nile and its channels; with the article it nearly always means the Nile itself, as in Pharaoh’s dream of standing by the river (Genesis 41:1). The same river receives the ark with the infant Moses (Exodus 2:3) and is struck so that its waters become blood (Exodus 7:20).",
+          "scriptureReferences": [
+            "Genesis 41:1",
+            "Exodus 2:3",
+            "Exodus 7:20"
+          ]
+        },
+        {
+          "term": "כָּל־הַבֵּן הַיִּלּוֹד (kol-habben hayyillod) — every son that is born",
+          "explanation": "Literally “every son, the newborn,” a collective expression for all male infants. The decree targets the line through which Israel’s future households would be formed. Stephen recalls the policy as a deliberate attempt to keep children from living (Acts 7:19), and Herod’s order at Bethlehem to slay “all the children … from two years old and under” repeats its pattern (Matthew 2:16).",
+          "scriptureReferences": [
+            "Acts 7:19",
+            "Matthew 2:16"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    }
+  ],
+  "symbols": [],
+  "charts": [],
+  "images": [],
+  "crossReferences": [
+    "Genesis 15:13-14",
+    "Genesis 46:3-4",
+    "Acts 7:17-19",
+    "Hebrews 11:23",
+    "Acts 5:29",
+    "Matthew 2:13-16",
+    "Revelation 12:4-5"
+  ],
+  "relatedConnections": [
+    {
+      "sourceText": "Exodus 1:7",
+      "relatedText": "Genesis 1:28",
+      "sources": []
+    },
+    {
+      "sourceText": "Exodus 1:17",
+      "relatedText": "Acts 5:29",
+      "sources": []
+    },
+    {
+      "sourceText": "Exodus 1:22",
+      "relatedText": "Matthew 2:16",
+      "sources": []
+    }
+  ],
+  "teachingNotes": {
+    "openingQuestion": "When God seems silent and circumstances turn hostile, how can we tell whether he is still keeping his promises?",
+    "mainPoint": "God keeps multiplying the people he has promised to bless, and no king’s policy can stop him; those who fear him more than they fear rulers become instruments of his saving purpose.",
+    "keyVerses": [
+      "Exodus 1:7",
+      "Exodus 1:12",
+      "Exodus 1:17",
+      "Exodus 1:22"
+    ],
+    "importantTerms": [
+      "children of Israel",
+      "knew not Joseph",
+      "taskmasters",
+      "with rigour",
+      "midwives",
+      "feared God"
+    ],
+    "discussionQuestions": [
+      "How do the five verbs of growth in verse 7 connect Israel’s story with the creation blessing and the promises to Abraham?",
+      "What does the phrase “which knew not Joseph” reveal about the way forgetfulness and fear can turn a nation against its neighbours?",
+      "Why did Pharaoh’s oppression produce the opposite of what he intended, and where has the same pattern appeared in the history of God’s people?",
+      "What made the midwives willing to defy the most powerful man in their world, and what does their example teach about obeying God rather than men?",
+      "How does Pharaoh’s decree in verse 22 foreshadow later attacks on the promised Seed, including Herod’s massacre at Bethlehem?"
+    ],
+    "commonMisunderstandings": [
+      "God’s name is missing from most of the chapter, but his silence is not absence; the growth of the people is his promised blessing at work.",
+      "The midwives were rewarded for fearing God and sparing the children, not for any deception; Scripture never makes falsehood a virtue, and the text does not call their answer a lie.",
+      "The name “Raamses” in verse 11 need not fix the oppression in the thirteenth century BC; like “the land of Rameses” in Genesis 47:11, it can be an updated name for an older site.",
+      "The midwives’ refusal is not a licence to ignore civil authority in general; it applies where a ruler commands what God forbids."
+    ],
+    "emphasis": "Stress the contrast between the anonymous, fearful king and the named, God-fearing women. Power that sets itself against God’s purposes looks overwhelming in the short term, but the chapter shows God’s promise outgrowing every scheme designed to crush it.",
+    "closingAppeal": "The God who multiplied Israel in the furnace of Egypt still keeps his word to those who trust him. Fear him above every earthly pressure, and let your life protect and serve the people he is determined to bless."
+  },
+  "evangelisticNotes": {
+    "mainDoctrinalTheme": "Deliverance from bondage: the God who saw Israel’s slavery and preserved them under oppression sends a Deliverer, and in Christ he frees sinners from the slavery of sin and the power of the enemy.",
+    "keyBibleTexts": [
+      "Exodus 1:14",
+      "John 8:34-36",
+      "Romans 6:22",
+      "Hebrews 2:14-15"
+    ],
+    "flow": [
+      "Israel entered Egypt as an honoured family but ended as slaves under a cruel master.",
+      "Their bondage pictures the condition of every person under sin: hard service, bitter lives, and no power to free themselves.",
+      "God had not forgotten his promise; he was multiplying his people and preparing a deliverer even before they cried out.",
+      "Jesus is the greater Deliverer who breaks the power of sin and the one who held the power of death.",
+      "All who come to him are set free to serve God with willing hearts and to keep his commandments out of love."
+    ],
+    "simpleIllustrations": [
+      "A prisoner can polish the bars of his cell or rearrange its furniture, yet he stays a prisoner until someone with the key opens the door; Israel could not free itself from Egypt, and the sinner cannot break sin’s hold without Christ.",
+      "Pressing down on a spring only stores up its force; Pharaoh pressed Israel harder, and the people grew stronger, because God was behind them."
+    ],
+    "appealQuestion": "Will you let Christ, the Deliverer God has sent, set you free from the bondage you cannot break by yourself?",
+    "cautions": [
+      "Do not turn Israel’s slavery into a mere allegory; it was real suffering, and God’s concern for the oppressed is part of the message.",
+      "Do not suggest that freedom in Christ means freedom from God’s law; Israel was freed from Pharaoh in order to serve the LORD."
+    ],
+    "sources": []
+  },
+  "reflectionQuestions": [
+    "Do I trust God’s promises when I cannot see him acting, as Israel had to during those silent years in Egypt?",
+    "Where have I let fear of others shape how I treat people who are different from me?",
+    "How has God used hardship in my life to strengthen rather than diminish me?",
+    "Whom do I fear more when my conscience and the demands of others collide?",
+    "What part might I play in protecting the vulnerable people around me, as the midwives did?"
+  ],
+  "sources": []
+}

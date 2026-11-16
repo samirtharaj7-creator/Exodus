@@ -1,0 +1,1415 @@
+{
+  "chapterNumber": 19,
+  "title": "Israel at the Foot of Sinai",
+  "summary": "Redeemed Israel reaches Sinai, receives God’s offer of a covenant as a kingdom of priests, pledges obedience, and is prepared to meet the LORD in fire.",
+  "historicalContext": "Six weeks after the Passover, Israel reaches the southern Sinai highlands, where Moses had met God at the bush and been promised that the people would serve him on this mountain (3:12). They have crossed the sea, endured thirst and hunger, and survived Amalek, so they arrive as a rescued people with no land and no law beyond the practice of the patriarchs. In the world of the ancient Near East, a great king who had delivered a smaller people would offer terms in a solemn treaty: he named himself, recalled his deeds, stated what he required and promised his protection. The opening speech of God (verses 3-6) is shaped like that pattern, and the three days of preparation, the boundary around the mountain and the trumpet belong to the practice of approaching a sacred place. The scenery matches the region: granite peaks, sudden storms, and a plain large enough for a nation to camp before the mountain. The encampment will last until the second year (Numbers 10:11-12).",
+  "literaryContext": "Exodus 19 stands at the hinge of the book. Chapters 1-18 tell of bondage and deliverance; chapters 19-40 tell of covenant and dwelling, and Exodus 19 is the doorway to both. The chapter moves in a pattern of ascents and descents by Moses, who climbs the mountain three times and returns to the people each time, so the narrative is built around mediation. The opening speech in verses 3-6 is the theological centre. It looks back at what God did (verse 4), states the condition of obedience (verse 5) and gives Israel its calling (verse 6). The people’s answer in verse 8 will be echoed in 24:3, 7 when the covenant is sealed, and the thunder and fire of verses 16-19 prepare for the Ten Commandments spoken from the same mountain in chapter 20. The chapter ends by breaking off mid-sentence, as the narrative waits for God’s voice to begin.",
+  "themes": [
+    "Grace before law: redeemed, then called to obey",
+    "A kingdom of priests and a holy nation",
+    "The people’s promise and their need of a better heart",
+    "The holiness of God and the mercy of a boundary",
+    "Moses as mediator between God and the people",
+    "God coming down to meet his people"
+  ],
+  "outline": [
+    {
+      "range": "19:1-2",
+      "title": "Arrival at the Mountain of God",
+      "summary": "In the third month, Israel leaves Rephidim and camps as one people before Sinai, the place God had promised to Moses."
+    },
+    {
+      "range": "19:3-8",
+      "title": "The Offer of the Covenant",
+      "summary": "God recalls the eagles’ wings, names obedience as the response of the redeemed, calls Israel a kingdom of priests, and the people answer together."
+    },
+    {
+      "range": "19:9-15",
+      "title": "Three Days of Preparation",
+      "summary": "God promises to come in a thick cloud, the people wash and set themselves apart, and bounds are drawn around the mountain."
+    },
+    {
+      "range": "19:16-19",
+      "title": "The LORD Descends in Fire",
+      "summary": "Thunder, lightning, smoke and a loud trumpet shake the camp as Moses leads the people to the mountain’s foot and God answers him by a voice."
+    },
+    {
+      "range": "19:20-25",
+      "title": "The Boundary and the Mediator",
+      "summary": "God calls Moses to the summit, then sends him down to warn the people and the priests, and Aaron is named to come up with him."
+    }
+  ],
+  "verses": [
+    {
+      "verse": "Exodus 19:1",
+      "bibleText": "In the third month, when the children of Israel were gone forth out of the land of Egypt, the same day came they into the wilderness of Sinai.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 3:12",
+        "Numbers 33:15",
+        "Exodus 12:37",
+        "Acts 7:38"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The narrator dates the arrival with unusual care: “in the third month,” on the very day the new moon rose, Israel reached the wilderness of Sinai. Counting from the night of the Passover, that is about six weeks of travel, through the bitter water at Marah, the manna in the wilderness of Sin, the water from the rock and the battle with Amalek (Exodus 15:23; 16:14; 17:6, 13). The march that began at Rameses ends here, at the place God had named when he first spoke from the bush.\n\nThat earlier word matters. At the burning bush God gave Moses a sign: “ye shall serve God upon this mountain” (Exodus 3:12). Nothing in the story of the plagues or the sea is left dangling, because the whole rescue was aimed at this spot. Pharaoh had been told to let the people go so that they might serve the LORD, and now the people stand where that service is to be defined. The exodus was never only a departure from Egypt; it was a journey toward a meeting.\n\nThe phrase “gone forth out of the land of Egypt” is a reminder that Israel is still defined by what God did, not by anything it has yet achieved. They arrive as a redeemed people, not a people on probation. That order, redemption first and instruction afterwards, will govern everything said in the rest of the chapter and in the chapter that follows.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "בַּחֹדֶשׁ הַשְּׁלִישִׁי (bachodesh hashelishi) — in the third month",
+          "explanation": "Chodesh means both “month” and “new moon,” so the opening line most naturally points to the day the third month began. The months of Israel’s calendar were counted from the Passover month (Exodus 12:2), which makes this the third month from the exodus itself. The number three, already sounding here, returns in the “third day” of the approach (Exodus 19:11, 16).",
+          "scriptureReferences": [
+            "Exodus 12:2",
+            "Exodus 19:11",
+            "Exodus 19:16"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 19:2",
+      "bibleText": "For they were departed from Rephidim, and were come to the desert of Sinai, and had pitched in the wilderness; and there Israel camped before the mount.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 17:1",
+        "Exodus 17:8",
+        "Exodus 3:1",
+        "Numbers 10:11-12",
+        "Deuteronomy 1:6"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Verse 2 repeats the journey in a slower, almost liturgical key: departed from Rephidim, came to the desert of Sinai, pitched in the wilderness, camped before the mount. The narrator names Rephidim on purpose. It was the place of quarrelling over water and of Amalek’s attack (Exodus 17:1-8), a stop that tested Israel’s trust and ended with the people calling the place Massah and Meribah. Israel leaves a place of testing and enters a place of meeting. The verb translated “camped” is singular in Hebrew: “there Israel camped,” as though the whole company had become one person. At Rephidim they were many voices complaining. At Sinai, for the first time in the book, they stand together in a single posture, facing the mountain and waiting for God. The unity is fragile, but it is real, and it is the setting in which the covenant will be offered.\n\nThe camp stays here a long time. Not until the second year, on the twentieth day of the second month, will the cloud lift and the march resume (Numbers 10:11-12). Almost everything from Exodus 19 to the book of Numbers, which is to say the law, the tabernacle and the census, belongs to one encampment of nearly a year. The wilderness, so often pictured as the place of absence, is where God chooses to settle his people in his presence.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיִּחַן (vayyichan) — and he camped",
+          "explanation": "The verb is singular, though its subject is the whole nation, so the Hebrew reads “and Israel camped.” Many readers have seen in this an image of a people at last moving as one. The form sets the camp at Sinai against the divided people of Rephidim, who tested the LORD with their murmuring (Exodus 17:7).",
+          "scriptureReferences": [
+            "Exodus 17:7",
+            "Exodus 19:8"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 19:3",
+      "bibleText": "And Moses went up unto God, and the LORD called unto him out of the mountain, saying, Thus shalt thou say to the house of Jacob, and tell the children of Israel;",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 3:1-5",
+        "Genesis 32:28",
+        "Deuteronomy 5:5",
+        "Galatians 3:19",
+        "1 Timothy 2:5"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses “went up unto God.” The mountain is the one he knew from the burning bush, and he does not need to be summoned to it; he climbs, and then the LORD calls to him from above. The order is instructive. Moses seeks God, but the speaking begins on God’s side. The covenant that is about to be offered does not grow out of Israel’s religious aspirations. It comes down from the mountain as a word.\n\nThe message is addressed in two ways: “the house of Jacob” and “the children of Israel.” Jacob is the family, the name of the supplanter who wrestled his way into a blessing; Israel is the name God gave him there (Genesis 32:28). The pairing is rare: in the Pentateuch “house of Jacob” appears almost nowhere else, so the double address sounds deliberate. Together they remind the people that the nation now standing at the mountain is the same family to whom the promises were made, and that their standing rests on a history of grace more than on present merit.\n\nMoses is told what to say, and the three verbs of speaking in the verse stress that he must pass it on word for word. He stands between the LORD and the people, carrying the words down. Later the people will ask that this arrangement become permanent (Exodus 20:19), and Moses will describe his position plainly: “I stood between the LORD and you at that time” (Deuteronomy 5:5). The pattern points beyond Moses to the one mediator between God and men, Jesus Christ (1 Timothy 2:5), who comes from God and goes before God for us at once.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "בֵּית יַעֲקֹב (beit ya‘aqov) — house of Jacob",
+          "explanation": "“House” here means household or family line. Using it before “children of Israel” recalls the patriarch whose twelve sons became the tribes, and it links the Sinai message to the promises first spoken to Jacob (Genesis 28:13-15). Poets and prophets use the same phrase when they speak to the whole people (Isaiah 2:5).",
+          "scriptureReferences": [
+            "Genesis 28:13-15",
+            "Isaiah 2:5"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 19:4",
+      "bibleText": "Ye have seen what I did unto the Egyptians, and how I bare you on eagles' wings, and brought you unto myself.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 32:11",
+        "Exodus 15:13",
+        "Exodus 20:2",
+        "Isaiah 40:31",
+        "Revelation 12:14"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "God begins with history, not with law. “Ye have seen what I did unto the Egyptians.” The people had been eyewitnesses: the Nile turned to blood, darkness over the land, the firstborn struck, the sea parted and closed over the chariots (Exodus 14:30-31). Every claim the LORD is about to make on them rests on what they themselves watched him do. He is not asking strangers to take an unknown deity on trust.\n\nThen comes one of the most tender images in the Law: “I bare you on eagles’ wings.” Moses later explains the picture in his song. The eagle stirs up her nest, hovers over her young, spreads her wings, takes them and bears them on her pinions (Deuteronomy 32:11). The young are being taught to fly, and when they falter the parent swoops beneath them. At the Red Sea and in the hunger of the wilderness Israel had been caught again and again by a strength not its own. The sentence is a reminder that no one in this camp reached Sinai by their own wingbeat.\n\nThe destination matters as much as the carrying: “and brought you unto myself.” The goal of the exodus was not a plot of land, which is not mentioned, but God’s own presence. The song at the sea said the same (Exodus 15:13). The sentence also lays down the logic of the whole covenant. The Hebrew has the plural, eagles, so the picture is of a company of strong wings under a whole people rather than one bird under one nestling. God acts first, the people are redeemed, and only then does he speak of what the redeemed should do. The same order opens the Ten Commandments, which begin with the words about the God who brought them out of Egypt (Exodus 20:2).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "נְשָׁרִים (nesharim) — eagles",
+          "explanation": "The word names large soaring birds of prey, most likely griffon vultures as well as eagles. Scripture uses the image for strength and renewal (Isaiah 40:31) and, as here, for a parent bearing its young to safety (Deuteronomy 32:11). The picture is of rescue and training, not of speed alone.",
+          "scriptureReferences": [
+            "Isaiah 40:31",
+            "Deuteronomy 32:11",
+            "Psalm 103:5"
+          ]
+        },
+        {
+          "term": "וָאָבִא אֶתְכֶם אֵלָי (va’avi etkhem elay) — and I brought you to myself",
+          "explanation": "The verb “bring” is used of leading someone into a house or into a chosen place. Its object here is not a land but a person: “to me.” The same movement from slavery to nearness stands behind the song of Moses and Miriam (Exodus 15:17) and behind the picture of Israel as bride in Jeremiah 2:2.",
+          "scriptureReferences": [
+            "Exodus 15:17",
+            "Jeremiah 2:2"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 19:5",
+      "bibleText": "Now therefore, if ye will obey my voice indeed, and keep my covenant, then ye shall be a peculiar treasure unto me above all people: for all the earth is mine:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Galatians 3:17",
+        "Genesis 26:5",
+        "Exodus 2:24",
+        "Deuteronomy 7:6",
+        "Psalm 24:1"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“Now therefore” turns the speech from past to future. Verse 4 told what God had done; verse 5 names the response he looks for: “if ye will obey my voice indeed, and keep my covenant.” The Hebrew doubles the verb for hearing, so the demand is to listen in earnest, with the whole will. This is the only verse in the opening speech with an “if,” and it must be read in light of the verse before it. These people are already redeemed. Nothing here makes obedience the price of the exodus. It concerns the kind of life the rescued are to live, and the place they may occupy as a people near to God.\n\nPaul states the same sequence in his letter to Galatia: the covenant of promise made with Abraham was not cancelled by what came 430 years later (Galatians 3:17). God had already said of Abraham that he obeyed his voice and kept his commandments and laws (Genesis 26:5), and the shape of the covenant at Sinai grows from that earlier promise. The covenant to be kept here is the one God is now proposing, whose terms are still to be spelled out in the commandments and sealed in Exodus 24; it grows out of the older promise that God remembered when he heard Israel groan (Exodus 2:24), and does not replace it. The reward is expressed in the language of a king’s private wealth: “a peculiar treasure unto me above all people.” A king’s treasure is what he guards, values and carries with him, and God calls Israel that. He adds a reason that keeps pride in check: “for all the earth is mine.” Israel is chosen from among the nations, but the one who owns the whole world is not hoarding a favourite. Elsewhere he says that through Abraham’s line all families of the earth would be blessed (Genesis 12:3). The same Lord who rescued them asks that his voice be heard, because grace that has saved a people does not release them from his law; it supplies the reason and the power to keep it (Romans 3:31). Being his treasure carries a task as well as a comfort.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "שָׁמוֹעַ תִּשְׁמְעוּ (shamo‘a tishme‘u) — you will indeed hear",
+          "explanation": "Hebrew often places an infinitive before its verb to stress it, so this phrase means to listen thoroughly. Shama carries both hearing and obeying, which is why the Greek Old Testament renders the phrase as hearing with the ear. Moses uses the same construction when he calls Israel to listen to the LORD’s voice (Deuteronomy 28:1).",
+          "scriptureReferences": [
+            "Deuteronomy 28:1",
+            "Jeremiah 7:23"
+          ]
+        },
+        {
+          "term": "סְגֻלָּה (segullah) — treasured possession",
+          "explanation": "Segullah is property held privately by a king, apart from what belongs to the state. Moses applies it to Israel as a people God has chosen (Deuteronomy 7:6), and Malachi uses the word of those whom the LORD will spare on the day he acts (Malachi 3:17). Paul’s Greek echoes it when he says that Christ purified for himself a people of his own (Titus 2:14).",
+          "scriptureReferences": [
+            "Deuteronomy 7:6",
+            "Malachi 3:17",
+            "Titus 2:14"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 19:6",
+      "bibleText": "And ye shall be unto me a kingdom of priests, and an holy nation. These are the words which thou shalt speak unto the children of Israel.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "1 Peter 2:9",
+        "Revelation 1:6",
+        "Isaiah 61:6",
+        "Leviticus 19:2",
+        "Exodus 28:1"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The speech reaches its summit in two titles: “a kingdom of priests, and an holy nation.” A priest stands between God and others. To call the whole nation priestly means it is to stand among the nations as a representative of God, making him known to them and pleading their need before him. Every Israelite, not only a chosen few, is brought into this nearness, a remarkable promise to people who had lately been slaves. The earth belongs to the LORD (verse 5), and Israel is the people through whom he means to draw it to himself.\n\nThe two titles are not the same thing said twice: the first stresses access and service, the second stresses likeness to God. “Holy” is a word of belonging and of character. A holy nation is set apart as God’s own, and set apart to reflect him; the commands that follow in Leviticus put it directly: be holy, for I am holy (Leviticus 19:2). The calling does not ask Israel to be separate for its own sake. Its distinctiveness is the shop window of a God who is just, merciful and near, and it is meant to attract.\n\nThe Aaronic priesthood, which is introduced a few chapters later (Exodus 28:1), does not cancel this calling. It serves it, for a separate order of priests teaches the whole nation what priesthood means. The New Testament takes these very titles and applies them to the people who belong to Jesus Christ: a royal priesthood and an holy nation, called to show forth the praises of him who called them out of darkness (1 Peter 2:9; Revelation 1:6). Israel stumbled in the role, and Christ, the faithful Israelite, fulfils it; those united to him share both his standing and his task.\n\nThe closing line, “These are the words which thou shalt speak,” fixes the message. Moses is to add nothing and to leave nothing out.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מַמְלֶכֶת כֹּהֲנִים (mamlekhet kohanim) — kingdom of priests",
+          "explanation": "The phrase joins royal rule and priestly service in one nation. It can be read as a kingdom made up of priests, or a kingdom that serves as priest to others, and the context of verse 5 (“all the earth is mine”) favours the second. The Greek Old Testament renders it as a royal priesthood, the form Peter quotes (1 Peter 2:9). Isaiah later says the same people will be called priests of the LORD (Isaiah 61:6).",
+          "scriptureReferences": [
+            "1 Peter 2:9",
+            "Isaiah 61:6",
+            "Revelation 5:10"
+          ]
+        },
+        {
+          "term": "גּוֹי קָדוֹשׁ (goy qadosh) — holy nation",
+          "explanation": "Goy is the ordinary word for a nation, usually used of Gentiles; here it is applied to Israel as one nation among the others. Qadosh points to being set apart for God and sharing his character. The word reappears when the people are told to keep themselves from what is unclean (Leviticus 11:44-45) and when the LORD sets Israel high above all nations in praise and honour (Deuteronomy 26:19).",
+          "scriptureReferences": [
+            "Leviticus 11:44-45",
+            "Deuteronomy 26:19"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 19:7",
+      "bibleText": "And Moses came and called for the elders of the people, and laid before their faces all these words which the LORD commanded him.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 4:29-31",
+        "Exodus 18:21-26",
+        "Exodus 24:3",
+        "Deuteronomy 5:1"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses comes down and summons the elders, the recognised heads of tribes and clans who had stood with him from the first meeting in Egypt (Exodus 4:29-31). He “laid before their faces all these words.” The Hebrew picture is of setting something out on a table to be examined. Nothing is smuggled in or pressed on them. The whole of God’s offer, from the memory of the eagles’ wings to the promise of priesthood, is placed in front of the people’s leaders for a considered reply.\n\nThat detail says something about the nature of this covenant. God is the sovereign, and he needs no one’s consent to be God. Yet he chooses to enter a relationship in which the other party answers freely. The elders speak for the families, as Jethro’s counsel had recently arranged for judgment (Exodus 18:21-26), and the offer travels from the mountain to the tents by an orderly route.\n\nThe verse is brief, but it keeps the pace of the chapter: up the mountain, down to the people, back up again. Moses spends much of the next few days climbing, and each trip carries a message in one direction or the other. The whole structure of mediation, a go-between who carries God’s word to the people and the people’s word to God, is being rehearsed before the law is even given.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיָּשֶׂם לִפְנֵיהֶם (vayyasem lifneihem) — and set before them",
+          "explanation": "The verb sim is used of placing something deliberately, as when a meal is laid out or a choice is set before someone. Moses later uses the same idea in his last sermon, when he sets before Israel life and death and urges them to choose life (Deuteronomy 30:15, 19). Here the whole offer of the covenant is laid out for consideration.",
+          "scriptureReferences": [
+            "Deuteronomy 30:15",
+            "Deuteronomy 30:19"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 19:8",
+      "bibleText": "And all the people answered together, and said, All that the LORD hath spoken we will do. And Moses returned the words of the people unto the LORD.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 24:3",
+        "Deuteronomy 5:28-29",
+        "Matthew 26:33-35",
+        "Jeremiah 31:33",
+        "Romans 8:3-4"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The answer comes in one voice: “All that the LORD hath spoken we will do.” The people say it together, there is no dissent, and Moses carries the answer back up the mountain. On the surface it is a fine moment, the nation’s first covenant vow. They have seen what God did in Egypt and at the sea, and they respond with gratitude and resolve.\n\nYet the promise is made before they have heard the commandments themselves. They have been told only that God has carried them and that he wants obedience. They pledge everything without knowing how much it will ask, and without any hint that they might need help to fulfil it. The scene should be read next to Peter’s protest at the supper table, that though everyone else might fall away he would not (Matthew 26:33-35). The pledge is sincere, and it is made in self-confidence.\n\nGod’s own later comment on the vow is memorable. Looking back, Moses recalls that the LORD said the people had spoken well, and then added a longing: “O that there were such an heart in them” (Deuteronomy 5:28-29). The words are approving and wistful at once. God welcomed the desire and knew that desire alone would not carry them. Within weeks, while Moses is still on the mountain, the same people will be dancing around a calf (Exodus 32:1-6). What they have promised here is only the first stage; the covenant is sealed in Exodus 24 after the commandments have been spoken and the people have heard the terms in full.\n\nThe law was never given to be a ladder by which a sinner earns his way up to God; the people were already redeemed. But the vow shows why a promise of future obedience cannot be the foundation. The prophets look for a covenant in which God writes the law on the heart (Jeremiah 31:33), and Paul says that what the law could not do, because the flesh was weak, God did by sending his Son, so that the righteousness of the law might be fulfilled in those who walk by the Spirit (Romans 8:3-4).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "נַעֲשֶׂה (na‘aseh) — we will do",
+          "explanation": "This single Hebrew word carries the whole pledge. When Moses reads the book of the covenant aloud, the people repeat it and add “and be obedient,” which is “we will do and we will hear” (Exodus 24:7). The word is simple and confident. The later chapters show how much weaker the doing proved than the saying (Exodus 32:1).",
+          "scriptureReferences": [
+            "Exodus 24:7",
+            "Exodus 32:1"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 19:9",
+      "bibleText": "And the LORD said unto Moses, Lo, I come unto thee in a thick cloud, that the people may hear when I speak with thee, and believe thee for ever. And Moses told the words of the people unto the LORD.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 13:21-22",
+        "Exodus 14:31",
+        "Deuteronomy 4:9-12",
+        "Matthew 17:5"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "God answers the vow with a promise of his own: “Lo, I come unto thee in a thick cloud.” The cloud is the same covering that guided the camp as a pillar (Exodus 13:21-22), now thickened into a dark storm cloud around the mountain. Sinful people could not bear unveiled glory, so the darkness is a mercy as well as a sign of majesty. The reason is stated at once: “that the people may hear when I speak with thee, and believe thee for ever.”\n\nThe purpose is the standing of Moses. The people are about to hear God’s own voice, and when they do, they will know that the words Moses carries are not his invention. The confirmation is not meant to be momentary. Belief that lasts “for ever” rests on something heard and seen at the mountain, which later generations are told to remember (Deuteronomy 4:9-12). Israel’s faith is therefore built on a public event and never on private revelation. The Hebrew verb for trusting Moses is the one used of Israel’s belief at the sea (Exodus 14:31), and this is the last place in the Pentateuch where the word is used of the people in a good sense; after it come mostly accounts of unbelief.\n\nSeveral centuries on, God authenticates another mediator in a similar way. At the Jordan and again on a mountain of transfiguration a voice from heaven names Jesus as the beloved Son and tells the disciples to listen to him (Matthew 3:17; 17:5). The pattern is consistent. When God sends someone to speak for him, he does not leave the people with only the messenger’s word.\n\nThe verse closes by saying that Moses “told the words of the people unto the LORD.” The report is easiest read as following God’s speech: Moses came up, heard what the LORD intended, and then laid the people’s answer before him. Each ascent begins with God speaking, and the mediator carries both words, God’s to the people and the people’s to God.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "עַב הֶעָנָן (av he‘anan) — thick cloud",
+          "explanation": "Av means something dense, a thicket or a heavy covering, and with “the cloud” it describes a thick storm cloud that hides the mountain’s summit. Solomon met the same kind of darkness at the dedication of the temple, where he said the LORD would dwell in thick darkness (1 Kings 8:12). The cloud both reveals God’s presence and shields the people from it.",
+          "scriptureReferences": [
+            "1 Kings 8:12",
+            "Psalm 97:2"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 19:10",
+      "bibleText": "And the LORD said unto Moses, Go unto the people, and sanctify them to day and to morrow, and let them wash their clothes,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 35:2",
+        "Joshua 3:5",
+        "Psalm 24:3-4",
+        "Hebrews 10:22"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Having promised to come, the LORD tells Moses how the people must get ready: “sanctify them to day and to morrow, and let them wash their clothes.” They are given two days. The one who is about to draw near is not a tribal deity who can be met on any terms, and the days of preparation say plainly that the meeting is solemn.\n\nTo sanctify is to set apart. In this setting it includes a deliberate turning of attention to God and the simple physical act of washing. Jacob had done something like this, long before, when he told his household to put away their idols, wash and change their garments before going up to Bethel (Genesis 35:2). Clean clothes do not make a heart clean, and nobody at Sinai could have thought otherwise. But the outward act gave bodily form to an inward readiness, in the way a bowed head accompanies a prayer. The washing is the first stage only; the offering of blood that completes the people’s consecration comes later, when the covenant is sealed (Exodus 24:5-8). Nor does the call to be ready shut out a sinner who comes in repentance. He is received so that he may be made fit, and Sinai’s ceremony teaches the seriousness of that meeting.\n\nThe lesson reaches the prophets and the psalmists. “Who shall ascend into the hill of the LORD?” asks the psalm, and answers with clean hands and a pure heart (Psalm 24:3-4). The writer to the Hebrews takes the image of washing and applies it to the Christian’s approach to God, with hearts sprinkled from an evil conscience and bodies washed with pure water (Hebrews 10:22). Throughout the Bible, God is near and also holy, and the way to him is always prepared by his own provision.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וְקִדַּשְׁתָּם (veqiddashtam) — and sanctify them",
+          "explanation": "The verb qadash in this form means to make holy, to set apart for God’s use. It is used of days and objects (Genesis 2:3; Exodus 29:37) as well as people. For the people at Sinai it meant a short period of deliberate readiness in body and heart, quite different from the lasting holiness described in verse 6.",
+          "scriptureReferences": [
+            "Genesis 2:3",
+            "Exodus 29:37"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 19:11",
+      "bibleText": "And be ready against the third day: for the third day the LORD will come down in the sight of all the people upon mount Sinai.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 22:4",
+        "Exodus 19:18",
+        "Hosea 6:2",
+        "1 Corinthians 15:4",
+        "John 1:14"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The deadline is fixed: “be ready against the third day: for the third day the LORD will come down in the sight of all the people.” Until now, God had spoken to Moses and acted through signs. Now he will come in a way that every person in the camp can see, so that nobody will have to depend on a report from someone else. The verb “come down” is one the Old Testament uses sparingly and always with weight. God does not need to travel, and the language shows that he condescends to meet creatures on their own level. Psalm 18 pictures him bowing the heavens and coming down with darkness under his feet (Psalm 18:9). The same movement stands behind the most astonishing line in the Gospels, that the Word became flesh and lived among us (John 1:14).\n\nThe third day also carries meaning in Scripture. Abraham saw Mount Moriah on the third day (Genesis 22:4), and Hosea speaks of being raised up on the third day (Hosea 6:2). The Sinai text does not make a prophecy of it, and care is needed. Still, the apostles preached that Christ rose on the third day, in line with the Scriptures (1 Corinthians 15:4), and this chapter belongs to the long line of third-day moments in which God acts decisively for his people.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "יֵרֵד (yered) — he will come down",
+          "explanation": "The verb yarad means to descend, and in the Old Testament it is the standard word for God drawing near to act or to see for himself. He comes down to look at the tower of Babel (Genesis 11:5) and to deliver Israel from Egypt (Exodus 3:8). At Sinai the same verb describes a coming that the whole camp will witness.",
+          "scriptureReferences": [
+            "Genesis 11:5",
+            "Exodus 3:8"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 19:12",
+      "bibleText": "And thou shalt set bounds unto the people round about, saying, Take heed to yourselves, that ye go not up into the mount, or touch the border of it: whosoever toucheth the mount shall be surely put to death:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 33:20",
+        "Hebrews 12:18-24",
+        "Numbers 1:51",
+        "Hebrews 10:19-20",
+        "Leviticus 10:1-3"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Along with the invitation comes a limit. Moses is told to “set bounds unto the people round about,” a visible line around the mountain that no one may cross, whether by climbing or even by touching the border. Anyone who disobeys is to die. The severity is startling, and it needs to be read in context. The mountain is holy because God is about to descend on it, and holiness in that sense is dangerous to a sinful creature, the way fire is dangerous to a child who has never been taught what it is.\n\nThe boundary expresses God’s mercy as much as his holiness. If the people were left to wander up the slopes out of curiosity, they would be consumed. God tells them in advance, builds a fence, and attaches a warning. Verse 21 shows his concern that “many of them perish,” and the whole arrangement is designed to prevent that outcome. Elsewhere Moses learns that no one can see God’s face and live (Exodus 33:20). The limit is the truth about the distance between the creator and the creature.\n\nThe New Testament refers to this scene to show how different the new covenant is. The writer to the Hebrews recalls how the people could not endure the command that even a beast touching the mountain should be stoned, and then says that believers have not come to such a mountain but to Mount Zion and to Jesus, the mediator of a new covenant (Hebrews 12:18-24). The old fence marks the distance that Christ has crossed, and through his flesh we may draw near with boldness (Hebrews 10:19-20). The fence at Sinai also anticipates the careful boundaries around the later tabernacle (Numbers 1:51).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וְהִגְבַּלְתָּ (vehigbalta) — and you shall set bounds",
+          "explanation": "The verb comes from gebul, a border or boundary line. Moses is to mark an edge around the mountain that sets apart the ground where God will appear. The same noun marks the “border” of the mountain in this verse, and it is the ordinary word for the boundaries of tribal territories in the book of Joshua (Joshua 15:1).",
+          "scriptureReferences": [
+            "Joshua 15:1",
+            "Deuteronomy 19:14"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 19:13",
+      "bibleText": "There shall not an hand touch it, but he shall surely be stoned, or shot through; whether it be beast or man, it shall not live: when the trumpet soundeth long, they shall come up to the mount.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Hebrews 12:20",
+        "Joshua 6:5",
+        "Leviticus 25:9",
+        "1 Thessalonians 4:16",
+        "Exodus 24:1"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The penalty for crossing the line is carried out without contact: the offender must be stoned or shot through, so that no one touches the one who has touched the mountain. The holiness that has settled on the ground is thought of as spreading to whatever draws near it, and the executioners must not be caught by it. Animals fall under the same rule, which shows that the danger belongs to the place and does not depend on anyone’s intention. The writer to the Hebrews recalls this very command as the moment the people could not bear (Hebrews 12:20).\n\nThe verse ends with a promise: “when the trumpet soundeth long, they shall come up to the mount.” The pronoun cannot mean the whole camp, for verse 12 forbids that and the people never did climb. It points to those God would later call, Moses and Aaron with Nadab, Abihu and the seventy elders (Exodus 24:1-2, 9). The word for the blast, yovel, is a ram’s horn sounded for a great occasion; it sounds again at the fall of Jericho (Joshua 6:5) and gives its name to the jubilee year, when the horn announces liberty across the land (Leviticus 25:9).\n\nThe boundary is therefore not a permanent wall. It has a gate, and God’s own sound opens it to those he names, not the impatience of the crowd. Nobody gets up the mountain by pushing. A horn blown at God’s choosing will call, and the Bible keeps returning to that picture at the end of the age, when the trumpet of God sounds and the dead in Christ rise (1 Thessalonians 4:16).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "יֹבֵל (yovel) — long blast, ram’s horn",
+          "explanation": "Yovel names a ram’s horn or the long note it produces. Here it is the only use in the chapter; the later blasts in verses 16 and 19 are called shofar, a different word, and may be a different sound. Elsewhere it gives its name to the fiftieth year, announced by the horn on the Day of Atonement (Leviticus 25:9). In this verse it marks the moment when the appointed few may go up.",
+          "scriptureReferences": [
+            "Leviticus 25:9",
+            "Joshua 6:5"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 19:14",
+      "bibleText": "And Moses went down from the mount unto the people, and sanctified the people; and they washed their clothes.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Ezekiel 36:25-26",
+        "Hebrews 9:13-14",
+        "Titus 3:5",
+        "Exodus 19:10"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses goes down, sanctifies the people, and they wash their clothes. The report is almost without comment, and the plainness is part of its meaning. The command of verse 10 is carried out as given. After the stirring pledge of verse 8, here at last is a small, practical act of obedience, and it is done.\n\nThe prophets will later say that outward washing was always meant to point beyond itself. God promises through Ezekiel to sprinkle clean water on his people and give them a new heart (Ezekiel 36:25-26), and the New Testament says that Christ’s blood purges the conscience from dead works to serve the living God (Hebrews 9:13-14). Washing at Sinai was a preparation and a picture. The cleansing that truly fits a person for God’s presence is the gift of God himself (Titus 3:5).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "כִּבְּסוּ (kibbesu) — they washed",
+          "explanation": "Kabas is the verb for laundering cloth by treading or beating it. It is used of washing garments before an encounter with God (Genesis 35:2) and, in a more inward sense, of the plea to be washed from iniquity (Psalm 51:2). The simplest meaning here is a practical one, clothes made clean for a solemn day.",
+          "scriptureReferences": [
+            "Psalm 51:2",
+            "Jeremiah 4:14"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 19:15",
+      "bibleText": "And he said unto the people, Be ready against the third day: come not at your wives.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Leviticus 15:16-18",
+        "1 Samuel 21:4-5",
+        "1 Corinthians 7:5",
+        "Joel 2:16",
+        "Hebrews 13:4"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses adds one more instruction: “Be ready against the third day: come not at your wives.” For three days, married couples are to abstain. Sexual union is not sinful. The same Law treats it as a gift of marriage, and the author of Hebrews says that marriage is honourable and the bed undefiled (Hebrews 13:4). The instruction arises from a different principle, that anything which leaves a person in a state of ritual uncleanness, even a lawful and natural thing, is to be set aside when approaching the holy (Leviticus 15:16-18).\n\nThe command illustrates the same principle seen when David’s men ate the consecrated bread, which the priest allowed only because they had kept from women (1 Samuel 21:4-5). Paul uses the same reasoning for Christians, who may agree for a time to set aside the marriage relationship in order to give themselves to prayer (1 Corinthians 7:5). The point is the wholehearted attention of the people to God, and it is no judgment on the body. The instruction is addressed to the men as heads of households, and the sense is that all the camp is to be ready together. A people about to hear their God speak should give that moment their whole attention. The prophet Joel will later call for a sacred assembly with the same urgency, in which even the bridegroom leaves his chamber and the bride her closet (Joel 2:16).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "נְכֹנִים (nekhonim) — ready, established",
+          "explanation": "The word is built on the verb kun, to be firm or set in place, and describes a readiness that has been settled in advance. Proverbs uses the same root when it says that a heart committed to the LORD finds its plans established (Proverbs 16:3), and a psalmist declares a fixed heart ready to sing (Psalm 57:7).",
+          "scriptureReferences": [
+            "Proverbs 16:3",
+            "Psalm 57:7"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 19:16",
+      "bibleText": "And it came to pass on the third day in the morning, that there were thunders and lightnings, and a thick cloud upon the mount, and the voice of the trumpet exceeding loud; so that all the people that was in the camp trembled.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Psalm 68:7-8",
+        "Hebrews 12:21",
+        "Revelation 4:5",
+        "1 Thessalonians 4:16",
+        "Isaiah 66:2"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "On the morning of the third day the mountain erupts: “thunders and lightnings, and a thick cloud upon the mount, and the voice of the trumpet exceeding loud.” The word for thunders is the plural of the Hebrew word for voice, and the sense is of sounds that carry meaning, a sky that speaks. Over all of it sounds a horn which no man blew. “All the people that was in the camp trembled.”\n\nThe trembling is the correct response. Poets of Israel came back to this day when they described God’s coming: the earth shook and the heavens poured, and Sinai itself was moved at the presence of the God of Israel (Judges 5:4-5; Psalm 68:7-8). The writer to the Hebrews says the sight was so terrible that even Moses said he feared exceedingly and quaked (Hebrews 12:21). Isaiah later sets this trembling at the heart of true worship: God looks to the one who is of a contrite spirit and trembles at his word (Isaiah 66:2).\n\nThe scene also supplies much of the vocabulary of the last things. The throne room in Revelation has lightnings, thunderings and voices (Revelation 4:5), and Paul says that the Lord himself will descend from heaven with a shout and with the trumpet of God (1 Thessalonians 4:16). Sinai is not the Second Coming, but the Bible uses its imagery to describe the day when Christ returns, visibly and personally, and every eye will see him (Revelation 1:7).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "קֹלֹת (qolot) — thunders, voices",
+          "explanation": "Qol means voice or sound, and its plural is the usual Hebrew word for thunder, as though the storm itself were speaking. Psalm 29 repeats the phrase “the voice of the LORD” seven times over the waters and the wilderness, and the psalm’s storm echoes the Sinai scene. In Exodus 20:18 the people perceive the thunderings, and the voices carry meaning.",
+          "scriptureReferences": [
+            "Psalm 29:3",
+            "Exodus 20:18"
+          ]
+        },
+        {
+          "term": "שֹׁפָר (shofar) — ram’s-horn trumpet",
+          "explanation": "The shofar is a horn, normally of a ram, used to call assemblies, to warn of danger and to announce the LORD’s acts. At Sinai its sound grows steadily louder and comes without a human player. Later the shofar was blown at Israel’s great feasts (Leviticus 23:24) and in the prophets’ warnings of the great day of the LORD (Joel 2:1).",
+          "scriptureReferences": [
+            "Leviticus 23:24",
+            "Joel 2:1"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 19:17",
+      "bibleText": "And Moses brought forth the people out of the camp to meet with God; and they stood at the nether part of the mount.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 4:10-11",
+        "Exodus 29:42-43",
+        "Exodus 33:7",
+        "Amos 4:12"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses brings the people “out of the camp to meet with God.” The words are easy to pass over. The thunder has just frightened them, and it is Moses who leads them out of their tents toward the mountain. Meeting is the purpose. God has been called a lawgiver and a judge, but the first thing the verse says about the scene is that it is a meeting, with a people brought to stand before him.\n\nThe same language will describe the tabernacle, called the tent of meeting, where God promises to meet with Israel and speak with them (Exodus 29:42-43). Sinai therefore sets the pattern. The giving of the law and the building of the sanctuary will both serve the aim stated here, that God and his redeemed people should be together. The prophets later turn the idea into a summons: “Prepare to meet thy God, O Israel” (Amos 4:12).\n\nThey stand “at the nether part of the mount,” which means the foot of the mountain. It is as near as the boundary allows. In the next verses God draws near, and still the line holds.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "לִקְרַאת הָאֱלֹהִים (liqrat ha’elohim) — to meet God",
+          "explanation": "Liqrat means toward or to meet, and is used of someone going out to greet an approaching person, as Laban ran to meet Jacob (Genesis 29:13) and Moses went out to meet his father-in-law (Exodus 18:7). Used of God, it makes Sinai a meeting between a king and the people he has brought to himself.",
+          "scriptureReferences": [
+            "Genesis 29:13",
+            "Exodus 18:7"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 19:18",
+      "bibleText": "And mount Sinai was altogether on a smoke, because the LORD descended upon it in fire: and the smoke thereof ascended as the smoke of a furnace, and the whole mount quaked greatly.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Psalm 68:8",
+        "Exodus 24:17",
+        "Deuteronomy 4:24",
+        "Hebrews 12:28-29",
+        "Genesis 15:17"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The mountain is now “altogether on a smoke, because the LORD descended upon it in fire.” Smoke rises like that of a kiln, and the whole mount quakes. The pieces of the image fit together: the fire is God’s presence, the smoke is the sign of his hiding in his own brightness, and the shaking is creation responding to its Maker. Another Bible passage reads the scene the same way, saying the earth trembled and the mountains melted at the presence of the LORD, the God of Sinai (Psalm 68:8).\n\nFire has been the sign of God’s presence in this story since the bush that burned without being consumed (Exodus 3:2). It will be the sign of his glory on the mountaintop, where the people see it like a devouring fire (Exodus 24:17). Moses will explain the meaning to the next generation: the LORD thy God is a consuming fire (Deuteronomy 4:24). The New Testament repeats those words for believers who have received a kingdom that cannot be shaken (Hebrews 12:28-29). The smoke of a furnace appears once before in Genesis, in the covenant with Abraham, when a smoking furnace and a burning lamp passed between the pieces of the sacrifice (Genesis 15:17). The same fire that sealed the promise to Abraham now sits on the mountain where Abraham’s descendants stand. The God who made the promise is the God who has come.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "כִּבְשַׁן (kivshan) — furnace, kiln",
+          "explanation": "The kivshan is a brick or lime kiln, a place of great heat and dense rising smoke. Abraham saw the same kind of smoke over the ruined cities of the plain (Genesis 19:28). At Sinai the word describes smoke that is the product of fire, and the writer wants his readers to picture the intensity of the burning.",
+          "scriptureReferences": [
+            "Genesis 19:28",
+            "Exodus 9:8"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 19:19",
+      "bibleText": "And when the voice of the trumpet sounded long, and waxed louder and louder, Moses spake, and God answered him by a voice.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Psalm 81:7",
+        "Deuteronomy 4:12",
+        "Exodus 20:1",
+        "Numbers 12:6-8"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The trumpet grows “louder and louder,” and into the din Moses speaks and God answers “by a voice.” This is the fulfilment of verse 9, where God had promised that the people would hear him speak with Moses. If the cry of Moses was the trembling words Hebrews recalls (Hebrews 12:21), God’s answer to a frightened servant is itself a picture of what the law is: God addressing creatures made in his image, who need to be told how to live in step with him. The conversation takes place in the open air, in the people’s hearing, with a voice that is plainly more than thunder. Moses speaks, and God replies in words.\n\nMoses later reminds the people what they heard: they heard the sound of words but saw no form, only a voice (Deuteronomy 4:12). The psalmist remembers God answering in the secret place of thunder (Psalm 81:7). God was heard in this way for a reason, as Moses explains, so that Israel would not make an image of the one who spoke from fire (Deuteronomy 4:15-16).\n\nThe moment is the hinge of the chapter. The next sound the people hear will be God’s speaking of the commandments, beginning in the first verse of the next chapter (Exodus 20:1). Until then the narrative holds its breath, as the roar of the trumpet fills the plain.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "יַעֲנֶנּוּ בְקוֹל (ya‘anennu veqol) — he answered him with a voice",
+          "explanation": "The verb ana means to answer, and the phrase “with a voice” is in many versions rendered as “in thunder,” though the Hebrew word qol is plain voice. The result is a conversation between Moses and God held where the people can hear, as the one who speaks does so in a voice that can be understood (Deuteronomy 5:24).",
+          "scriptureReferences": [
+            "Deuteronomy 5:24",
+            "Psalm 99:6"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 19:20",
+      "bibleText": "And the LORD came down upon mount Sinai, on the top of the mount: and the LORD called Moses up to the top of the mount; and Moses went up.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 24:15-18",
+        "Exodus 34:2",
+        "Deuteronomy 5:5",
+        "Hebrews 8:5",
+        "Hebrews 6:19-20"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The LORD “came down upon mount Sinai, on the top of the mount,” and then he calls Moses up, and Moses goes. This is the second of Moses’ ascents in the chapter (the first was in verse 3), and what separates it from the first is that the whole people now stand below, watching their leader climb into the fire and cloud. The one man who may ascend goes alone, and the speed with which he does so, “and Moses went up,” is one of the quiet tributes the text pays to him.\n\nOn this mountain Moses will receive more than the commandments. He will be shown the pattern for the tabernacle (Exodus 25:9), a pattern the letter to the Hebrews calls the one shown to him in the mount (Hebrews 8:5), and he will spend two periods of forty days in God’s presence (Exodus 24:18; 34:28). Everything that makes Israel a nation under God, its law, its sanctuary and its worship, is placed in Moses’ hands there.\n\nMoses acts as a mediator once more, and the picture is incomplete in a way the New Testament makes plain. Moses climbs, but he cannot take anyone with him. Christ, the true mediator, has gone ahead as our forerunner into the presence of God (Hebrews 6:19-20).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיִּקְרָא יְהוָה לְמֹשֶׁה (vayyiqra YHWH lemosheh) — and the LORD called Moses",
+          "explanation": "The same verb and name stand together when God calls Moses from the bush (Exodus 3:4), and again when he summons him into the tent of meeting (Leviticus 1:1). The pattern shows a God who initiates each approach. Moses does not break into God’s presence; he is invited.",
+          "scriptureReferences": [
+            "Exodus 3:4",
+            "Leviticus 1:1"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 19:21",
+      "bibleText": "And the LORD said unto Moses, Go down, charge the people, lest they break through unto the LORD to gaze, and many of them perish.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "1 Samuel 6:19",
+        "Exodus 33:20",
+        "Numbers 4:20",
+        "Ezekiel 33:11"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "No sooner has Moses reached the top than he is sent down again: “Go down, charge the people, lest they break through unto the LORD to gaze, and many of them perish.” The detail is revealing. God has already ordered the boundary set, yet he sends his servant straight back with a second warning, which suggests that some in the camp were less respectful of the line than they looked. His concern is for the people’s lives.\n\nThe fault he fears is gazing, the temptation to see for oneself what has been forbidden. The story of Beth-shemesh later shows what happens to those who look curiously at what is holy, when many of the men there are struck down for looking into the ark of the LORD (1 Samuel 6:19). The danger is not that seeing is wrong in itself. The danger is that holiness encountered without preparation destroys, and God insists on telling them in advance.\n\nThis explains the tone of the whole scene. The warnings are frequent and strong because the LORD takes no pleasure in anyone’s death. Ezekiel states the principle for all time: “I have no pleasure in the death of the wicked” (Ezekiel 33:11). The fence at Sinai belongs to the ministry of a God who is zealous to preserve the very people whom his presence would otherwise consume, and it points forward to a way of access that he himself will provide.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "לִרְאוֹת (lir’ot) — to see, to gaze",
+          "explanation": "The verb ra’ah is the plain Hebrew word for seeing, and the surrounding warning makes it mean looking out of curiosity. Moses is later allowed to see something of God’s glory, but only in a cleft of the rock and with God’s hand covering him (Exodus 33:21-23). Being invited to see and breaking in to gaze are different things.",
+          "scriptureReferences": [
+            "Exodus 33:21-23",
+            "Numbers 4:20"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 19:22",
+      "bibleText": "And let the priests also, which come near to the LORD, sanctify themselves, lest the LORD break forth upon them.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Leviticus 10:3",
+        "2 Samuel 6:6-8",
+        "Exodus 24:5",
+        "1 Peter 4:17"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“And let the priests also, which come near to the LORD, sanctify themselves.” The priests mentioned here cannot yet be the sons of Aaron, whose office is not established until Exodus 28 and 29. The word probably refers to those who had been serving as the nation’s sacrificial officiants, such as the young men Moses later sends to offer burnt offerings (Exodus 24:5). They already come near to God in their duties, and for that very reason, they are warned.\n\nThese men may well have felt that their office gave them an easier right of way, and the order is aimed at that assumption: a sacred calling is no substitute for a cleansed life, as Eli’s sons would later prove (1 Samuel 2:12-17). Closeness brings greater responsibility. The people at the foot of the mountain are guarded by a line, and those who regularly approach God are not exempt from the same holiness. Later, when Nadab and Abihu offer strange fire, God says through Moses that he will be sanctified in those who come near him (Leviticus 10:3). Peter draws the same conclusion about the community of believers: judgment begins at the house of God (1 Peter 4:17).\n\nThe expression “break forth upon them” is vivid. God’s holiness is pictured as a force that bursts out against anything that is not prepared to meet it. David used the same verb when the LORD broke forth against Uzzah (2 Samuel 6:6-8). It is a warning given with care, and it shows that the one who invites people near also teaches them how.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "יִפְרֹץ (yifrots) — he will break out",
+          "explanation": "Parats means to burst through, as water bursts a dam or a crowd a wall. In the account of Uzzah it gives the place its name, Perez-uzzah, the breaking out against Uzzah (2 Samuel 6:8). In this verse it expresses the power of divine holiness against those who approach it unprepared.",
+          "scriptureReferences": [
+            "2 Samuel 6:8",
+            "Exodus 19:24"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 19:23",
+      "bibleText": "And Moses said unto the LORD, The people cannot come up to mount Sinai: for thou chargedst us, saying, Set bounds about the mount, and sanctify it.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 19:12",
+        "Exodus 3:11",
+        "Exodus 4:10",
+        "Psalm 103:14"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses answers with an objection that sounds entirely reasonable: “The people cannot come up to mount Sinai: for thou chargedst us, saying, Set bounds about the mount, and sanctify it.” He reminds God that the boundary has been drawn and the mountain consecrated, and he suggests that a second warning is therefore unnecessary. The people are not going to break through.\n\nMoses has a habit of answering God with an objection. At the bush he asked who he was to go to Pharaoh, and said he was slow of speech (Exodus 3:11; 4:10). This time he is not unwilling, and his reply is the kind a faithful servant might give. Yet God does not answer the argument; he simply repeats the order. The wisdom of the repetition lies in what God knows about people. The psalmist says that he knows our frame and remembers that we are dust (Psalm 103:14), and he is better acquainted with the tendency to push forward than a leader who sees obedient faces.\n\nThe exchange also shows that the boundary of verse 12 is not carelessly given. It will be reinforced as often as needed until the danger has passed. The fence is part of the covenant’s mercy.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וְקִדַּשְׁתּוֹ (veqiddashto) — and set it apart",
+          "explanation": "The verb qadash, used here of the mountain, shows that holiness could attach to a place because of God’s presence. The ground at the bush became holy for the same reason (Exodus 3:5), and the tabernacle and its furnishings would later be consecrated by God’s glory (Exodus 29:43). Moses reminds God that this has already been done.",
+          "scriptureReferences": [
+            "Exodus 3:5",
+            "Exodus 29:43"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 19:24",
+      "bibleText": "And the LORD said unto him, Away, get thee down, and thou shalt come up, thou, and Aaron with thee: but let not the priests and the people break through to come up unto the LORD, lest he break forth upon them.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 24:1",
+        "Exodus 28:1",
+        "Exodus 24:9-11",
+        "Hebrews 5:4"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "God’s reply is curt: “Away, get thee down.” He orders Moses to return and then to climb again, this time with Aaron. Here Aaron is placed beside his brother for the first time on the mountain. Moses is the mediator of the covenant, and Aaron will be the high priest of its worship, and the two will later ascend with Nadab, Abihu and seventy elders (Exodus 24:1, 9-11). His name here is a first hint of the priestly order that Exodus 28 will establish (Exodus 28:1).\n\nThe line holds, however, even for the leaders. “Let not the priests and the people break through.” Only the ones God names may come up, and only because he names them. The writer to the Hebrews states the rule in general terms: nobody takes the honour of the priesthood upon himself, but he who is called by God, as was Aaron (Hebrews 5:4).\n\nThe mountain thus has three levels: the summit where God himself stands and only Moses is called, the middle slope where Aaron and the elders will later be permitted, and the foot where the people wait. The same three ranks reappear in the tabernacle, with its most holy room, its holy room and its court. The whole scene teaches an order of approach. People do not choose the way into God’s presence; God appoints the way and the person. The arrangement will be repeated in the tabernacle service, and it is fulfilled when Christ, called by God as high priest, enters the true sanctuary on behalf of his people.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "לֵךְ־רֵד (lekh-red) — away, go down",
+          "explanation": "The two imperatives stand together, “go, descend,” and give the command an urgent, clipped sound. The same pairing marks other moments when God sends someone sharply from one place to another, as when he orders Moses down because the people have corrupted themselves (Exodus 32:7). The brevity conveys urgency, not anger.",
+          "scriptureReferences": [
+            "Exodus 32:7",
+            "Genesis 12:1"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 19:25",
+      "bibleText": "So Moses went down unto the people, and spake unto them.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 20:1",
+        "Exodus 20:18-19",
+        "Deuteronomy 5:4-5",
+        "Galatians 3:19",
+        "Acts 7:38"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The chapter ends in mid-air: “So Moses went down unto the people, and spake unto them.” The narrator does not tell us what he said. The Hebrew sentence simply stops, “and he said to them,” and leaves the speech unrecorded. The warnings of the last few verses are the natural content, and the reader is left standing with the people at the foot of the mountain, waiting.\n\nThe silence prepares for what follows. The next verse begins with God himself speaking, and the people themselves will say that they heard the voice and stood afar off (Exodus 20:1, 18-19). Moses the mediator carries his message down, and then the one who sent him begins to speak in the hearing of all.\n\nThe New Testament recalls this whole scene when it says the law was ordained through angels in the hand of a mediator (Galatians 3:19), and Stephen adds that Moses was with the angel who spoke to him on Mount Sinai and received living oracles to give to the people (Acts 7:38). The chapter, then, is best read as a long and careful preparation for the proclamation that opens the next one, the words of the covenant spoken by God and later written by his own hand. Those ten words are not the price of the rescue; they come to a people already redeemed, and they set out in plain terms what it means to have God as Lord, the holy standard for which Sinai prepared the people to listen.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיֹּאמֶר אֲלֵהֶם (vayyomer alehem) — and he said to them",
+          "explanation": "The Hebrew introduces speech, and nothing follows, so the verse ends on an unfinished sentence. Biblical narrators sometimes break off in this way to move attention to the next scene. Here the pause turns the reader toward the voice of God at the opening of chapter 20, which Moses later describes as heard directly by the people (Deuteronomy 4:36).",
+          "scriptureReferences": [
+            "Deuteronomy 4:36",
+            "Exodus 20:1"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    }
+  ],
+  "symbols": [],
+  "charts": [],
+  "images": [],
+  "crossReferences": [
+    "Deuteronomy 5:22-33",
+    "Hebrews 12:18-24",
+    "1 Peter 2:9",
+    "Jeremiah 31:31-33",
+    "Galatians 3:19-24",
+    "Exodus 3:12",
+    "Revelation 1:5-6"
+  ],
+  "relatedConnections": [
+    {
+      "sourceText": "Exodus 19:4-6",
+      "relatedText": "1 Peter 2:9-10",
+      "sources": []
+    },
+    {
+      "sourceText": "Exodus 19:8",
+      "relatedText": "Deuteronomy 5:28-29",
+      "sources": []
+    },
+    {
+      "sourceText": "Exodus 19:12-13",
+      "relatedText": "Hebrews 12:18-22",
+      "sources": []
+    }
+  ],
+  "teachingNotes": {
+    "openingQuestion": "Why does God begin his dealings with Israel at Sinai by recalling what he has already done for them?",
+    "mainPoint": "God brings a redeemed people to himself, calls them to a life of obedience as his holy priestly nation, and teaches them through boundaries and a mediator that his holiness must be approached on his terms.",
+    "keyVerses": [
+      "Exodus 19:4",
+      "Exodus 19:5-6",
+      "Exodus 19:8",
+      "Exodus 19:18"
+    ],
+    "importantTerms": [
+      "eagles’ wings",
+      "peculiar treasure",
+      "kingdom of priests",
+      "holy nation",
+      "sanctify",
+      "set bounds"
+    ],
+    "discussionQuestions": [
+      "How does the order of verses 4 and 5, what God did and then what Israel must do, shape the meaning of obedience?",
+      "What do the images of the eagle and the treasure tell us about how God regards his people?",
+      "What did it mean for Israel to be a kingdom of priests, and how does Peter apply that to the church?",
+      "Why do you think God replied to the people’s vow in verse 8 as he did, and what happened soon afterwards?",
+      "Why were boundaries and preparation needed at Sinai, and what does Hebrews 12 say has changed?"
+    ],
+    "commonMisunderstandings": [
+      "The “if” of verse 5 does not make the exodus a reward for obedience; the people were already redeemed in verse 4, and the condition concerns living as God’s covenant people.",
+      "The covenant at Sinai did not cancel the promise made to Abraham; Paul says the later arrangement cannot annul the earlier one.",
+      "The fire and boundaries do not show that God wanted to keep people away; they protected the people while he came to meet them."
+    ],
+    "emphasis": "Stress that God’s grace comes first, that the people’s confident vow already reveals the need for a new heart, and that the mountain’s fence and the mediator point to Christ, through whom believers draw near.",
+    "closingAppeal": "Having been carried on eagles’ wings, will you answer God not with confidence in yourself but with trust in the mediator who brings you near?"
+  },
+  "evangelisticNotes": {
+    "mainDoctrinalTheme": "God rescues first and then calls his people to himself, and the way into his presence is by the mediator he provides.",
+    "keyBibleTexts": [
+      "Exodus 19:4",
+      "Exodus 19:5-6",
+      "Hebrews 12:22-24",
+      "1 Peter 2:9"
+    ],
+    "flow": [
+      "God brought Israel out of Egypt by his own power and carried them to himself.",
+      "He then offered a covenant of obedience, treasure and priesthood to a people already redeemed.",
+      "The people promised more than they could keep, showing that human resolve is not enough.",
+      "God’s holiness required preparation, boundaries and a mediator.",
+      "In Jesus Christ the mediator has crossed the distance, and we may come to God with confidence."
+    ],
+    "simpleIllustrations": [
+      "A parent who catches a child learning to climb does not first ask for a good performance; the catching comes first and the lessons follow.",
+      "A fence around a power station does not say the station is bad; it says the power is real and the people matter."
+    ],
+    "appealQuestion": "Will you come to God through the mediator he has provided, and let the grace that carried you shape the way you live?",
+    "cautions": [
+      "Do not present the covenant as a bargain in which God’s favour is earned by Israel’s obedience.",
+      "Do not describe the God of Sinai as harsh while the God of the New Testament is gentle; the same God both guards and welcomes.",
+      "Do not treat the people’s vow in verse 8 as simple praise or simple folly; it was sincere and insufficient."
+    ],
+    "sources": []
+  },
+  "reflectionQuestions": [
+    "When did I last remember what God has done for me before I thought about what he asks of me?",
+    "Do I treat my own promises to God as more reliable than they are?",
+    "How do I act out my calling to stand between God and the people around me?",
+    "What preparation do I give when I come to worship, and what does it say about how I see God?",
+    "How does the mediator, Jesus, change the way I think about approaching God?"
+  ],
+  "sources": []
+}

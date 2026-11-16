@@ -1,0 +1,1986 @@
+{
+  "chapterNumber": 35,
+  "title": "The Sabbath, the Gifts, the Craftsmen",
+  "summary": "Moses restates the seventh-day Sabbath, calls for freewill gifts, and announces Bezaleel and Aholiab, as willing hearts and gifted hands begin the sanctuary.",
+  "historicalContext": "The sanctuary plans of chapters 25-31 were given while Moses was on the mountain, and the work was suspended by the golden calf and the long intercession that followed. Now the covenant has been renewed, Moses has descended a second time, and the camp at Sinai is ready to build. The materials were already in the people’s hands, since they had carried silver, gold and linen out of Egypt and had skins, hair and acacia wood from their wilderness life. Skilled crafts were familiar to a people who had spent generations in Egyptian building projects, where they had learned brickwork, weaving and metalwork. What was new was the purpose. Labour that had once served Pharaoh was now offered freely to the God who had set them free. The renewed Sabbath command in verses 1-3 anchors the project in the weekly rhythm that had been given at creation and confirmed at the manna.",
+  "literaryContext": "Chapter 35 opens the long fulfilment account that runs through chapter 39 and into the setting up of chapter 40. Its pattern is command and carrying out. The chapter pairs with chapters 25-31 and echoes them closely, but it adds fresh details: the Sabbath warning, the call for the wise-hearted to come and work, the account of the people’s response, and Moses’ public introduction of the craftsmen. The chapter falls into four movements. Moses assembles the people and speaks of the seventh day, he repeats the call for freewill gifts, the people bring their offerings, and Bezaleel and Aholiab are named. The repeated language of willing hearts frames the whole, beginning in verse 5 and closing in verse 29, and the word for wisdom runs through verses 10, 25, 26, 31 and 35. Together they present a congregation in which giving and working are both answers to God’s call.",
+  "themes": [
+    "The Sabbath above the work of the sanctuary",
+    "Freewill offerings from willing hearts",
+    "Every person has a gift to give",
+    "Skill as a gift of the Spirit",
+    "Obedience to the pattern God gave",
+    "Repentance shown in what is given"
+  ],
+  "outline": [
+    {
+      "range": "35:1-3",
+      "title": "The Sabbath before the work",
+      "summary": "Moses assembles Israel and restates the seventh day as a holy rest that no sanctuary work may override."
+    },
+    {
+      "range": "35:4-19",
+      "title": "The call for gifts and workers",
+      "summary": "Moses repeats the invitation to bring willing offerings and names every part of the sanctuary the wise-hearted are to make."
+    },
+    {
+      "range": "35:20-29",
+      "title": "The people bring their gifts",
+      "summary": "Men, women and rulers respond with gold, thread, stones, spices and spinning, all as a freewill offering."
+    },
+    {
+      "range": "35:30-35",
+      "title": "Bezaleel and Aholiab",
+      "summary": "Moses presents the two chief craftsmen, filled with the Spirit of God and gifted to teach others."
+    }
+  ],
+  "verses": [
+    {
+      "verse": "Exodus 35:1",
+      "bibleText": "And Moses gathered all the congregation of the children of Israel together, and said unto them, These are the words which the LORD hath commanded, that ye should do them.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 34:32",
+        "Exodus 24:3",
+        "Deuteronomy 4:1",
+        "Joshua 8:35"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses’ call to assemble the whole congregation opens the second half of the book’s tabernacle material, and the setting matters. The plans for the sanctuary were given on the mountain (chapters 25-31), then everything stopped while Israel built a calf, Moses broke the tables, and the covenant hung by a thread until it was renewed (chapters 32-34). Now the people are forgiven, Moses has come down a second time with his face shining, and what he “said unto them” is the program that had been waiting. The narrator ties the two halves together by letting Moses speak the very language of Sinai: “These are the words which the LORD hath commanded.”\n\nThe phrase “that ye should do them” sets the tone for the next five chapters. Israel is not asked to admire the plan, debate it or improve it. The plans came from God, so the people’s part is to carry them out. Chapters 35-39 are written as a report of obedience, and the report begins with a command to obey. Moses is also a faithful mediator here. He does not speak his own mind; he passes on what was spoken to him, and the people hear it as the word of the LORD.\n\nThe gathering is a whole-community event. Nothing in the text lets a priestly or artisan class keep the project to itself, because the offerings, the labour and the Sabbath all concern every household. The verb for “gathered” is the same one that described the crowd that pressed around Aaron in 32:1 when it demanded gods. The same people who once assembled to make an idol now assemble to hear how to build a house for the true God. Grace has turned the same crowd to a different purpose, and that is the first quiet sign that the forgiveness of chapter 34 was real.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיַּקְהֵל (wayyaqhel) — and he assembled",
+          "explanation": "The causative form of qahal, to call a community together for a purpose, is used when Moses convenes the people to hear the law and when leaders summon Israel to an assembly. Here it gives the opening of the building account the feel of a formal gathering rather than a casual announcement. The noun qahal, “assembly” or “congregation,” comes from the same root, so the verse speaks of Moses forming the congregation as an act of covenant order after the crisis of the calf.",
+          "scriptureReferences": [
+            "Numbers 20:10",
+            "Deuteronomy 31:12"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 35:2",
+      "bibleText": "Six days shall work be done, but on the seventh day there shall be to you an holy day, a sabbath of rest to the LORD: whosoever doeth work therein shall be put to death.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 2:2",
+        "Exodus 20:9",
+        "Exodus 31:15",
+        "Mark 2:27",
+        "Hebrews 4:9"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Before a single gift is brought, the sanctuary builders hear about the seventh day. “Six days shall work be done, but on the seventh day there shall be to you an holy day, a sabbath of rest to the LORD.” The order is deliberate. The most sacred construction project in Israel’s history, a house for God’s own presence, ranks below the day God set apart at creation. The Sabbath was not made for the tabernacle; the tabernacle is built within the week that the Sabbath already governs.\n\nThe command echoes 31:15 and rests on the older foundation laid in Genesis 2:2-3, where God rested on the seventh day, blessed it and sanctified it before sin entered the world. Israel had also learned the day at the manna, weeks before they reached Sinai. So Moses is not announcing a new institution but reaffirming the creation Sabbath, which the fourth commandment (20:8-11) had already named as a memorial of the six days of creation. The phrase “a sabbath of rest” uses a doubled form of the noun that makes the rest complete; no part of the day is left for ordinary labour.\n\nThe warning that a worker “shall be put to death” is severe, and it belongs to Israel’s theocratic setting, where the covenant sign was also a civil matter. It shows how seriously the seventh day was to be taken at the very moment when a zealous builder might argue that holy work excused it. Good motives do not alter the day. The point lands hard on anyone who is tempted to say that service for God may take over the time God has already claimed.\n\nThe day is the seventh day, the one that closes the week. Nothing in Scripture transfers it to Sunday, the first day of the week, and no later text has changed it. Jesus kept it as His custom (Luke 4:16), declared that “the sabbath was made for man” (Mark 2:27), and spoke of Himself as Lord of the day. The rest it gives points toward Christ, who invites the weary to find rest in Him (Matthew 11:28), and toward the rest that remains for the people of God (Hebrews 4:9).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "שַׁבַּת שַׁבָּתוֹן (shabbat shabbaton) — a sabbath of solemn rest",
+          "explanation": "The doubled noun is an intensive form and could be rendered “a complete rest” or “a sabbath of total cessation.” Scripture uses it of the weekly Sabbath and, in other places, of the Day of Atonement, which shows how weighty the expression is. Of the weekly day it is spoken in this verse and in 31:15 and Leviticus 23:3, where the day is named alongside the holy convocations.",
+          "scriptureReferences": [
+            "Exodus 31:15",
+            "Leviticus 23:3",
+            "Leviticus 16:31"
+          ]
+        },
+        {
+          "term": "מְלָאכָה (melakhah) — work",
+          "explanation": "The word covers occupation, labour and craft, including skilled handiwork such as the tabernacle itself will require. It appears in the fourth commandment as the thing that ceases on the seventh day, and in 35:21 as the “work” of the tabernacle for which the gifts are given. The same word thus names both the labour forbidden on the Sabbath and the labour to be done on the other six days.",
+          "scriptureReferences": [
+            "Exodus 20:10",
+            "Exodus 35:21"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 35:3",
+      "bibleText": "Ye shall kindle no fire throughout your habitations upon the sabbath day.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 16:23",
+        "Exodus 16:29",
+        "Nehemiah 13:15",
+        "Isaiah 58:13"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“Ye shall kindle no fire throughout your habitations upon the sabbath day.” This is the only new detail Moses adds to the Sabbath teaching of chapter 31, and it is stated as an example rather than a full code. In the wilderness a fire meant gathering fuel, tending embers and preparing food, so the commands apply to the daily work of the household. The manna rule from 16:23 already pointed the same way: bake and boil on the sixth day, and let the seventh be a day without the labour of cooking.\n\nThe words “throughout your habitations” widen the scope. The Sabbath is not confined to the sanctuary or the assembly but follows the people into every tent. The day is kept at home, among family, servants, strangers and animals (20:10). A command about fire in the tent therefore touches those who usually tend it, which in ancient households fell to women and servants. They too receive the rest.\n\nThe most natural setting for the prohibition is the coming work on the sanctuary. Smelting gold, fire-hardening bronze and boiling dyes all require fire, so the instruction fits the builders’ temptation. Yet it should not be stretched into a rule that no light or warmth may exist on the day; the text gives a working example and trusts the people to understand the principle behind it, which is rest from ordinary labour. Later Scripture speaks of the Sabbath in the same spirit: it is a delight, to be honoured rather than used for one’s own pursuits (Isaiah 58:13), and mercy to a person or an animal in need is always consistent with it (Matthew 12:11-12).\n\nTaken with verse 2, the short paragraph about the Sabbath places the whole building enterprise under the sign of the covenant. The people may give, spin, carve and weave on six days. The seventh belongs to the LORD.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "תְבַעֲרוּ (tevaʿaru) — you shall kindle",
+          "explanation": "The verb baʿar means to burn, to set alight or to be burning. It is used of the bush that burned without being consumed and of a fire that someone lights in a field, so it covers both the act of kindling and the fire that results. The negative form here, taken with the broader command of verse 2, forbids the labour of making a fire; it does not say how the day is to be filled, which later passages answer with worship and delight.",
+          "scriptureReferences": [
+            "Exodus 3:2",
+            "Exodus 22:6",
+            "Numbers 11:3"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 35:4",
+      "bibleText": "And Moses spake unto all the congregation of the children of Israel, saying, This is the thing which the LORD commanded, saying,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 25:1",
+        "Exodus 24:3",
+        "Numbers 30:1"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses speaks again to “all the congregation,” and a fresh paragraph begins with a second formula: “This is the thing which the LORD commanded.” After the short Sabbath warning, the tone turns from restraint to invitation. The people have heard what they must not do on the seventh day; now they hear what they may give on the other six.\n\nThe repeated address matters. Moses does not appoint a committee or send word through the elders alone. Every household hears the same call, and every household is free to answer. The opening lines treat the people as partners in a work that God has already designed. The pattern for the sanctuary came from heaven (25:9), but the gold, thread and wood will come from the tents of Israel.\n\nThe expression “saying” at the end marks what follows as a direct quotation from the LORD. Moses is about to repeat, with only small adjustments, the words of 25:2-7. The authority behind the appeal is therefore not his own influence, even though he had just returned with his face shining. It is the earlier word of God, which Israel can now hear in full.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "זֶה הַדָּבָר (zeh haddavar) — this is the thing",
+          "explanation": "The Hebrew davar means both “word” and “thing,” so the phrase can be read either way: this is the word the LORD commanded, or this is the matter he commanded. The same formula introduces the gathering of manna and the consecration of Aaron, in each case marking a command that the people are expected to carry out exactly.",
+          "scriptureReferences": [
+            "Exodus 16:16",
+            "Leviticus 8:5"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 35:5",
+      "bibleText": "Take ye from among you an offering unto the LORD: whosoever is of a willing heart, let him bring it, an offering of the LORD; gold, and silver, and brass,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 25:2",
+        "1 Chronicles 29:9",
+        "2 Corinthians 8:12",
+        "2 Corinthians 9:7",
+        "1 Chronicles 29:14"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“Take ye from among you an offering unto the LORD.” The Hebrew word for “offering” is terumah, a gift lifted up and set apart for God, and it is the word used of the original request in 25:2. What is new here is that Moses applies it to the congregation now standing in front of him. “From among you” means from what each person already has. Israel left Egypt with silver, gold and clothing (12:35-36), and the wilderness years had given them skill, animals and thread. The offering draws on those resources.\n\nThe key phrase is “whosoever is of a willing heart, let him bring it.” Nothing is imposed as a tax. The text uses a word for generosity that also describes nobles who offered themselves in Israel’s wars, and it implies a person whose heart has been moved to give freely. The same form recurs again and again through chapters 35-36, ending in the astonishing moment when Moses has to tell the people to stop (36:6-7). The sanctuary is a house for God built by those who love Him, not by those who fear a penalty.\n\nThe context sharpens the point. Not long before, the same people had been asked for their gold by Aaron, and they had torn off their earrings for a calf (32:2-3). The first request was hasty and led to an idol. This request is made by a God who has just forgiven them, and it arrives as a call to participate. The gold that once served an image will now go to the true worship, and a repentant heart shows itself in the way it handles its possessions.\n\nThe New Testament carries the principle forward. Paul tells the Corinthians that each should give “as he purposeth in his heart; not grudgingly, or of necessity: for God loveth a cheerful giver” (2 Corinthians 9:7), and he observes that the gift is accepted according to what a person has (2 Corinthians 8:12). David’s prayer at the gathering of materials for the temple, that all things come from God and the people only return what He has given (1 Chronicles 29:14), grows from this same root.\n\nThe list that follows in verses 5-9 is practical rather than lavish. Gold, silver and bronze, then dyed yarns, skins, wood, oil, spices and stones are named in a plain order. No one is excluded by poverty, because the list includes goat’s hair and wood, which were within the reach of every household.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "תְּרוּמָה (terumah) — a contribution lifted up",
+          "explanation": "The noun comes from a verb meaning to lift or raise, and it names a portion set aside from ordinary use and given to God. It is used of the gifts for the sanctuary and of the half-shekel paid at the census, which shows that both a voluntary gift and a required one could be called by the same name. Here the accent falls on the gift as a response of the heart.",
+          "scriptureReferences": [
+            "Exodus 25:2",
+            "Exodus 30:13"
+          ]
+        },
+        {
+          "term": "נְדִיב לִבּוֹ (nediv libbo) — willing of heart",
+          "explanation": "The adjective nadiv describes a generous person, and the verb behind it speaks of volunteering or being moved to act freely. Joined to “heart,” the phrase marks an inner readiness that gives without compulsion. Later narratives describe the gatherings under Hezekiah and David, where those of a free heart brought gifts and the people rejoiced because they gave with a whole heart.",
+          "scriptureReferences": [
+            "2 Chronicles 29:31",
+            "1 Chronicles 29:9"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 35:6",
+      "bibleText": "And blue, and purple, and scarlet, and fine linen, and goats' hair,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 26:1",
+        "Exodus 28:5",
+        "Revelation 19:8",
+        "Mark 15:17"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The second group of materials is the yarn and fabric: “blue, and purple, and scarlet, and fine linen, and goats’ hair.” These are the threads of the tabernacle’s curtains, veil and screens, and of the priests’ garments. Blue and purple were costly dyes in the ancient world, drawn from sea creatures, and scarlet came from an insect that was gathered and crushed. Every colour had a price, and every colour had to be spun, dyed and woven by hand.\n\nFine linen was the product of Egypt’s flax fields and would have been among the goods Israel carried out of Egypt. The Israelites had been forced to make bricks there; now their former bondage supplies the cloth for the worship of the God who redeemed them. Goats’ hair is humbler. It was the common material of nomads’ tents, and it forms the covering over the more elaborate inner curtains. The list sets the rare beside the ordinary, so that families with only modest stores could still take part.\n\nThe colours also carry meaning that Scripture itself develops. Fine linen is later said to stand for “the righteousness of saints” (Revelation 19:8), and purple belongs to royalty, as when the soldiers mocked Jesus with a purple robe (Mark 15:17). It is better to hold such symbolism loosely and let the New Testament make the connections than to assign a fixed meaning to each dye. What the passage clearly teaches is that the beauty of the tabernacle came from gifts that ordinary people had to give and then work with their own hands.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "תּוֹלַעַת שָׁנִי (tolaʿat shani) — crimson, scarlet material",
+          "explanation": "The phrase combines the word for “worm” or grub with the word for a bright red, and it names the dye drawn from a scale insect. Because the colour was fast, Isaiah can use it to picture sin that is deeply stained, a stain only God can cleanse. In the tabernacle account it is the third colour in the series blue, purple and scarlet.",
+          "scriptureReferences": [
+            "Exodus 25:4",
+            "Isaiah 1:18"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 35:7",
+      "bibleText": "And rams' skins dyed red, and badgers' skins, and shittim wood,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 26:14",
+        "Ezekiel 16:10",
+        "Deuteronomy 10:3",
+        "Isaiah 41:19"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“And rams’ skins dyed red, and badgers’ skins, and shittim wood.” The three items form a pair of coverings and the framework of the tabernacle. Rams’ skins, dyed red, make the third layer of the roof; the outer layer is made of the hide the KJV calls “badgers’ skins”; and shittim wood, the acacia of the desert, is used for the boards, bars, ark, table and altars.\n\nThe Hebrew word behind “badgers’ skins” is tahash, and the animal is not certain. Translations offer porpoise or dolphin skin, sealskin, or a type of fine, durable leather. The word recurs when the Kohathites cover the sacred furniture for transport (Numbers 4:6), and in Ezekiel it describes the fine sandals the LORD gave Jerusalem (Ezekiel 16:10). The consistent point is that it was a tough, weather-resistant material, suited to the outermost layer that faced sun, wind and sand. A reader need not settle the zoology to see what the text wants us to see: the outside of God’s house was plain and protective, while its beauty lay within.\n\nAcacia wood grows in the Sinai wadis, where it survives drought and yields dense timber that resists decay. The Septuagint renders it as incorruptible wood. The people who gave it would have cut it from places they had camped by, so the tabernacle carried the marks of the wilderness that Israel crossed. It is a house built from what the travellers had, in the place where they were.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "תְּחָשִׁים (tehashim) — hides called tahash",
+          "explanation": "The meaning of tahash is disputed. Ancient and modern translators have proposed badger, seal, dolphin, dugong and a kind of tanned leather. The word occurs for the outer covering of the tabernacle and for the cover laid over the ark and furniture when the camp moved, so the sense of a strong protective hide fits every use. The KJV’s “badgers’ skins” follows an older guess.",
+          "scriptureReferences": [
+            "Exodus 26:14",
+            "Numbers 4:6",
+            "Ezekiel 16:10"
+          ]
+        },
+        {
+          "term": "שִׁטִּים (shittim) — acacia",
+          "explanation": "The plural of shittah, a thorny desert tree whose wood is hard and durable. The same word gives its name to the last stopping place east of the Jordan, where Israel camped before entering the land. Isaiah promises that God will one day plant the acacia in the wilderness, a sign of renewal in a barren place.",
+          "scriptureReferences": [
+            "Exodus 25:5",
+            "Isaiah 41:19"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 35:8",
+      "bibleText": "And oil for the light, and spices for anointing oil, and for the sweet incense,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 27:20",
+        "Leviticus 24:2",
+        "Exodus 30:23",
+        "John 8:12",
+        "Psalm 141:2"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The last practical group is “oil for the light, and spices for anointing oil, and for the sweet incense.” These are not building materials but supplies for the worship that would go on inside the building. The lamps needed olive oil every evening; the anointing oil and the incense each required a set recipe of fragrant spices (30:22-38).\n\nSpices were costly and had to be carried or traded across the desert, so they would have come from Egyptian stores and passing caravans. Their presence in the list means that the people were asked to provide not only what the sanctuary was but also what its ministry would use. The lamps had to be kept burning; the incense had to rise; the priests and furnishings had to be anointed. Giving to the sanctuary was giving to a continuing life of service, not only to a one-time construction.\n\nLight and fragrance are among the clearest images that the rest of Scripture takes from the tabernacle. The lamp that burned in the holy place finds its fulfilment in Jesus’ words, “I am the light of the world” (John 8:12), and the incense rising before the LORD becomes the prayer of His people (Psalm 141:2). The offerings of Israel gave these things their first form. A household that parted with a jar of oil or a small bag of spice was supplying the evening lamp and the morning incense for months of worship that it might never witness.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מָאוֹר (maʿor) — light, lamp",
+          "explanation": "A noun for a light-giver, used of the sun and moon on the fourth day of creation and of the lamp that burned in the sanctuary. The same word links the lights of the sky with the light that Israel was to keep burning in the tabernacle, a pointer to the Creator as the source of all light.",
+          "scriptureReferences": [
+            "Genesis 1:16",
+            "Exodus 25:6"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 35:9",
+      "bibleText": "And onyx stones, and stones to be set for the ephod, and for the breastplate.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 28:9",
+        "Exodus 39:6",
+        "1 Chronicles 29:2",
+        "Isaiah 49:16",
+        "Revelation 21:19"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The offering list closes with “onyx stones, and stones to be set for the ephod, and for the breastplate.” These are the only jewels in the collection, and they are reserved for the high priest’s garments. Onyx on the shoulders carried the names of the tribes, and the gems of the breastplate held the names of the twelve again. Israel’s wealth was therefore to be turned into the means by which the whole nation would be borne into the presence of God.\n\nStones of this kind would not have been in every household. They were the kind of treasure that leaders and the well-off might hold, perhaps taken from Egypt’s wealth, and verse 27 confirms that the rulers brought them. The list thus arranges gifts by ability: yarn and wood for the many, silver and bronze for those who had it, gems for the few. Each gift fitted the person, and no one was told to give what he did not have.\n\nThe placement at the end of the list is natural, since stones were used last, once the garments existed to hold them. Yet the position also gives them a certain honour. After the plainest things, the dye, the skin and the wood, comes the item that most clearly says value. What Israel prized most was set before the LORD. The pattern anticipates the heavenly city, whose foundations are garnished with every precious stone (Revelation 21:19), and the gift of the best that a person owns for the service of God (1 Chronicles 29:2).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אַבְנֵי שֹׁהַם (avne shoham) — onyx stones",
+          "explanation": "Shoham is the name of a precious stone, rendered onyx in most translations though the exact mineral is uncertain. It is listed among the treasures of Eden, and here it is carved for the shoulder pieces of the ephod. The same stone appears in David’s preparation for the temple, where he sets aside onyx from his own wealth.",
+          "scriptureReferences": [
+            "Genesis 2:12",
+            "Exodus 28:9",
+            "1 Chronicles 29:2"
+          ]
+        },
+        {
+          "term": "מִלֻּאִים (milluʾim) — settings",
+          "explanation": "The word is built on the verb for filling, and it names the mounting in which a stone is fitted. The ephod and breastplate each had settings of gold, so the term describes the craftwork that held the jewels in place. It fits with the broader language of ordination, which used the same root for filling the hands of a priest.",
+          "scriptureReferences": [
+            "Exodus 25:7",
+            "Exodus 28:17"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 35:10",
+      "bibleText": "And every wise hearted among you shall come, and make all that the LORD hath commanded;",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 31:6",
+        "Exodus 28:3",
+        "Exodus 36:1",
+        "1 Corinthians 12:4",
+        "Romans 12:6"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Verse 10 has no direct parallel in the instructions of chapters 25-31, and it shifts the focus from giving to doing. “And every wise hearted among you shall come, and make all that the LORD hath commanded.” Up to this point Moses has asked for materials; now he asks for hands. The two requests belong together, since a pile of gold and thread is only a pile until someone with training turns it into a tent.\n\nThe phrase “wise hearted” is a Hebrew idiom in which the heart is the seat of understanding, not only of feeling. It names people whom God has equipped with skill. Earlier He had said that He filled such people with a spirit of wisdom to make Aaron’s garments (28:3), and that He gave skill to craftsmen so that they could make everything He had commanded (31:6). Skill is never described here as a self-made achievement; it is a gift. Moses now summons the gifted to put the gift to use.\n\nThe word “come” also implies willingness. The craftsmen are not conscripted. In the same way as the givers, they step forward from among the congregation because they recognise what they can do. Israel’s forced labour in Egypt had made bricks for a tyrant, whereas this labour is offered freely for a king who has redeemed them. The contrast is deliberate and part of the larger picture of grace that runs through the book.\n\nThe verse also puts a limit on enthusiasm: “all that the LORD hath commanded.” The craftsmen may bring imagination, but they work to a pattern they did not design. Skill and obedience travel together. Paul’s teaching about spiritual gifts follows the same logic, that different people are given different abilities by the one Spirit for the common good (1 Corinthians 12:4-7), and that each should use what he has received (Romans 12:6).\n\nFor us, the lesson is that the church needs both generous givers and trained workers. A congregation that has money without skilled service, or skill without the means to work, cannot build. God supplies both and calls both.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "חַכְמֵי לֵב (hakhme lev) — wise of heart",
+          "explanation": "The phrase places wisdom in the heart, the centre of thought and will in Hebrew anthropology. In this book the word hakham is used of Egypt’s sorcerers and of Pharaoh’s counsellors, but the greater number of its occurrences describe the God-given skill of the tabernacle workers. Skill here is both technical and spiritual, a trained hand directed by a willing mind.",
+          "scriptureReferences": [
+            "Exodus 28:3",
+            "Exodus 31:6",
+            "Exodus 36:1"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 35:11",
+      "bibleText": "The tabernacle, his tent, and his covering, his taches, and his boards, his bars, his pillars, and his sockets,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 26:15",
+        "Exodus 26:7",
+        "John 1:14",
+        "Hebrews 9:2",
+        "Exodus 40:18"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "With verse 11 Moses begins to name what the wise-hearted are to make. He starts with the structure itself: “The tabernacle, his tent, and his covering, his taches, and his boards, his bars, his pillars, and his sockets.” The list moves from the roof to the clasps, then to the frame that holds everything up and the bases that stand on the ground. Reading it in order is like watching a tent go up, from the fabric to the supports.\n\nTwo terms stand at the front, and they should be kept distinct. The tabernacle (mishkan) is the “dwelling place,” and the tent (ohel) is the goats’ hair covering laid over it. The first term speaks of God’s presence among His people; the second speaks of a portable home that moves when the camp moves. Both ideas are present in the building, and the New Testament takes up the first in John 1:14, where the Word became flesh and “dwelt,” or pitched His tent, among us.\n\nThe details also tell us something about the people’s labour. Clasps, boards and sockets are small things, and each had to be made accurately for the tent to hold together. The repeated mention of such items tells us that obedience is shown as much in careful workmanship as in the great acts of devotion that people remember.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מִשְׁכָּן (mishkan) — dwelling place",
+          "explanation": "Built on the verb shakan, “to settle” or “to dwell,” it names the sanctuary as the place where God lives among His people. The statement of purpose in 25:8 uses the verb, and John’s Gospel echoes it with a Greek verb of similar sound and sense when he says the Word “tabernacled” among us.",
+          "scriptureReferences": [
+            "Exodus 25:9",
+            "Exodus 40:2",
+            "John 1:14"
+          ]
+        },
+        {
+          "term": "אֹהֶל (ohel) — tent",
+          "explanation": "The ordinary word for a nomad’s tent. Here it names the goats’ hair covering, and elsewhere it names the whole sanctuary as the tent of meeting. The same word describes the tent where Moses met with God before the tabernacle was built.",
+          "scriptureReferences": [
+            "Exodus 26:7",
+            "Exodus 33:7"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 35:12",
+      "bibleText": "The ark, and the staves thereof, with the mercy seat, and the vail of the covering,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 25:10",
+        "Exodus 25:17",
+        "Exodus 26:31",
+        "Hebrews 9:3",
+        "Romans 3:25"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“The ark, and the staves thereof, with the mercy seat, and the vail of the covering.” In the instructions of chapter 25 the ark came first, because it was the heart of the whole design. Here the ark is the first piece of furniture in the list of fittings, and the mention of the veil that covers it ties these items to the inner room of the sanctuary.\n\nThe ark, the mercy seat and the veil belong to the most holy place, the second apartment of the earthly sanctuary. The ark held the tables of the covenant (25:16), the mercy seat covered it, and the veil hid it from the holy place beyond. In the antitype, the New Testament teaches that Christ, our high priest, serves in the true sanctuary in heaven, of which the earthly tent was a copy and shadow (Hebrews 8:1-5). The earthly sanctuary was made after a heavenly pattern, as God had shown Moses on the mountain (25:9, 40), and Hebrews 9:23-24 says that Jesus has entered heaven itself, now to appear in the presence of God for us.\n\nThat is why the people’s work is not trivial. They are making a copy of something real and heavenly, and the details matter because the original matters. Each item points to a part of Christ’s ministry on behalf of His people: the ark with the law, the mercy seat with atonement, the veil with the access that He has opened to the Father. The writer to the Hebrews says that the way into the holiest is opened through His flesh (Hebrews 10:19-20), and Paul calls Christ the mercy seat set forth by God (Romans 3:25).\n\nThe ark deserves care in how we speak of it. It was made of acacia wood and overlaid with gold, and carried by poles that were never removed. No one could look inside it, and no one touched it with a bare hand. Israel’s part was to make it exactly as commanded, and the high priest’s part, once a year, was to approach it with blood.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "כַּפֹּרֶת (kapporet) — mercy seat, atonement cover",
+          "explanation": "The word comes from kipper, “to cover” or “to atone,” and names the golden lid of the ark where the high priest sprinkled blood on the day of atonement. The Greek Old Testament renders it with a word that Paul uses of Christ when he says that God set Him forth as a propitiation.",
+          "scriptureReferences": [
+            "Exodus 25:17",
+            "Leviticus 16:2",
+            "Romans 3:25"
+          ]
+        },
+        {
+          "term": "פָּרֹכֶת (parokhet) — veil",
+          "explanation": "The curtain that separated the holy place from the most holy place. It was woven of blue, purple, scarlet and fine linen, with cherubim worked into it. The Gospels record that the veil of the temple was torn at the death of Jesus, and Hebrews describes His flesh as the veil through which we enter.",
+          "scriptureReferences": [
+            "Exodus 26:31",
+            "Hebrews 10:20"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 35:13",
+      "bibleText": "The table, and his staves, and all his vessels, and the shewbread,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 25:23",
+        "Leviticus 24:5",
+        "John 6:35",
+        "Hebrews 9:2"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“The table, and his staves, and all his vessels, and the shewbread.” The table stood in the holy place, the first apartment, on the north side, opposite the lampstand. Its poles let the priests carry it without touching it, and its vessels, the dishes, spoons, bowls and covers, were set out with it. The “shewbread” is literally the bread of the face or the bread of the Presence, twelve loaves set out week by week before the LORD.\n\nThe list is short here, but the table is among the clearest signs that God provides for His people. The loaves were replaced every Sabbath, which means that the table speaks of a continual supply of food and of fellowship at God’s table, and that the Sabbath was the day when the bread was renewed. Jesus drew on that imagery when He called Himself the bread of life (John 6:35), and He told those who came to Him that they would never hunger.\n\nThe number twelve also matters, since the loaves stood for the tribes. Each week the whole nation, in the persons of its priests, was set before the face of God and fed from His hand.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "לֶחֶם הַפָּנִים (lehem happanim) — bread of the Presence",
+          "explanation": "Literally “bread of the faces.” The loaves were set before the face of God, in His presence, and renewed each Sabbath. Priests ate them in the holy place, and on one occasion David received some for his hungry men, a story that Jesus told to explain mercy on the Sabbath.",
+          "scriptureReferences": [
+            "Exodus 25:30",
+            "Leviticus 24:5",
+            "1 Samuel 21:6"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 35:14",
+      "bibleText": "The candlestick also for the light, and his furniture, and his lamps, with the oil for the light,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 25:31",
+        "Exodus 27:20",
+        "John 8:12",
+        "Revelation 1:12",
+        "Zechariah 4:2"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“The candlestick also for the light, and his furniture, and his lamps, with the oil for the light.” The lampstand is the only source of light in the holy place, which had no windows. The word translated “candlestick” does not describe a taper holder but a golden branched lampstand of seven lamps, with its own tools for trimming and tending.\n\nThe mention of oil connects verse 14 back to the offering list in verse 8, so that the materials given and the object made meet in the same sentence. The people gave the oil, the workers made the lamp, and the priests would keep it burning from evening to morning. The light was a shared work.\n\nLight is a constant sign of God’s presence in Scripture. The seven lamps look ahead to the seven lampstands of the Revelation, among which Jesus walks, and to Zechariah’s vision of the lampstand supplied by oil that flows from the Spirit (Zechariah 4:2-6). Jesus also said that those who follow Him will not walk in darkness but have the light of life (John 8:12).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מְנֹרָה (menorah) — lampstand",
+          "explanation": "The noun comes from the root nur, “light,” and names a stand that holds lamps. The KJV’s “candlestick” reflects an older English use; no candles were burned in the tabernacle. Zechariah’s vision of a golden lampstand fed by olive trees is the best-known prophetic use of the word.",
+          "scriptureReferences": [
+            "Exodus 25:31",
+            "Zechariah 4:2"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 35:15",
+      "bibleText": "And the incense altar, and his staves, and the anointing oil, and the sweet incense, and the hanging for the door at the entering in of the tabernacle,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 30:1",
+        "Exodus 30:34",
+        "Revelation 8:3",
+        "Luke 1:10",
+        "Hebrews 7:25"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“And the incense altar, and his staves, and the anointing oil, and the sweet incense, and the hanging for the door at the entering in of the tabernacle.” The golden altar of incense stood just before the veil, so that the smoke of the incense rose toward the mercy seat. In this verse it is joined with the anointing oil and the incense, both of which had special recipes and were kept for the sanctuary alone (30:22-38).\n\nThe hanging for the door is the screen at the entrance to the holy place. It is the first thing a priest would pass as he went in, and it is listed here at the end because it closes off the structure. Between the court and the tent there was a screen; between the holy place and the most holy place there was a veil. At each stage of approach to God, the way was marked by a covering that taught the need for a mediator.\n\nThe incense altar is where prayer and priestly ministry meet. In the vision of John, an angel offers incense with the prayers of the saints on the golden altar before the throne (Revelation 8:3). The worshippers at Jerusalem prayed outside while Zechariah burned incense within (Luke 1:10), and the letter to the Hebrews says that Christ lives forever to make intercession for those who come to God through Him (Hebrews 7:25).\n\nThe anointing oil also deserves a note. The tabernacle and its furniture were anointed to mark them as holy, and the priests were anointed to serve. The name Christ, Messiah, means the Anointed One, and so the oil points beyond the sanctuary to the One who carries out the ministry that the sanctuary only pictured.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מִזְבַּח הַקְּטֹרֶת (mizbeach haqqetoret) — altar of incense",
+          "explanation": "The altar was made of acacia wood overlaid with gold and stood in the holy place. The root qatar describes smoke going up, and in the Psalms prayer is compared to incense that rises before the LORD. In Luke’s Gospel the hour of incense is also the hour when the people were praying.",
+          "scriptureReferences": [
+            "Exodus 30:1",
+            "Psalm 141:2",
+            "Luke 1:10"
+          ]
+        },
+        {
+          "term": "מָסָךְ (masakh) — screen, hanging",
+          "explanation": "The word describes a covering that screens off something, here the curtain at the door of the tent. Its roots lie in the sense of covering or shielding. The same term is used for the screen of the court gate, which sets the entrance to the court apart from the camp.",
+          "scriptureReferences": [
+            "Exodus 26:36",
+            "Exodus 38:18"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 35:16",
+      "bibleText": "The altar of burnt offering, with his brasen grate, his staves, and all his vessels, the laver and his foot,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 27:1",
+        "Exodus 30:18",
+        "Hebrews 13:10",
+        "John 1:29",
+        "Titus 3:5"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“The altar of burnt offering, with his brasen grate, his staves, and all his vessels, the laver and his foot.” The altar of burnt offering stood in the open court, the first piece a worshipper met upon entering. Its bronze grating, poles and utensils appear in the list together with the laver, the basin of water where the priests washed before they ministered.\n\nThe order that Moses gives, altar first and laver second, matches the way of approach. Sacrifice must come before cleansing; blood has to be shed before the priest can serve. In the New Testament the cross is the great altar (Hebrews 13:10), and the washing of new birth follows from it (Titus 3:5). John the Baptist pointed at Jesus and said, “Behold the Lamb of God, which taketh away the sin of the world” (John 1:29).\n\nThe bronze used here came from the common metal of the camp, and the fire on this altar never went out. A priest who came to the court every day found the same arrangement waiting, a place of death and a place of washing, and he began his service there before any light or incense or bread.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "כִּיּוֹר (kiyyor) — basin, laver",
+          "explanation": "Kiyyor can mean a basin, a firepot or a platform. In the tabernacle it is the bronze washing basin, set between the altar and the tent. Solomon later made ten such stands for the temple and a great sea of cast bronze, which show how the practice was carried forward.",
+          "scriptureReferences": [
+            "Exodus 30:18",
+            "1 Kings 7:38"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 35:17",
+      "bibleText": "The hangings of the court, his pillars, and their sockets, and the hanging for the door of the court,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 27:9",
+        "Exodus 27:16",
+        "John 10:9",
+        "Psalm 100:4"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“The hangings of the court, his pillars, and their sockets, and the hanging for the door of the court.” The court was a rectangle of linen curtains held by bronze-footed pillars, and it marked off holy ground from the camp. Only one gate stood on the eastern side, with its own screen of blue, purple and scarlet.\n\nThe single entrance carries a message of its own. There was only one way into the court, and it was open and wide. Jesus applies the image when He says, “I am the door: by me if any man enter in, he shall be saved” (John 10:9). Worshippers entered with thanksgiving and praise, as the psalm directs (Psalm 100:4), because the way in was a gift.\n\nThe white linen walls also set a boundary. They kept the camp’s noise and traffic out and kept the sacred acts within, so that the court was a space where the ordinary world was left behind.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "קְלָעִים (qelaʿim) — hangings",
+          "explanation": "The word names curtains or screens hung from poles. It is used of the linen walls around the court, and later of the courtyard hangings that the Levites carried when the camp moved. The root idea is of something that is slung or stretched.",
+          "scriptureReferences": [
+            "Exodus 27:9",
+            "Numbers 3:26"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 35:18",
+      "bibleText": "The pins of the tabernacle, and the pins of the court, and their cords,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 27:19",
+        "Exodus 38:20",
+        "Isaiah 54:2",
+        "Isaiah 33:20"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“The pins of the tabernacle, and the pins of the court, and their cords.” The list ends with its humblest items, pegs and ropes that held the tent against desert wind. The pegs are the first mention of cords in this account, and they have no counterpart in the earlier instructions, which suggests that the narrator has supplied practical detail as the work moved on.\n\nThe pegs and ropes are easy to overlook, yet a tent without them would fall. God’s house depends on small things done well. Isaiah later uses the same image of a tent whose stakes will never be pulled up and whose cords will never be broken (Isaiah 33:20), and he calls on the barren city to lengthen its cords and strengthen its stakes (Isaiah 54:2). The people of God are secure when they are fastened to what He has fixed.\n\nA camp that moved by cloud and fire needed pegs that could be pulled up and driven in again. The same humble tools that made the sanctuary mobile also kept it standing, and the one who made them had a place in the work as real as the one who hammered the gold of the ark.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "יִתְדֹת (yitedot) — pegs, stakes",
+          "explanation": "The word names the tent pegs driven into the ground. It also names the stakes of a city’s tent in Isaiah’s picture of a secure Zion, and a nail or peg in a wall that holds a load. In every case the sense is of something small that bears weight.",
+          "scriptureReferences": [
+            "Exodus 27:19",
+            "Isaiah 54:2"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 35:19",
+      "bibleText": "The cloths of service, to do service in the holy place, the holy garments for Aaron the priest, and the garments of his sons, to minister in the priest's office.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 28:2",
+        "Exodus 39:1",
+        "Exodus 28:41",
+        "Hebrews 4:14",
+        "Hebrews 7:26"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The list ends where the ministry begins: “The cloths of service, to do service in the holy place, the holy garments for Aaron the priest, and the garments of his sons, to minister in the priest’s office.” The tabernacle would have been an empty house without a priesthood, and the priesthood needed clothing that made its holy office plain.\n\nThe expression “cloths of service” describes finely woven garments for service in the holy place. They included the ephod, the breastplate, the robe and the others set out in chapter 28, and they were made for Aaron and for his sons. Moses names them here as the final item because they are the bridge between the building and the people. Without these garments, the sanctuary could not be used.\n\nThe priestly clothing is tied to a person as well as a place. Aaron and his sons were chosen by God, and the garments gave them dignity and beauty for the office. Yet the New Testament states plainly that Aaron’s line could not make anyone perfect, and that the high priest we need is Jesus, who is holy, harmless, undefiled and separate from sinners (Hebrews 7:26). The garments of Aaron are the shadow; the substance is Christ in His heavenly ministry (Hebrews 4:14).\n\nThe end of this verse also closes the list that began in verse 10. The wise-hearted are told what to make, from the pegs of the court to the vestments of the priest. Nothing the LORD has commanded is left out of the call, and nothing outside His command is added. The work given to the people is whole and complete, as though Moses were handing them the entire pattern and asking them to bring it to life.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "בִּגְדֵי שְׂרָד (bigde serad) — garments of service",
+          "explanation": "The term is difficult. It is generally taken to mean woven or finely worked garments for ministry in the sanctuary, and the Greek Old Testament renders it as ministry garments. It appears here and in similar lists, where it describes the vestments that priests wore while they served.",
+          "scriptureReferences": [
+            "Exodus 31:10",
+            "Exodus 39:1",
+            "Exodus 39:41"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 35:20",
+      "bibleText": "And all the congregation of the children of Israel departed from the presence of Moses.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 24:3",
+        "Exodus 33:10",
+        "Psalm 110:3",
+        "Exodus 34:32"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“And all the congregation of the children of Israel departed from the presence of Moses.” The sentence is plain, but it does important narrative work. It marks the turn from hearing to acting. The people have received the commands, and now they leave Moses and go back to their tents to see what they have to give.\n\nNo one is pressed to decide on the spot. There is no passing of a plate and no public pledge under watching eyes. The congregation disperses, each person to search through his own belongings and weigh his own heart. That is how a freewill offering works: the call goes out, and each one answers before God, in his own time, with his own resources.\n\nThe picture contrasts with what happened a short time earlier. Under the pressure of the calf the same camp had acted as a crowd, swept along by one voice. Now it acts as a congregation of individuals who go away and return one by one. Moses’ presence, still marked by the afterglow of the mountain, does not force a result; it frames a choice. The text is quiet about what was said in those tents, but the next verse shows what was decided. Psalm 110:3 describes such a people: “Thy people shall be willing in the day of thy power.”",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיֵּצְאוּ (vayyetseʾu) — and they went out",
+          "explanation": "A simple verb of going out, used of Israel leaving Egypt and of going out to meet God at the foot of Sinai. Here it records the congregation leaving Moses’ presence, a small movement that opens the stretch of narrative in which the people respond.",
+          "scriptureReferences": [
+            "Exodus 19:17",
+            "Exodus 33:8"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 35:21",
+      "bibleText": "And they came, every one whose heart stirred him up, and every one whom his spirit made willing, and they brought the LORD'S offering to the work of the tabernacle of the congregation, and for all his service, and for the holy garments.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 25:2",
+        "1 Chronicles 29:5",
+        "Ezra 1:5",
+        "Philippians 2:13",
+        "2 Corinthians 8:3"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“And they came, every one whose heart stirred him up, and every one whom his spirit made willing, and they brought the LORD’S offering to the work of the tabernacle of the congregation.” The verse describes a movement of the whole person. The first expression says that the heart “lifted” a man, the second that his spirit “made him willing,” and both point to a motive that comes from within rather than from Moses’ command alone.\n\nThe narrator’s language is careful. The gift is called “the LORD’S offering,” so the people are returning to God what already belongs to Him. The work is named “the work of the tabernacle of the congregation, and for all his service, and for the holy garments.” The offerings are for the building, for the ministry that will go on in it, and for the priests’ clothing, which covers the whole range of what Moses listed. The people give to the whole enterprise, not to one favoured part.\n\nBehind the willing heart stands a work of God. The Spirit who gave skill to craftsmen also moved ordinary people to give, and Paul describes the same grace when he says that it is God who works in believers both to will and to do of His good pleasure (Philippians 2:13). The Macedonian churches gave beyond their power, and begged to be allowed to do so, because the grace of God had been bestowed on them (2 Corinthians 8:1-3). Willingness is an answer to grace and not a way of earning it.\n\nThere is a plain lesson for the church here. The motive God looks for in giving is love that has been awakened by His forgiveness. A congregation that has been shown mercy, as Israel had been after the calf, gives readily. Those who give from compulsion may still produce a result, but the Scripture reserves its praise for the stirred heart. In the later assembly under David, the people “rejoiced, for that they offered willingly, because with perfect heart they offered willingly to the LORD” (1 Chronicles 29:9).\n\nThe verse also teaches that willingness is not the same as casualness. The people did not just feel generous; they came and they brought. The gift had to be carried out of the tent and put into the hands of those responsible for the work. Real willingness shows itself in the bringing.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "נְשָׂאוֹ לִבּוֹ (nesaʾo libbo) — his heart lifted him",
+          "explanation": "The verb nasa means to lift or carry, and the idiom pictures a heart that raises a person to act. It is used of a king whose heart was lifted up in the ways of the LORD, and it recurs in verse 26 for the women who spun. The inner impulse comes first, and the outward gift follows.",
+          "scriptureReferences": [
+            "Exodus 36:2",
+            "2 Chronicles 17:6"
+          ]
+        },
+        {
+          "term": "רוּחוֹ נָדְבָה (ruaho nadvah) — his spirit made him willing",
+          "explanation": "The verb nadav means to act freely or volunteer, and the noun nedavah, freewill offering, comes from it. Verse 29 closes the scene with the noun, so that the whole paragraph is framed by the same root. Ezra describes the returning exiles in similar terms.",
+          "scriptureReferences": [
+            "1 Chronicles 29:9",
+            "Ezra 1:5"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 35:22",
+      "bibleText": "And they came, both men and women, as many as were willing hearted, and brought bracelets, and earrings, and rings, and tablets, all jewels of gold: and every man that offered offered an offering of gold unto the LORD.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 32:2",
+        "Exodus 32:3",
+        "Exodus 11:2",
+        "Numbers 31:50",
+        "Luke 21:3"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“And they came, both men and women, as many as were willing hearted, and brought bracelets, and earrings, and rings, and tablets, all jewels of gold.” The first gifts named are gold ornaments, and the list is striking because of what gold had been used for a few weeks earlier. Earrings, in particular, were the very items that Aaron had asked the people to break off for the calf (32:2-3). The people had worn this wealth out of Egypt, and then they had melted it into an idol. Now they bring it again, and this time it goes to the true sanctuary.\n\nThe scene shows repentance in practice. A change of heart is seen not only in words or in grief, but in what a person does with his possessions. The same jewellery goes into the same fire, but the purpose is reversed. It is a quiet answer to the sin of chapter 32, and it tells us that the forgiveness granted in chapter 34 has taken root.\n\nThe verse also names the givers: “both men and women.” The women are not an afterthought but part of the first wave of gifts, and the Hebrew puts them alongside the men. The ornaments are personal property, often a woman’s own treasure, and giving them was a personal sacrifice. The Hebrew words for the items include a rare one for a cluster of small ornaments, which suggests that the writer is describing actual pieces that people carried into the camp.\n\nThe last clause says that “every man that offered offered an offering of gold unto the LORD.” The word used for the offering is the wave offering, which was presented before the LORD, as though each piece of jewellery was held up in His presence. Nothing was thrown into a heap without thought. The gold was offered. Jesus later watched the treasury and held up the widow’s two mites above the large sums given by others (Luke 21:3), a reminder that God measures the heart behind the gift.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הֵנִיף תְּנוּפַת זָהָב (henif tenufat zahav) — waved a wave offering of gold",
+          "explanation": "The noun tenufah comes from the verb for waving or lifting, and it names a gift held up before the LORD. It is most often used of parts of the priests’ portion, so its use for a gift of gold is unusual. The wording suggests that the jewellery was presented with ceremony, as an act of worship.",
+          "scriptureReferences": [
+            "Exodus 29:24",
+            "Leviticus 7:30"
+          ]
+        },
+        {
+          "term": "כּוּמָז (kumaz) — ornament",
+          "explanation": "A rare word, found only here and in the account of the gifts after the battle with Midian. It seems to describe a bead, a cluster of small ornaments or a pendant. Its rarity makes it a mark of the passage’s concern for real, particular objects.",
+          "scriptureReferences": [
+            "Numbers 31:50"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 35:23",
+      "bibleText": "And every man, with whom was found blue, and purple, and scarlet, and fine linen, and goats' hair, and red skins of rams, and badgers' skins, brought them.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 25:4",
+        "Mark 12:43",
+        "2 Corinthians 8:12",
+        "Proverbs 3:9"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“And every man, with whom was found blue, and purple, and scarlet, and fine linen, and goats’ hair, and red skins of rams, and badgers’ skins, brought them.” The verse follows the order of verses 6-7, listing the fabrics and skins that families had in store. The key phrase is “with whom was found.” It means that each person gave what he had, whether little or much. The language does not suggest that anyone was asked to buy or produce what he did not have.\n\nThis gives the offering a realistic character. A tent might hold a few skeins of dyed wool or a skin or two, and these would be brought as they were. Not every household could give blue and purple, and some could give only goat hair. The text does not rank the gifts; it simply records that each was brought. The widow’s coin that Jesus praised (Mark 12:43) is the New Testament echo of this principle, and Paul states it directly: the gift is acceptable according to what a person has, and not according to what he does not have (2 Corinthians 8:12).\n\nThe repetition of the earlier list in nearly the same words is also deliberate. What Moses asked for in verses 5-9 is what the people give in verses 22-28, so the narrator shows that the call was met item for item. The text reads like a receipt, and a receipt is one way of saying that obedience was complete.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "תְּכֵלֶת (tekhelet) — blue",
+          "explanation": "The name of a blue dye obtained from a sea snail, costly and prized in the ancient world. It was used in the tabernacle curtains, the priests’ robe and the cords on the tassels that Israel was told to wear, which linked the colour to the commandments of God.",
+          "scriptureReferences": [
+            "Exodus 28:31",
+            "Numbers 15:38"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 35:24",
+      "bibleText": "Every one that did offer an offering of silver and brass brought the LORD'S offering: and every man, with whom was found shittim wood for any work of the service, brought it.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 25:3",
+        "Exodus 30:13",
+        "Exodus 38:25",
+        "Proverbs 3:9"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“Every one that did offer an offering of silver and brass brought the LORD’S offering: and every man, with whom was found shittim wood for any work of the service, brought it.” The list moves from fabrics to metals and timber. Silver and bronze were the practical materials of the structure, silver for the sockets and bronze for the court’s base and altar, and acacia wood was needed in quantity for the boards and furniture.\n\nSilver deserves a note. A good deal of the silver used in the sanctuary came from the half-shekel paid by each man at the census, a payment that was the same for rich and poor (30:15). The gifts of this verse are in addition to that, and they came freely. The census money was a requirement; this gift was an offering. The tabernacle was built partly on what all had to give equally and partly on what some chose to give beyond that.\n\nThe phrase “for any work of the service” shows that the timber was meant for a stated purpose. Acacia was heavy and had to be cut, trimmed and carried, so a person who offered it was giving labour as well as material, and the boards, bars and furniture all depended on it.\n\nThe text says “brought it.” That plain verb is repeated through the paragraph, and it describes obedience in its simplest form. The material did not appear on its own; people carried it from their tents to the place of work. The honour of the sanctuary was built from individual acts of carrying.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "נְחֹשֶׁת (nehoshet) — bronze",
+          "explanation": "The KJV renders this as brass, but the metal is copper or its alloy with tin, which is bronze. The land the LORD was giving was said to have hills from which copper could be dug. In the tabernacle bronze is used outside, for the court altar and sockets, and gold within, so the metals follow the order of approach to God’s presence.",
+          "scriptureReferences": [
+            "Exodus 27:2",
+            "Deuteronomy 8:9"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 35:25",
+      "bibleText": "And all the women that were wise hearted did spin with their hands, and brought that which they had spun, both of blue, and of purple, and of scarlet, and of fine linen.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 28:3",
+        "Proverbs 31:19",
+        "Proverbs 31:13",
+        "Acts 9:39",
+        "Exodus 15:20"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“And all the women that were wise hearted did spin with their hands, and brought that which they had spun, both of blue, and of purple, and of scarlet, and of fine linen.” This verse has no counterpart in chapters 25-31. Those chapters list the materials; this one shows the women who prepared them. Raw wool and flax had to be spun into thread before a weaver could use them, and the dye-work and spinning belonged largely to women. Without them there would have been no curtains, veil or priestly robes.\n\nThe description is precise: they spun “with their hands.” The hand-spindle was the common tool, so that the work required hours of patient motion. The women here are called “wise hearted,” the same term used of the male craftsmen in verse 10. The text puts their skill on the same footing as that of the metalworkers and carpenters, and says that their gift came from God as truly as Bezaleel’s did (28:3).\n\nThe women brought what they had spun. This was not a delegated task or a hired service but a personal contribution of finished work. Their gift took the form of time and skill, and the reader meets in these lines a wide group of givers: those who gave jewels, those who gave timber, and those who gave their hours of work. The family of Israel had room for every kind of gift.\n\nLater Scripture honours the same craft. The woman of strength in Proverbs lays her hands to the spindle and works willingly with her hands (Proverbs 31:13, 19), and the Christians of Joppa wept over Dorcas’ garments (Acts 9:39). The offering of skilled work is among the oldest forms of service in God’s house, and it is recognised here as worship.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "טָווּ (tavu) — they spun",
+          "explanation": "The verb tavah, to spin, occurs only here and in the next verse. It describes the drawing out and twisting of fibre into thread, work that women did by hand for the household. The rarity of the verb makes the two verses stand out as a record of a particular craft being given to God.",
+          "scriptureReferences": [
+            "Exodus 35:26"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 35:26",
+      "bibleText": "And all the women whose heart stirred them up in wisdom spun goats' hair.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 36:8",
+        "Exodus 26:7",
+        "Proverbs 31:13",
+        "Luke 8:3",
+        "Romans 16:12"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“And all the women whose heart stirred them up in wisdom spun goats’ hair.” Verse 26 singles out the hardest spinning of all. Goat hair is coarse and springy, and it is harder to spin into a strong, even thread than wool or linen. The women of Israel made it into the long strips that were sewn together as the tent over the dwelling.\n\nThe phrase “in wisdom” is notable. It means that they used skill and judgment, and the text treats spinning goat hair as a craft that took understanding. The work was not menial in the narrator’s eyes. It required the same gift of God that fitted the artisans. A woman at her spindle in the camp was doing what the LORD had called wise-hearted people to do.\n\nThe same stirring of the heart is credited to these women as to the men in verse 21. Their willingness came from within, and their gift was the labour of their hands. Their names are not recorded, but the work stands in the text. The New Testament continues the pattern in the women who supported Jesus out of their own means (Luke 8:3) and in the believers Paul praises for labouring in the Lord (Romans 16:12).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "חָכְמָה (hokhmah) — wisdom, skill",
+          "explanation": "The noun is used of practical skill in a craft as well as of moral wisdom. In this chapter it is attached to the hands of those who work and the gifts of those who build, and Scripture treats such skill as a gift of God. The same word describes the wisdom with which God made the heavens.",
+          "scriptureReferences": [
+            "Exodus 31:3",
+            "Exodus 28:3",
+            "Proverbs 3:19"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 35:27",
+      "bibleText": "And the rulers brought onyx stones, and stones to be set, for the ephod, and for the breastplate;",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 7:2",
+        "1 Chronicles 29:6",
+        "Exodus 28:9",
+        "Ezra 2:68",
+        "Nehemiah 7:70"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“And the rulers brought onyx stones, and stones to be set, for the ephod, and for the breastplate.” Now the leaders appear. The word for “rulers” is the tribal chiefs, the princes who headed the clans. Verse 9 requested onyx and setting stones, and verse 27 records who supplied them: those with the means and standing to hold such treasure.\n\nIt is worth asking what this teaches about leadership. The rulers did not give first, and they did not give the most visible gifts. They gave what only they could, and they gave after the people had begun. In the later account the princes bring the offerings for the dedication of the altar (Numbers 7:2-3), and Chronicles records the leaders’ willing gifts for the temple under David (1 Chronicles 29:6). Leadership in Israel was meant to support the people’s devotion and to match the generosity of the humbler members of the congregation.\n\nAn old rabbinic tradition remarks that the princes brought their stones last, and the spelling of the word “rulers” in Hebrew is traditionally written without a letter, as if to hint at a lack of eagerness. The text itself does not say so. It lists the rulers’ gifts without comment, and it is safer to read them simply as a sign that all ranks of the camp took part.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הַנְּשִׂאִם (hannesiʾim) — the rulers",
+          "explanation": "Nasi is the title of a tribal chief or prince, one who is lifted up above others. It is used of the heads of the tribes in the wilderness census and of the leaders who made offerings at the dedication of the altar. The same root as nasa, “to lift,” appears in verse 21 for the heart that lifts a person to give.",
+          "scriptureReferences": [
+            "Numbers 7:2",
+            "Exodus 16:22"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 35:28",
+      "bibleText": "And spice, and oil for the light, and for the anointing oil, and for the sweet incense.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 30:23",
+        "Exodus 30:34",
+        "Exodus 27:20",
+        "Psalm 141:2",
+        "John 12:3"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“And spice, and oil for the light, and for the anointing oil, and for the sweet incense.” The list of gifts ends where the offering list began in verse 8: the spices and oils for the sanctuary’s ongoing use. The gifts follow the same order as the call, which tells the reader that the call was answered in full.\n\nSpices came from distant lands and were among the costliest goods in the camp. Frankincense, myrrh, cassia and cinnamon would have been traded across the desert and gathered from caravans. Offering them meant giving up the kind of luxury that a household might keep for a feast or a burial. In the Gospels, the fragrance of Mary’s ointment filled the house at Bethany (John 12:3), and the same kind of generous extravagance appears here.\n\nThe oil for the lamp is mentioned last, and it is the plainest item. Every evening the lamp would need to be filled, and the people’s oil would be burned in the dark of the holy place.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "בֹּשֶׂם (bosem) — spice, balsam",
+          "explanation": "A general word for aromatic substances, used of the spices for the anointing oil and incense. It is also found in the Song of Solomon as a symbol of delight, where the fragrance of the beloved surpasses all spices. In the tabernacle the spices turned the sanctuary into a place of sweet smell as well as of light.",
+          "scriptureReferences": [
+            "Exodus 30:23",
+            "Song of Solomon 4:10"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 35:29",
+      "bibleText": "The children of Israel brought a willing offering unto the LORD, every man and woman, whose heart made them willing to bring for all manner of work, which the LORD had commanded to be made by the hand of Moses.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 36:3",
+        "2 Corinthians 9:7",
+        "1 Chronicles 29:17",
+        "Exodus 36:5",
+        "Acts 2:45"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“The children of Israel brought a willing offering unto the LORD, every man and woman, whose heart made them willing to bring for all manner of work, which the LORD had commanded to be made by the hand of Moses.” The verse closes the section as a summary and forms a frame with verses 20-21. Where the section opened with the willing heart, it closes with the freewill offering, the noun nedavah, which comes from the same root.\n\nThe phrase “every man and woman” widens the circle once more. No class, age or gender is excluded from the response. The words “all manner of work” show that the givers did not choose their favourite parts of the project. They supplied what the whole task needed.\n\nThe clause “by the hand of Moses” keeps the source of the commands in view. The LORD commanded, and Moses was the instrument. Israel’s response was a response to God through His servant, and the stress on Moses’ hand prepares for the closing verses of the book, where Moses sets everything up exactly as the LORD commanded.\n\nThis scene ends the story of the gift with an overflow. In the next chapter the workmen report that the people are bringing more than enough, and Moses has to restrain them from giving further (36:5-7). The pattern is the reverse of ordinary fund-raising. Where giving is free, God’s work is supplied, and the Spirit’s generosity goes beyond the plan. Paul uses this pattern when he tells the Corinthians that God loves a cheerful giver and that He is able to make all grace abound toward them (2 Corinthians 9:7-8).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "נְדָבָה (nedavah) — freewill offering",
+          "explanation": "The noun names a voluntary gift, as opposed to a required one. In the sacrificial system it described an offering made from a willing heart rather than to fulfil a vow or to atone for a specific sin. The psalmist uses it of the freewill offerings of his mouth, praise that is offered freely.",
+          "scriptureReferences": [
+            "Leviticus 22:18",
+            "Psalm 119:108"
+          ]
+        },
+        {
+          "term": "בְּיַד־מֹשֶׁה (beyad Mosheh) — by the hand of Moses",
+          "explanation": "The idiom marks Moses as the means through which God’s word came to Israel. It is used throughout the Pentateuch for commands, instructions and laws given at the LORD’s direction, and it keeps the authority with God rather than with His servant.",
+          "scriptureReferences": [
+            "Exodus 9:35",
+            "Numbers 4:37"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 35:30",
+      "bibleText": "And Moses said unto the children of Israel, See, the LORD hath called by name Bezaleel the son of Uri, the son of Hur, of the tribe of Judah;",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 31:2",
+        "Isaiah 43:1",
+        "Isaiah 45:3",
+        "1 Chronicles 2:20",
+        "2 Chronicles 1:5"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“And Moses said unto the children of Israel, See, the LORD hath called by name Bezaleel the son of Uri, the son of Hur, of the tribe of Judah.” After the materials come the master craftsman. The opening word “See” calls the people to look at what God has done. The people have just seen their own gifts piled up; now they are asked to see the man whom the LORD has chosen to turn them into a sanctuary.\n\nThe expression “called by name” is a mark of personal choice. God uses it of Moses at the bush and of Cyrus in Isaiah, and here it is used of an artisan. The calling of a craftsman for the house of God is placed on the same level as the calling of a leader or prophet. Skill is a vocation, and God knows the individual who holds it.\n\nThe family line is given with care. Bezaleel’s grandfather Hur is the man who stood with Aaron to hold up Moses’ hands when Israel fought Amalek (Exodus 17:10-12), and whom Moses left with Aaron in charge of the camp when he went up the mountain (24:14). Hur’s tribe was Judah, the tribe of the coming king. The man who would shape the sanctuary therefore comes from a family known for faithfulness at the moments when Israel needed steady hands. The genealogy in Chronicles, which traces Hur to Caleb’s line, confirms the connection (1 Chronicles 2:19-20).\n\nThe name Bezaleel means “in the shadow of God,” and it is a fitting name for one who works on the tent where God’s presence would be sheltered. The text does not say the name was chosen with that in mind, but the sound of it fits the task. His call also shows how God uses people whose lives have already been marked by service. The craftsman did not appear from nowhere; he came from a household that had stood with Moses.\n\nMoses does not present this appointment as his own choice. He says that the LORD has called. The congregation is not asked to vote on the appointment or to approve the artist; it is asked to recognise God’s gift. The same principle applies when churches choose workers for a task. The right question is whom God has equipped, and the community’s part is to see and honour what He has already done.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "קָרָא בְשֵׁם (qaraʾ veshem) — called by name",
+          "explanation": "The phrase describes a personal, deliberate summons. God uses it of Moses at the bush, of Israel as His people and of Cyrus, so it marks a choice that is both individual and purposeful. Applied to Bezaleel, it places craft among the callings that God Himself assigns.",
+          "scriptureReferences": [
+            "Exodus 31:2",
+            "Isaiah 43:1",
+            "Isaiah 45:3"
+          ]
+        },
+        {
+          "term": "בְּצַלְאֵל (Betsalʾel) — in the shadow of God",
+          "explanation": "The name combines the words for “shadow” and “God,” and is usually taken to mean “in the shadow of God” or “in God’s protection.” In the Old Testament, shadow can speak of shelter, and it suits the one who builds the tent where God would dwell among His people.",
+          "scriptureReferences": [
+            "Exodus 31:2",
+            "1 Chronicles 2:20"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 35:31",
+      "bibleText": "And he hath filled him with the spirit of God, in wisdom, in understanding, and in knowledge, and in all manner of workmanship;",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 31:3",
+        "Genesis 41:38",
+        "Zechariah 4:6",
+        "1 Corinthians 12:7",
+        "Acts 6:3"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“And he hath filled him with the spirit of God, in wisdom, in understanding, and in knowledge, and in all manner of workmanship.” This is a remarkable statement, because the first person in the Bible described as filled with the Spirit of God for a task is a craftsman, and Moses now announces it to the whole camp. Prophets, judges and kings come later; here the one who is filled is the man who works in metal, wood and stone.\n\nThe Spirit’s gifts are listed in three terms: wisdom, understanding and knowledge. Wisdom is the ability to make skilled judgments, understanding is the grasp of how things fit together, and knowledge is the stock of learned technique. They are the same three words by which the book of Proverbs describes God’s own making of the earth (Proverbs 3:19-20). The Creator who designed the heavens equips a man to design a sanctuary. Behind the tabernacle stands the same God who made the world, and His Spirit, who hovered over the first waters, now rests on a workman.\n\nThe fourth phrase, “all manner of workmanship,” widens the sentence to every kind of task the project would need. Nothing is too small or practical to be a work of the Spirit. The line between sacred and secular skill, which people sometimes draw, does not appear here. Practical competence, offered to God, is part of His gift.\n\nThat gift was needed for a particular reason. The tabernacle was to be made after a pattern shown from heaven (25:9, 40), and the craftsmen had to translate a revealed design into physical form. Without the Spirit’s help, the best artisan could make something merely decorative. With it, the work becomes a faithful copy of the heavenly pattern. The same dependence runs through the whole work of God. As Zechariah heard it, the work is done not by might nor by power but by His Spirit (Zechariah 4:6).\n\nThe Spirit continues to give gifts in the church. Paul writes that to each one is given a manifestation of the Spirit for the common good (1 Corinthians 12:7), and the early church chose men full of the Spirit and wisdom for practical tasks in the community (Acts 6:3). Any skill that is yielded to God, whether in teaching, administration, music or craft, shares in this verse.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "רוּחַ אֱלֹהִים (ruah Elohim) — Spirit of God",
+          "explanation": "The phrase names the Spirit of God who hovered over the waters of creation, who gave Joseph wisdom before Pharaoh and who rested on Balaam. In this verse the Spirit is the source of craftsmanship. The same Spirit who ordered the world now orders a sanctuary.",
+          "scriptureReferences": [
+            "Genesis 1:2",
+            "Genesis 41:38",
+            "Numbers 24:2"
+          ]
+        },
+        {
+          "term": "חָכְמָה תְּבוּנָה דַּעַת (hokhmah tevunah daʿat) — wisdom, understanding, knowledge",
+          "explanation": "The three nouns appear together in the book of Proverbs as the means by which God founded the earth, and here they are given to a craftsman. The set describes the whole range of a skilled person’s ability, from wise judgment to detailed technique.",
+          "scriptureReferences": [
+            "Proverbs 3:19",
+            "Proverbs 24:3"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 35:32",
+      "bibleText": "And to devise curious works, to work in gold, and in silver, and in brass,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 31:4",
+        "1 Kings 7:14",
+        "Isaiah 54:16",
+        "Psalm 90:17"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“And to devise curious works, to work in gold, and in silver, and in brass.” The Spirit-given skills are now described by trade. The first is design: “to devise curious works,” or to think out artistic plans. The verb means to plan, weave a pattern, calculate or invent, and it implies that Bezaleel was a designer as well as a maker. He could imagine a pattern and work out how to execute it.\n\nThen comes metalwork: gold, silver and bronze. These were the materials of the ark, lampstand, altar, bases and many fittings, so the great part of the sanctuary’s hardware was in his hands. Metal-working required knowledge of heating, casting, beating and joining, and the precise forms demanded in the pattern required both strength and refinement.\n\nThe second half of the sentence has a lesson for those who think of faith as detached from craft. God did not command a vague spiritual effort; He gave a particular person particular skills for particular materials. That is what makes the work excellent. A craftsman who knows his materials, whether the weight of gold or the grain of acacia, brings a kind of reverence to the bench that enthusiasm alone cannot supply. The later temple under Solomon drew on Hiram of Tyre, who was filled with wisdom, understanding and cunning to work in brass (1 Kings 7:14), so the pattern of God-given skill continues.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "לַחְשֹׁב מַחֲשָׁבֹת (lahshov mahashavot) — to devise designs",
+          "explanation": "The verb hashav means to think, plan or devise, and its noun mahashavah means a plan or a skilfully made design. The phrase pairs a verb and noun from the same root, so that it describes a person who thinks out patterns. It is used of craftsmen who devise every device for the temple.",
+          "scriptureReferences": [
+            "Exodus 31:4",
+            "2 Chronicles 2:14"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 35:33",
+      "bibleText": "And in the cutting of stones, to set them, and in carving of wood, to make any manner of cunning work.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 31:5",
+        "1 Kings 6:18",
+        "1 Kings 6:29",
+        "Psalm 74:6"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“And in the cutting of stones, to set them, and in carving of wood, to make any manner of cunning work.” The list of Bezaleel’s skills moves from metal to stone and wood. The lapidary’s work was cutting and engraving gems for the ephod and breastplate, and setting them in their gold mountings. The carpenter’s task was shaping and joining acacia wood for the boards, ark, table and altars.\n\nThese are all fine crafts in which small errors show. A stone cut crooked would not fit its setting, and a board carved badly would not fit its socket. The sanctuary needed precision, and the Spirit’s gift had to include it. The summary clause “any manner of cunning work” covers everything else that a master artisan might be asked to do.\n\nThe carving of wood links to the later temple, where cherubim, palm trees and open flowers were carved into the cedar walls and olive-wood doors (1 Kings 6:29). The people of God have always shown that they value beauty in the place of worship. The art of the sanctuary was a response to God’s own beauty and was not a distraction from Him. Psalm 74 mourns the destruction of the temple’s carved work (Psalm 74:6), which shows how highly such craft was prized.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "חֲרֹשֶׁת (haroshet) — cutting, engraving",
+          "explanation": "The noun names the work of a craftsman who carves or cuts, whether in stone, wood or metal. It occurs only in the tabernacle account, in connection with the gems of the ephod and the woodwork of the furniture. The related verb describes ploughing and engraving, and the common thread is a worker who shapes hard material by cutting.",
+          "scriptureReferences": [
+            "Exodus 31:5",
+            "Exodus 28:11"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 35:34",
+      "bibleText": "And he hath put in his heart that he may teach, both he, and Aholiab, the son of Ahisamach, of the tribe of Dan.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 31:6",
+        "2 Chronicles 2:14",
+        "2 Timothy 2:2",
+        "Numbers 2:25"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“And he hath put in his heart that he may teach, both he, and Aholiab, the son of Ahisamach, of the tribe of Dan.” Here Moses turns from the gift of the craftsman to the gift of the teacher. Bezaleel and Aholiab are not only to work with their own hands; God has also put in their hearts the ability to instruct others. The tabernacle was too large for two people, and the work would be carried out by a team trained by these two.\n\nThe clause also says that the teaching ability was placed there by God. It is a gift distinct from technical skill, because some who excel at a craft cannot pass it on. Here the two are matched, and this is what turns skilled individuals into a work force. Paul describes the same chain of transmission when he tells Timothy to commit what he has heard to faithful men who will be able to teach others also (2 Timothy 2:2).\n\nAholiab’s tribe is Dan, and the pairing is significant. Judah was a leading tribe, and Dan was among the smaller ones, descended from a servant-wife of Jacob. God chose a craftsman from each, so the sanctuary was the work of the whole nation and not of one honoured clan. The name Aholiab means “father’s tent” or “my father is a tent,” which suits a builder of the sanctuary. Centuries later, Hiram, the master metalworker for Solomon’s temple, had a mother from Dan (2 Chronicles 2:13-14), and the line of skill appears to have continued.\n\nThe leaders in this passage are both craftsmen and teachers, and it is notable that the work of instruction is given the same weight as the work of the hand. A congregation grows when its skilled members are willing to train others. The Spirit’s gift here is shared, so that more people will be able to take part.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וּלְהוֹרֹת (ulehorot) — and to teach",
+          "explanation": "The verb yarah means to point out or instruct, and its noun torah is the word for teaching and law. In the Pentateuch the priests teach the people the statutes. Here the same verb describes the passing on of craft, which shows that instruction was not limited to law but covered every skill needed in God’s service.",
+          "scriptureReferences": [
+            "Leviticus 10:11",
+            "Deuteronomy 33:10"
+          ]
+        },
+        {
+          "term": "אָהֳלִיאָב (Oholiav) — father’s tent",
+          "explanation": "The name combines the words for “tent” and “father,” and is read as “the father is a tent” or “my father’s tent.” It matches the character of the work he was appointed to do. He and Bezaleel are named together, as a pair, whenever the tabernacle craftsmen are listed.",
+          "scriptureReferences": [
+            "Exodus 31:6",
+            "Exodus 38:23"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 35:35",
+      "bibleText": "Them hath he filled with wisdom of heart, to work all manner of work, of the engraver, and of the cunning workman, and of the embroiderer, in blue, and in purple, in scarlet, and in fine linen, and of the weaver, even of them that do any work, and of those that devise cunning work.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 28:6",
+        "Exodus 36:1",
+        "Exodus 38:23",
+        "Colossians 3:23",
+        "Ephesians 2:10"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“Them hath he filled with wisdom of heart, to work all manner of work, of the engraver, and of the cunning workman, and of the embroiderer, in blue, and in purple, in scarlet, and in fine linen, and of the weaver, even of them that do any work, and of those that devise cunning work.” The chapter ends with a sweeping list of skills. Moses names the engraver, who cuts into hard materials, the designer who plans the pattern, the embroiderer who adds colour with the needle, and the weaver who builds fabric on the loom.\n\nThe verse begins with “them,” plural. Bezaleel and Aholiab were joined by other wise-hearted workers, and all of them were “filled with wisdom of heart.” The same word “filled” was used of Bezaleel’s Spirit-given skill in verse 31, so what was true of the leaders is extended to the team. The craftsmen under them also received a gift from God, and no one in the workshop was without it.\n\nThe list ends by embracing everyone who does “any work” or who devises “cunning work.” The wording goes beyond the specific trades to cover every kind of labour that might be needed. That is the closing thought of the chapter: no task in God’s house was beneath His gifting. Fabric, stone, metal and thread all passed through the hands of people whom He had equipped.\n\nThe chapter began with the Sabbath and ends with the workshop. That arrangement says something about the rhythm of faithful life. Six days are for work, and the work can be holy, but the seventh belongs to God before anything else. The New Testament extends the same thought: whatever we do, we do it heartily as to the Lord (Colossians 3:23), and we are His workmanship, created in Christ Jesus unto good works that God prepared beforehand (Ephesians 2:10). Israel’s craftsmen built a house for the presence of God, and the church is now being built as a dwelling for Him through the Spirit.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "רֹקֵם (roqem) — embroiderer",
+          "explanation": "The embroiderer worked coloured thread into fabric with a needle, adding patterns to a woven cloth. The tabernacle’s door screens and the court gate were made by the embroiderer, while the great curtains were woven with cherubim by a different class of worker. The three terms in this verse thus name three methods of making decorated cloth.",
+          "scriptureReferences": [
+            "Exodus 26:36",
+            "Exodus 38:23"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    }
+  ],
+  "symbols": [],
+  "charts": [],
+  "images": [],
+  "crossReferences": [
+    "Genesis 2:2-3",
+    "Exodus 20:8-11",
+    "Exodus 31:12-17",
+    "2 Corinthians 9:6-7",
+    "1 Corinthians 12:4-7",
+    "Hebrews 8:1-5",
+    "Mark 2:27-28"
+  ],
+  "relatedConnections": [
+    {
+      "sourceText": "Exodus 35:2",
+      "relatedText": "Genesis 2:2-3",
+      "sources": []
+    },
+    {
+      "sourceText": "Exodus 35:22",
+      "relatedText": "Exodus 32:2-3",
+      "sources": []
+    },
+    {
+      "sourceText": "Exodus 35:31",
+      "relatedText": "1 Corinthians 12:4-7",
+      "sources": []
+    }
+  ],
+  "teachingNotes": {
+    "openingQuestion": "What does it say about our priorities when the work we do for God is allowed to push aside the day God has set apart?",
+    "mainPoint": "The seventh-day Sabbath stands before and above the work of the sanctuary, and the sanctuary itself is built by willing hearts and Spirit-given skill, in obedience to the pattern God supplied.",
+    "keyVerses": [
+      "Exodus 35:2",
+      "Exodus 35:5",
+      "Exodus 35:21",
+      "Exodus 35:31"
+    ],
+    "importantTerms": [
+      "Sabbath of rest",
+      "freewill offering",
+      "willing heart",
+      "wise hearted",
+      "called by name",
+      "filled with the Spirit"
+    ],
+    "discussionQuestions": [
+      "Why do you think Moses opens the building account with the Sabbath, before any gifts are requested?",
+      "How does bringing earrings and gold to the sanctuary answer the sin of the golden calf in chapter 32?",
+      "What does it teach that women, rulers and ordinary families are all named among the givers?",
+      "Why is a craftsman the first person in the Bible described as filled with the Spirit of God for a task?",
+      "How can a church honour both generous giving and skilled service today?"
+    ],
+    "commonMisunderstandings": [
+      "The Sabbath command here is not set aside by the sanctuary work; the holy building project does not excuse labour on the seventh day.",
+      "The prohibition on kindling a fire is an example of ordinary work, not a full list of what may be done on the day.",
+      "The Sabbath was not a new rule for Israel at Sinai or for the tabernacle; it rests on creation and was known before the law was given on the mountain.",
+      "The call for willing gifts does not mean offerings are optional for those who love God; it shows that real giving comes from love, not from pressure."
+    ],
+    "emphasis": "Stress the order of the chapter: the Sabbath first, then the gifts, then the gifted workers. Show how each part rests on God’s initiative, and how the people’s willingness is a fruit of the forgiveness they received in chapter 34.",
+    "closingAppeal": "The God who set apart the seventh day and who gifts His people for His work asks for hearts that are willing. Give Him the day He has made holy, and bring Him what you have."
+  },
+  "evangelisticNotes": {
+    "mainDoctrinalTheme": "God gives rest, grace and gifts to His people, who respond with willing worship, keep the seventh-day Sabbath He made holy, and serve Him with the skills He provides.",
+    "keyBibleTexts": [
+      "Exodus 35:2",
+      "Exodus 35:21",
+      "Exodus 35:31",
+      "2 Corinthians 9:7"
+    ],
+    "flow": [
+      "God made the seventh day holy at creation, and Moses restates it before the sanctuary is built.",
+      "Forgiven after the calf, the people give what they once misused, showing that repentance reaches the hands.",
+      "Every person is invited to bring what he has, from gold to goat hair, with a willing heart.",
+      "God Himself fills craftsmen with His Spirit, so that the work is His gift from beginning to end.",
+      "In Christ the true sanctuary ministry is done for us, and He calls us to rest in Him and to serve gladly."
+    ],
+    "simpleIllustrations": [
+      "A family that sets aside Friday evening to Saturday evening is like a household that clears the table before a feast; the day is prepared for because it is valued.",
+      "A potluck dinner works because each family brings what it can, and no one is forced; the table fills because people want to share."
+    ],
+    "appealQuestion": "Will you give God the day He has made holy and the gifts He has given you?",
+    "cautions": [
+      "Do not use the death penalty of verse 2 to suggest the same civil penalty applies now; it belonged to Israel’s covenant setting.",
+      "Do not present giving as a way to earn salvation; the people gave because they had already been forgiven.",
+      "Present the Sabbath as a gift of rest and a sign of creation and redemption, not as a burden."
+    ],
+    "sources": []
+  },
+  "reflectionQuestions": [
+    "When I am busy with good work for God, do I still guard the day He has set apart?",
+    "What do I have in my hands that God might be asking me to bring willingly?",
+    "Have I ever given out of pressure rather than love, and what changed when I gave gladly?",
+    "What skill has God given me, and how could I teach it to someone else?",
+    "How can I thank God for the forgiveness that makes joyful service possible?"
+  ],
+  "sources": []
+}

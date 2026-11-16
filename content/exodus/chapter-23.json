@@ -1,0 +1,1958 @@
+{
+  "chapterNumber": 23,
+  "title": "Justice, Rest, Feasts, and the Angel",
+  "summary": "The book of the covenant closes with honest courts, care for the poor, the seventh year and day, three feasts, and the Angel who leads Israel in.",
+  "historicalContext": "Israel is camped at Sinai, a few weeks out of Egypt, and has just heard the Ten Commandments and the first case laws. The people have lived as slaves under a legal system that served the powerful, so the demand for honest witnesses, blind justice and fair treatment of the foreigner speaks to what they know firsthand. They are farmers and shepherds in the making, headed for a land of grain, vines and olives, which is why the seventh year and the three harvest pilgrimages are tied to the farming calendar. The surrounding nations of Canaan worshipped many gods at hilltop shrines and sacred pillars, and they were no abstract threat, because those were the people Israel would soon live beside. Treaties in that world were sealed in the names of the gods, which explains the ban on covenants in the closing verses.",
+  "literaryContext": "Exodus 21 to 23 forms the book of the covenant, a body of laws that follows the Ten Commandments and applies them to daily life. Chapter 23 completes it. The first nine verses are a unit on justice, moving from witness to judge and ending with the stranger. Verses 10 to 13 gather the sabbatical year and the weekly seventh day, with a warning about the names of other gods that closes the section. Verses 14 to 19 list the three annual feasts and two rules about sacrifice and firstfruits. Verses 20 to 33 change form from law to promise: a divine Angel, the defeat of the nations and the borders of the land, each paired with a warning against idolatry. The section ends where the Decalogue began, with the exclusive claim of the Lord, and it leads straight into the covenant ceremony of chapter 24.",
+  "themes": [
+    "Truthful witness and impartial justice",
+    "Mercy toward the enemy, the poor and the stranger",
+    "Rest for the land and the weekly Sabbath",
+    "Pilgrim feasts and the first of the harvest",
+    "The Angel who carries God’s name",
+    "Undivided loyalty and the snare of idolatry"
+  ],
+  "outline": [
+    {
+      "range": "23:1-9",
+      "title": "Justice for Every Person",
+      "summary": "Witnesses, judges and neighbours must refuse lies, crowds, bribes and partiality, and treat even an enemy’s animal and the foreigner with fairness."
+    },
+    {
+      "range": "23:10-13",
+      "title": "The Seventh Year and Seventh Day",
+      "summary": "The land rests every seventh year for the poor, the weekly Sabbath gives refreshment to all who work, and the names of other gods stay off Israel’s lips."
+    },
+    {
+      "range": "23:14-19",
+      "title": "Three Feasts and Pure Offerings",
+      "summary": "Unleavened Bread, Harvest and Ingathering call the men to appear before the Lord with gifts, with rules about blood, fat and firstfruits."
+    },
+    {
+      "range": "23:20-26",
+      "title": "The Angel and the Call to Obey",
+      "summary": "God sends his Angel, who bears his name, to guard Israel and bring it to the prepared place, with blessing promised to those who serve the Lord."
+    },
+    {
+      "range": "23:27-33",
+      "title": "Conquest by God’s Hand",
+      "summary": "God’s terror and hornets will clear the land gradually and fix its borders, and Israel must make no covenant with the nations or their gods."
+    }
+  ],
+  "verses": [
+    {
+      "verse": "Exodus 23:1",
+      "bibleText": "Thou shalt not raise a false report: put not thine hand with the wicked to be an unrighteous witness.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 20:16",
+        "Leviticus 19:16",
+        "Deuteronomy 19:16-19",
+        "Proverbs 19:5",
+        "Mark 14:55-59"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The case law of chapters 21 and 22 gave rulings on injuries, property and loans. Chapter 23 turns to the people who stand behind every ruling, the witnesses, the judges and the crowd in the gate. A village court of this period had no police detectives and no forensic evidence. A verdict depended on what neighbours said under oath, so a single lie could take a man’s field, his name or his life. The first sentence is addressed to the ordinary Israelite who might one day be called to testify: “Thou shalt not raise a false report.”\n\nThe verb in the first clause can mean to lift up or carry. A rumour is picked up and passed along, and the law holds the carrier responsible even before the rumour reaches a courtroom. The second clause names the next step. “Put not thine hand with the wicked” pictures a clasped hand sealing an agreement. A man who has nothing against the accused may still be drawn into a plot by someone who does, and the law calls that partnership by its right name, an “unrighteous witness,” literally a witness of violence. A false word in court is an act of force carried out with the mouth.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "שֵׁמַע שָׁוְא (shema shav) — a report of emptiness",
+          "explanation": "The noun shav describes what is empty, worthless or deceitful. It is the same word that stands in the third commandment, where the name of the Lord is not to be taken in vain. A report of this kind has no substance behind it, yet it can still do real damage once someone repeats it. The law treats careless gossip and deliberate perjury as members of one family.",
+          "scriptureReferences": [
+            "Exodus 20:7",
+            "Psalm 12:2"
+          ]
+        },
+        {
+          "term": "עֵד חָמָס (ed chamas) — a witness of violence",
+          "explanation": "KJV renders chamas as “unrighteous,” but the word ordinarily means violence or wrong done to another person. A witness who lies in order to ruin an innocent man commits violence with words. The same pairing appears in the law of the malicious witness and in the psalmist’s complaint about the men who rose up against him.",
+          "scriptureReferences": [
+            "Deuteronomy 19:16",
+            "Psalm 35:11"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 23:2",
+      "bibleText": "Thou shalt not follow a multitude to do evil; neither shalt thou speak in a cause to decline after many to wrest judgment:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 32:1",
+        "Numbers 14:1-10",
+        "Matthew 7:13-14",
+        "Acts 5:29",
+        "Luke 23:23-24"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "A courtroom lie is one danger. A subtler one is the pressure of a crowd. The verse has two halves that run in parallel. The first forbids following “a multitude to do evil,” and the second forbids speaking in a dispute so as to “decline after many,” that is, to tilt one’s testimony toward whatever side the majority has taken. A man standing among his neighbours knows what the room expects. Honesty then has a social price, and the commandment says the price must be paid. The wording fits a judge as well as a witness. On a bench of several elders each man was expected to hold his own verdict and not drift toward whatever the louder voices had settled.\n\nIsrael had learned the danger at first hand. At the foot of this very mountain the people would soon gather around Aaron and demand a god they could see (Exodus 32:1). The mixed company that left Egypt had grumbled together about food (Numbers 11:4). When the spies came back, the whole congregation lifted up its voice, and Joshua and Caleb stood nearly alone in saying that the land could be taken (Numbers 14:1-10). A numerical majority carries no moral authority. Truth is measured against the character of God, and Jesus said the broad way has many on it while the narrow gate has few (Matthew 7:13-14).\n\nThe same principle governs the believer today. Peter and the apostles were told by the council to stop speaking, and they answered that God must be obeyed rather than men (Acts 5:29). The pressure against them came from the highest court in the nation, and that shows the weight of any body, whether a mob, a committee or a church board, is never the final test. At the cross a crowd shouted, and Pilate gave way to the noise (Luke 23:23-24). The verse asks for the kind of courage that decides by what is right and then accepts whatever follows.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "לִנְטֹת (lintot) — to turn aside, to bend",
+          "explanation": "The verb natah means to stretch out or incline, and in legal settings it describes a judge or witness who leans one way and so bends the outcome. The related noun phrase for bending justice is used for sons of a judge who turned aside after money. Here the lean is toward the majority, whereas elsewhere it is toward a bribe, but the movement is the same: truth is left behind.",
+          "scriptureReferences": [
+            "1 Samuel 8:3",
+            "Deuteronomy 16:19"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 23:3",
+      "bibleText": "Neither shalt thou countenance a poor man in his cause.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Leviticus 19:15",
+        "Deuteronomy 1:17",
+        "Deuteronomy 10:17",
+        "Proverbs 28:21",
+        "James 2:1-4"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“Neither shalt thou countenance a poor man in his cause” can startle a reader who expects the law to side with the poor. The verb is the one for honouring or adorning a person, so to countenance someone in a lawsuit is to give him a favour the facts have not earned. A court that bends toward a man because he is poor is as crooked as one that bends toward a man because he is rich. Pity is a good motive, but it is a bad judge.\n\nBehind this rule stands the character of God, who shows no partiality (Deuteronomy 10:17). Jesus made the same demand of his followers who were tempted to seat the rich man in the best place and tell the poor man to stand (James 2:1-4). The New Testament still honours the poor, and James goes on to say that God has chosen them to be rich in faith. Honouring a person and rigging a judgment are different things. Mercy has its own channels, which include gleaning, the Sabbath year and the loan without interest. The courtroom must stay a place where the question is simply what happened.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "תֶּהְדַּר (tehdar) — you shall honour, show deference",
+          "explanation": "The root hadar speaks of splendour, majesty and honour. A man who is given hadar in a lawsuit is treated as someone whose rank deserves a deferential ruling. Leviticus 19:15 uses the same verb in its parallel prohibition about the poor and the great. The related adjective can describe a splendidly dressed figure, which shows how far the idea reaches from the court into outward display.",
+          "scriptureReferences": [
+            "Leviticus 19:15",
+            "Isaiah 63:1"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 23:4",
+      "bibleText": "If thou meet thine enemy's ox or his ass going astray, thou shalt surely bring it back to him again.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 22:1-3",
+        "Proverbs 25:21",
+        "Matthew 5:44",
+        "Luke 10:33-35",
+        "Romans 12:20-21"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "A man’s enemy is the last person he wants to help, and the law of Moses reaches for exactly that situation. An ox or donkey has wandered off, perhaps through a break in a fence or a snapped tether. The owner is the neighbour with whom the finder has quarrelled in the past. The temptation is to say it is not his business, or to let the animal drift further. God says otherwise: “thou shalt surely bring it back to him again.” In a village economy a lost working animal was a serious loss, and a family’s plough or its grain trade might depend on it.\n\nThis small rule carries a large idea, one that the prophets and the Lord himself developed. Love for neighbour includes the enemy (Proverbs 25:21). Jesus raised the point to a command, saying that his followers should love their enemies, bless those who curse them, and pray for those who treat them badly (Matthew 5:44). In the story of the traveller left half dead beside the road, the man who stopped was the one whom his hearers had been trained to despise (Luke 10:33-35). Paul takes up the proverb about feeding an enemy and says that evil is overcome by good (Romans 12:20-21). A returned ox is a small act of that same large grace.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הָשֵׁב תְּשִׁיבֶנּוּ (hashev teshivennu) — surely bring it back",
+          "explanation": "This is the Hebrew construction in which an infinitive is joined to the finite verb of the same root. It strengthens the command, so the sense is a firm obligation with no exceptions. The verb shuv carries the idea of turning back, and it is the word used for restoring what was lost or driven away.",
+          "scriptureReferences": [
+            "Deuteronomy 22:1",
+            "Ezekiel 34:4"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 23:5",
+      "bibleText": "If thou see the ass of him that hateth thee lying under his burden, and wouldest forbear to help him, thou shalt surely help with him.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 22:4",
+        "Proverbs 12:10",
+        "Galatians 6:2",
+        "Matthew 11:28-30",
+        "Romans 15:1"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The second scene is closer to the roadside than to the pasture. A donkey belonging to a man who “hateth thee” has gone down under its load, and the animal lies there unable to rise. The passer-by is tempted to stop, then to weigh whether the owner deserves help, and then to “forbear.” The law decides before the temptation has time to argue: “thou shalt surely help with him.”\n\nThe Hebrew uses a different word for the foe in each verse, an enemy in verse 4 and one who hates in verse 5, so the law reaches open hostility and settled hatred alike. The last words of this verse are among the harder Hebrew phrases in the chapter. The verb behind “help” normally means to leave or abandon, and it appears in that sense in the story of Potiphar, who left everything in Joseph’s hand (Genesis 39:6). Translators have therefore understood it as releasing the load, as helping the owner unburden the animal, or as the reverse of leaving the man alone with it. The ancient Greek translation took the second verb as a separate word meaning to raise up, so that the sense is lifting the animal together with the owner. The sense in either case is clear. Shared labour on the animal replaces silent walking past, and the work is done together with the one who hates him.\n\nIn the parallel in Deuteronomy the command is widened to the animal of a brother, with the added line that the passer-by shall not hide himself from helping (Deuteronomy 22:4). The Hebrew law thus forms a pair with the previous verse, one for the lost animal and one for the fallen animal. It also treats the animal as a creature that suffers, a point Proverbs states in its own way (Proverbs 12:10).\n\nThe New Testament reads this practical generosity as part of the law of Christ. “Bear ye one another’s burdens” was Paul’s phrase to the Galatians, and the people to whom he wrote were meant to take it literally as well as spiritually (Galatians 6:2). Jesus’ own ministry shows the pattern, since he lifted burdens from people who could do nothing for him and who sometimes became his accusers.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "רֹבֵץ (rovetz) — lying down, crouching under a load",
+          "explanation": "The verb ravats is the ordinary word for stretching out or crouching down. It is used of flocks lying in the shade, of lions couched in their den, and of sin crouching at Cain’s door. By itself it does not say the animal was crushed; the load named in the verse supplies that picture. A beast down in the road with its pack still on cannot rise alone, and each hour in the heat made the loss worse.",
+          "scriptureReferences": [
+            "Genesis 4:7",
+            "Genesis 49:14"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 23:6",
+      "bibleText": "Thou shalt not wrest the judgment of thy poor in his cause.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 24:17",
+        "Psalm 82:3-4",
+        "Proverbs 22:22-23",
+        "Isaiah 10:1-2",
+        "Amos 5:12"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“Thy poor” is a phrase with a note of kinship in it. The poor in Israel were not an anonymous class but members of the household of God, whom the speaker is told to own as his. The verse repeats the thought that opened the section, turning from the witness to the judge: “Thou shalt not wrest the judgment of thy poor in his cause.” To wrest is to twist, and a judge who twists a verdict against someone who cannot afford a representative takes advantage of weakness.\n\nThis law stands next to verse 3, and the two verses form a pair. The court must not favour the poor because he is poor, and the court must not crush the poor because he is powerless. The balance is justice in its plainest form, in which the case is decided on its facts. The prophets later charged Israel with failing in exactly this respect. They denounced those who made unjust decrees to turn aside the needy from judgment and rob the poor of their right (Isaiah 10:1-2), and Amos described men who afflicted the just, took bribes and turned aside the poor in the gate (Amos 5:12).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אֶבְיוֹנְךָ (evyoncha) — your needy one",
+          "explanation": "Evyon names someone who is in want and dependent on others, and the attached pronoun marks him as a fellow Israelite whom the hearer must not disown. The word appears again in the command to open the hand to the needy brother and in the Psalms where God is the helper of the evyon. The same term occurs in the Sabbath-year law just below, which shows that the courtroom and the field share one concern.",
+          "scriptureReferences": [
+            "Deuteronomy 15:11",
+            "Psalm 72:12"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 23:7",
+      "bibleText": "Keep thee far from a false matter; and the innocent and righteous slay thou not: for I will not justify the wicked.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "1 Kings 21:8-13",
+        "Deuteronomy 25:1",
+        "Proverbs 17:15",
+        "Romans 3:26",
+        "Romans 4:5"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Verses 1-3 and 6 addressed witnesses and judges, and the same commands bind anyone who has a hand in a case. Verse 7 gathers the whole matter under a single heading, “Keep thee far from a false matter.” The verb implies distance, as if falsehood were a contagion. A righteous person does not hover near the edge of a crooked case to see how it turns out. He steps away from the lie early, because a man who lingers beside one will soon find himself helping it along.\n\nThe next clause names the worst outcome of a corrupted court: “the innocent and righteous slay thou not.” Israel’s courts could hand down capital sentences, and false testimony could kill an honest man. The story of Naboth shows how that looked in practice. Two paid witnesses accused him, the elders went along, and he was stoned so that a king could take his vineyard (1 Kings 21:8-13). The commandment in Exodus is the law that Ahab and Jezebel broke, and the prophet who confronted them spoke with God’s authority.\n\nThen comes the reason, “I will not justify the wicked.” God puts himself on the bench behind every earthly judge. A court that acquits the guilty has set itself against the character of the one whose throne it claims to represent. The same truth appears in Proverbs, which calls the acquittal of the wicked and the condemnation of the just equal abominations to the Lord (Proverbs 17:15).\n\nA reader who knows the gospel meets a puzzle here, because Paul says God “justifieth the ungodly” (Romans 4:5). The solution lies in the cross. God never declares guilt innocent by ignoring it. He remains just while declaring righteous the person who trusts in Jesus (Romans 3:26), because the penalty fell on a substitute. What he refuses to do is the thing a corrupt court does, which is to wave away wrong without cost. Verse 7 therefore stays in force at Calvary, where the demand for justice was met in full.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מִדְּבַר־שֶׁקֶר תִּרְחָק (midevar sheker tirchak) — you shall keep far from a matter of falsehood",
+          "explanation": "Sheker is the ordinary Hebrew word for a lie or deceit, and davar here means a matter or case. The verb rachaq means to be far off, so the command asks for deliberate distance. Proverbs and the Psalms use the same vocabulary when the righteous man hates a lying word and the worshipper prays to have the way of lying removed.",
+          "scriptureReferences": [
+            "Proverbs 13:5",
+            "Psalm 119:29"
+          ]
+        },
+        {
+          "term": "אַצְדִּיק (atsdik) — I will declare righteous",
+          "explanation": "The verb tsadaq in this form is legal and declarative. It means to pronounce someone in the right, not to make him morally good by some inner change. Judges are told to justify the righteous and condemn the wicked, and a woe is pronounced on those who reverse that order for a reward. God’s refusal to justify the wicked sets the standard that human judges are meant to copy.",
+          "scriptureReferences": [
+            "Deuteronomy 25:1",
+            "Isaiah 5:23"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 23:8",
+      "bibleText": "And thou shalt take no gift: for the gift blindeth the wise, and perverteth the words of the righteous.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 16:19",
+        "1 Samuel 8:1-5",
+        "Psalm 15:5",
+        "Proverbs 17:23",
+        "Isaiah 1:23"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Bribery is the oldest threat to a fair court, and the law deals with it in one sentence. “Thou shalt take no gift: for the gift blindeth the wise, and perverteth the words of the righteous.” The reason is stated in terms of perception. A gift does not simply buy a verdict from a man who already knows better. It clouds the judge’s sight until he cannot see the facts. The Hebrew calls the victims literally the sighted ones, so the gift puts out the eyes of the very people best placed to notice a wrong.\n\nThe second clause adds that the gift twists “the words of the righteous.” In the usual reading this refers to the righteous party in a lawsuit, whose true statement is bent out of shape in the judge’s hearing, because the judge has an interest that points the other way. It also works as a description of the judge, whose own words, once sound, now come out crooked. The result is the same. Truth goes into the courtroom and comes out changed.\n\nThe Law repeats the warning in Deuteronomy, where the gift again is said to blind the eyes of the wise (Deuteronomy 16:19). Samuel’s sons are the sharpest historical example. They became judges in Beersheba, turned aside after gain, took bribes and bent judgment, and the elders’ complaint about them was the first step toward Israel’s demand for a king (1 Samuel 8:1-5). The prophets list bribery among the sins that brought judgment on Jerusalem, saying that the princes loved gifts and followed after rewards (Isaiah 1:23).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "שֹׁחַד (shochad) — a bribe, a gift given to influence",
+          "explanation": "Shochad is the standard word for a bribe in the Hebrew Bible. It need not describe a large sum; a small payment or favour can carry the same force. Isaiah describes the man who walks righteously as one who shakes his hands free of it, and Micah accuses the judges of Jerusalem of giving verdicts for it.",
+          "scriptureReferences": [
+            "Isaiah 33:15",
+            "Micah 3:11"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 23:9",
+      "bibleText": "Also thou shalt not oppress a stranger: for ye know the heart of a stranger, seeing ye were strangers in the land of Egypt.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 22:21",
+        "Leviticus 19:33-34",
+        "Deuteronomy 10:18-19",
+        "Matthew 25:35",
+        "Ephesians 2:12-13"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The commandment about the stranger was given at Exodus 22:21, and here it returns with a fresh reason. Verse 9 sits at the end of the justice section, and its position is deliberate. The foreigner living in Israel had no family land, no clan to speak for him and no voice among the elders. He was the person most likely to be cheated in a lawsuit, and so the court is reminded that he is entitled to the same fair treatment as anyone else.\n\nThe reason offered is memory: “ye know the heart of a stranger, seeing ye were strangers in the land of Egypt.” The Hebrew word translated “heart” is nefesh, which can mean the inner life of a person, including his desires and his fears. Israel did not need to be taught what it felt like to be foreign and unprotected. The people had worked as forced labourers under task-masters, and their sons had been thrown into the river. They knew the feeling of being on the wrong side of a powerful system.\n\nThat memory is meant to shape law. It occurs again in the call to love the stranger as oneself, which rests on the same reminder of Egypt (Leviticus 19:33-34). Deuteronomy says that the Lord loves the stranger and gives him food and clothing, and that his people therefore must love him too (Deuteronomy 10:18-19). Israel’s own history of rescue is the pattern for how it treats others.\n\nThe New Testament continues the thought. The book of Hebrews tells believers not to forget hospitality to strangers, because some have entertained angels without knowing it (Hebrews 13:2). On the last day, the Son of Man will tell the righteous that they took him in when he was a stranger (Matthew 25:35). Paul says that Gentiles who were once strangers to the covenants have been brought near in Christ (Ephesians 2:12-13), so the people of God are asked to treat outsiders as God treated them.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "נֶפֶשׁ (nefesh) — the inner life, the feelings of a person",
+          "explanation": "Nefesh has a wide range, from life itself to appetite, desire and emotion. Here it points to what the foreigner feels in a hostile place, which Israel remembers from experience. Joseph’s brothers used the same word when they recalled seeing his distress in the pit, and the psalmist uses it when he pours out his inner self in longing for God’s house.",
+          "scriptureReferences": [
+            "Genesis 42:21",
+            "Psalm 42:4"
+          ]
+        },
+        {
+          "term": "גֵּר (ger) — resident foreigner, sojourner",
+          "explanation": "A ger was not a tourist and not a native. He lived under the protection of a community that was not his own and often depended on it for land, work and legal standing. Abraham described himself to the Hittites as such a person, and Israel in Egypt had been in the same condition. The word turns the nation’s history into a rule of conduct.",
+          "scriptureReferences": [
+            "Genesis 23:4",
+            "Leviticus 19:34"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 23:10",
+      "bibleText": "And six years thou shalt sow thy land, and shalt gather in the fruits thereof:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 2:2-3",
+        "Leviticus 25:3-4",
+        "Leviticus 25:20-22",
+        "Deuteronomy 14:28-29",
+        "Proverbs 3:9-10"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "With verse 10 the chapter moves from the courtroom to the field. The people are still in the wilderness, with no land to sow, yet the law speaks as though the harvest were already in sight: “six years thou shalt sow thy land, and shalt gather in the fruits thereof.” The words presuppose a settled life and a promised inheritance, and they give the first half of a rhythm that will continue through the next verse.\n\nThis half deserves attention before the rest. God commends work. The six years of sowing and gathering are not a concession to human labour but a plain expectation, as the six days of the week will be in verse 12. The Israelite farmer is to plant, tend and bring in his crop, and the produce is described as his own. The law does not despise ordinary toil, and it places no shame on prosperity gained by honest work. Rest does not cancel labour; it follows it.\n\nThe seven-year cycle echoes the shape of creation week, in which six days of work are followed by a seventh day of rest (Genesis 2:2-3). The details of the seventh year are laid out more fully in Leviticus 25:1-7, and the produce in the sixth year was promised to be enough for three years (Leviticus 25:20-22). The farmer was therefore asked to trust God’s provision with real grain in his barn, not with an abstract idea.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "תְּבוּאָתָהּ (tevuatah) — its yield, what comes in",
+          "explanation": "The noun tevuah comes from the verb to enter or come in, and it means produce that is brought into the household. It is used of the annual increase from fields and vineyards, including the portion set aside for the Levites. Honouring the Lord with the first of the tevuah is an act of trust, and the same word describes what the land produces in the sixth year.",
+          "scriptureReferences": [
+            "Deuteronomy 14:28",
+            "Proverbs 3:9"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 23:11",
+      "bibleText": "But the seventh year thou shalt let it rest and lie still; that the poor of thy people may eat: and what they leave the beasts of the field shall eat. In like manner thou shalt deal with thy vineyard, and with thy oliveyard.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Leviticus 25:2-4",
+        "Deuteronomy 15:1-2",
+        "Deuteronomy 31:10-13",
+        "2 Chronicles 36:20-21",
+        "Luke 4:18-19"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The seventh year is a year of release: “thou shalt let it rest and lie still.” The land is not to be sown or harvested in the ordinary way. Whatever grows by itself belongs to the poor, and “what they leave the beasts of the field shall eat.” The law then extends the same rule to “thy vineyard, and with thy oliveyard,” covering the main orchard crops of Canaan.\n\nThe purpose has several layers. The land itself is given rest, and the fields recover. The poor are given free access to what grows, so that those without land can gather food with dignity. Wild animals are fed, which fits a law that cares for creatures. And the farmer himself learns that the land is the Lord’s gift and that his harvest depends on God more than on his own labour. By leaving the field alone he hands it back for a year to its true owner and trusts him to feed the household from the sixth-year surplus and from what the fallow ground yields. Leviticus shows that the whole land was set aside in the same year. Leviticus will say the land keeps a sabbath to the Lord (Leviticus 25:2-4).\n\nDeuteronomy ties the year to the cancelling of debts among neighbours (Deuteronomy 15:1-2) and to a public reading of the law at the feast of tabernacles (Deuteronomy 31:10-13). Israel’s later history shows how the rule was neglected, for the exile is described as the land enjoying the sabbaths it had missed (2 Chronicles 36:20-21). The people who disregarded God’s rhythm were taken out of the land so that the rhythm could be restored.\n\nThis is a sabbath of years, and it should be kept distinct from the weekly rest of verse 12. The seventh year belonged to Israel’s life in the land of promise, a national provision attached to farming, whereas the seventh day reaches back to creation and was made for people everywhere. The two cycles share the number seven and the principle of rest, yet they are separate commandments. Jesus began his public ministry by announcing the year of the Lord’s favour and good news to the poor (Luke 4:18-19), which draws on the same language of release.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "שָׁמַט (shamat) — to release, let drop",
+          "explanation": "The verb shamat means to loosen or let fall. In the seventh year the farmer lets the ground go, and the creditor lets a debt go, because the same word governs both. Jeremiah uses it in a warning that Judah would lose the inheritance God had given, which shows how the idea of release was tied to the land itself.",
+          "scriptureReferences": [
+            "Deuteronomy 15:2",
+            "Jeremiah 17:4"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 23:12",
+      "bibleText": "Six days thou shalt do thy work, and on the seventh day thou shalt rest: that thine ox and thine ass may rest, and the son of thy handmaid, and the stranger, may be refreshed.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 2:2-3",
+        "Exodus 20:8-11",
+        "Exodus 31:17",
+        "Deuteronomy 5:14-15",
+        "Mark 2:27-28"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“Six days thou shalt do thy work, and on the seventh day thou shalt rest.” This is a plain restatement of the fourth commandment (Exodus 20:8-11), set among the case laws of Sinai. The seventh-day Sabbath was not invented here. It was blessed and made holy at creation, when God finished his work and rested on the seventh day (Genesis 2:2-3), and Israel had kept it before the law was given at Sinai, as the manna in Exodus 16 had shown. The speaker in this verse is the same God who made the first week.\n\nVerse 12 gives the weekly Sabbath a humane purpose that the verses about the seventh year only hint at. Rest is for “thine ox and thine ass,” for “the son of thy handmaid,” and for “the stranger.” Everyone who works is included, from the servant’s child to the foreign resident. The Sabbath is a break from labour for those who would otherwise have no say in how they spend their days, and the verse speaks of them being “refreshed,” a word of breathing again. In that sense the commandment is a social law as well as a religious one.\n\nJesus drew on this understanding when he said that the Sabbath “was made for man” and added that the Son of Man is lord of it (Mark 2:27-28). He spoke of a gift given to all humanity at creation, and he did not suggest that it had expired or been moved to another day. The seventh day remains the day God blessed, and nothing in Scripture transfers its sanctity to the first day or sets it aside. Sinai will later name it a sign between the Lord and his people (Exodus 31:13-17), and the parallel law says it holds even in ploughing time and harvest (Exodus 34:21), when the pressure to work is greatest. The Sabbath stands among the ten commandments that Christ upheld, and the believer keeps it as a response to a Creator and Redeemer who gives rest.\n\nThe weekly seventh day must also be told apart from the annual feasts that follow in this chapter. Those festivals were tied to Israel’s farm calendar and its sacrifices, and the holy days attached to them moved from year to year through the days of the week. The seventh-day Sabbath belongs to every week of every year, and it is the first of the sacred times that the chapter names.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "תִּשְׁבֹּת (tishbot) — you shall cease",
+          "explanation": "The verb shavat is the root of the noun shabbat, and it means to stop or to cease from activity. It is the verb used of God resting at the end of creation week. The Sabbath is therefore a stopping, a deliberate cessation of ordinary work, and the name keeps the memory of the Creator’s own seventh day.",
+          "scriptureReferences": [
+            "Genesis 2:2",
+            "Exodus 34:21"
+          ]
+        },
+        {
+          "term": "וְיִנָּפֵשׁ (veyinnafesh) — and may be refreshed",
+          "explanation": "This verb comes from nefesh and means to draw breath, to be revived. It appears only a few times, and one of them describes God at the close of creation week, when he rested and was refreshed. The word pictures the servant and the stranger recovering their strength, and the same word is used of David and his weary men reaching the Jordan.",
+          "scriptureReferences": [
+            "Exodus 31:17",
+            "2 Samuel 16:14"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 23:13",
+      "bibleText": "And in all things that I have said unto you be circumspect: and make no mention of the name of other gods, neither let it be heard out of thy mouth.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 20:3-5",
+        "Joshua 23:7",
+        "Psalm 16:4",
+        "Hosea 2:17",
+        "Ephesians 5:3"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Verse 13 is a hinge. It closes the laws on justice, the seventh year and the seventh day, and it prepares for the pilgrim feasts that follow. “In all things that I have said unto you be circumspect” gathers up everything from chapter 20 onward, the Ten Commandments and the book of the covenant alike. The verb means to guard, to watch with care. God’s words are treated as a treasure that can be lost through neglect, and Israel is told to keep watch over them as a sentry watches a gate.\n\nThe rule links back to the first and second commandments (Exodus 20:3-5) and forward to Joshua’s farewell, in which the elders are warned not to make mention of the names of the gods of the nations, nor to swear by them or serve them (Joshua 23:7). The psalmist takes the same vow upon himself and says that he will not take up the names of idol-gods upon his lips (Psalm 16:4). Hosea describes the day when God will take the names of the Baals out of Israel’s mouth so that they are no longer remembered (Hosea 2:17).\n\nPaul applies a similar rule of speech to the church, saying that uncleanness and covetousness should not even be named among the saints (Ephesians 5:3). The verse teaches that what a person says is part of what he worships, and that guarding the mouth is part of guarding the heart.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "תִּשָּׁמֵרוּ (tishameru) — you shall guard yourselves",
+          "explanation": "The verb shamar means to watch, keep and protect, and the form used here is reflexive in force, so Israel is to guard itself. The same verb carries the warnings of Deuteronomy to take heed lest the people forget what their eyes have seen, and of Joshua to take good heed to love the Lord. Obedience begins with vigilance.",
+          "scriptureReferences": [
+            "Deuteronomy 4:9",
+            "Joshua 23:11"
+          ]
+        },
+        {
+          "term": "תַזְכִּירוּ (tazkiru) — you shall cause to be remembered, invoke",
+          "explanation": "This is the causative form of the verb zakar, to remember, and it covers speaking a name aloud in worship, in an oath or in praise. Isaiah uses it of people who invoke the God of Israel without truth, so the word is bound up with sincerity as well as speech.",
+          "scriptureReferences": [
+            "Joshua 23:7",
+            "Isaiah 48:1"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 23:14",
+      "bibleText": "Three times thou shalt keep a feast unto me in the year.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 34:23",
+        "Leviticus 23:4",
+        "Deuteronomy 16:16-17",
+        "Luke 2:41-42",
+        "John 7:2"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“Three times thou shalt keep a feast unto me in the year.” The Hebrew for “times” is a word that literally means steps or foot-beats, and a common later name for these festivals was the pilgrim feasts. The farming calendar of Israel is divided into three seasons of travel to the sanctuary, each marking a stage of the harvest and each reminding the people of what God had done for them.\n\nEgypt and the lands around it had festivals of their own, in which crowds gathered to thank their gods for the seasons. Israel’s feasts share the rhythm of the farming year but differ in three ways. Each joins a harvest to a saving act of God, all are kept at the one sanctuary he names, and every adult man is summoned. The gathering was a means of keeping the nation together in one faith, and for scattered families it was a rare chance to meet.\n\nThese feasts belong to the ceremonial calendar of Israel, and many of them point forward to the work of Christ. They differ in kind from the weekly Sabbath, which was set at creation and stands in the Ten Commandments. A family like Joseph and Mary’s made the yearly journey to Jerusalem for the Passover season (Luke 2:41), and it was on such an occasion that Jesus, at twelve, was found asking questions in the temple. The pilgrim feasts formed the setting for much of his life and teaching.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "תָּחֹג (tachog) — you shall keep a pilgrim feast",
+          "explanation": "The verb chagag means to hold a festival, often with travel, dancing and joy, and its noun chag is the usual word for a pilgrim feast. It is used of the Feast of Tabernacles and of the crowd that once went with the singers to the house of God. It speaks of celebration shared in a company, in contrast to the quiet rest of the Sabbath.",
+          "scriptureReferences": [
+            "Leviticus 23:41",
+            "Psalm 42:4"
+          ]
+        },
+        {
+          "term": "פְּעָמִים (pe’amim) — times, steps",
+          "explanation": "The word means occasions, and it comes from the noun for a foot or a step. A man who bowed to the ground seven times used it, and the psalmist uses it when he asks to be set on the path of the Lord’s footsteps. Three times in the year the whole people takes steps toward the sanctuary.",
+          "scriptureReferences": [
+            "Genesis 33:3",
+            "Psalm 85:13"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 23:15",
+      "bibleText": "Thou shalt keep the feast of unleavened bread: (thou shalt eat unleavened bread seven days, as I commanded thee, in the time appointed of the month Abib; for in it thou camest out from Egypt: and none shall appear before me empty:)",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 12:15-20",
+        "Leviticus 23:6-8",
+        "Deuteronomy 16:1-8",
+        "1 Corinthians 5:7-8",
+        "John 1:29"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The first feast is Unleavened Bread, with its week of bread baked without leaven “in the time appointed of the month Abib; for in it thou camest out from Egypt.” The command is not new. It repeats what was said on the night of the first Passover, when Israel was told to remove leaven from the houses and to keep the feast as an ordinance for ever (Exodus 12:15-20). The details given again here fix the festival in the calendar and tie it to its meaning, which is deliverance.\n\nAbib is the month of ripening grain, the time when the barley is in the ear (Exodus 9:31). The name later gave way to Nisan, but in this chapter it carries an agricultural note. The harvest and the exodus coincide, so that every spring Israel eats bread without leaven while the new crop is coming in and remembers that the Lord who feeds them is the Lord who freed them (Deuteronomy 16:1-8).\n\nThe closing line, “none shall appear before me empty,” sets out the rule of the visit. Nobody comes to the sanctuary without an offering suited to his means. A pilgrim who arrived with nothing would be treating God’s house as a place to receive and not to give. Deuteronomy’s fuller statement says that each man is to give as the Lord has blessed him (Deuteronomy 16:16-17).\n\nThe New Testament reads the unleavened bread through the cross. Christ our Passover has been sacrificed, Paul wrote, and the church is therefore to keep the feast with the unleavened bread of sincerity and truth, clearing out the old leaven of malice and wickedness (1 Corinthians 5:7-8). The feast pointed to a deliverance far greater than the one from Pharaoh, and the lamb whose blood marked the doors found its meaning in the Lamb whom John pointed out at the Jordan (John 1:29).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אָבִיב (aviv) — the month of ripening grain",
+          "explanation": "Aviv refers to the stage when barley has formed its ears but is not yet fully hard. It names the season of the exodus. After the exile the month was called by a Babylonian name, but the older word remained a reminder that the Passover and the harvest belonged together.",
+          "scriptureReferences": [
+            "Exodus 9:31",
+            "Deuteronomy 16:1"
+          ]
+        },
+        {
+          "term": "רֵיקָם (reyqam) — empty-handed",
+          "explanation": "Reyqam is the adverb for emptiness, and it describes arriving with nothing. Jacob used it when he told Laban that, had God not been with him, he would have been sent away with nothing. In the law of the feasts it describes the worshipper who comes before the Lord without any gift.",
+          "scriptureReferences": [
+            "Deuteronomy 16:16",
+            "Genesis 31:42"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 23:16",
+      "bibleText": "And the feast of harvest, the firstfruits of thy labours, which thou hast sown in the field: and the feast of ingathering, which is in the end of the year, when thou hast gathered in thy labours out of the field.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Leviticus 23:15-21",
+        "Leviticus 23:33-43",
+        "Deuteronomy 16:9-15",
+        "Acts 2:1-4",
+        "John 7:37-38"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Two more feasts complete the list. The first is called “the feast of harvest, the firstfruits of thy labours, which thou hast sown in the field.” It falls at the end of the grain harvest, seven weeks after the barley sheaf was waved, and it later became known as the Feast of Weeks and, in Greek, Pentecost (Leviticus 23:15-21). The people brought two loaves of new wheat flour baked with leaven (Leviticus 23:17), a thank-offering presented to the Lord and given to the priests, since leavened bread was never burned on the altar. Later Jewish tradition linked the day to the giving of the law at Sinai, about fifty days after the exodus, though the text itself treats it as a harvest thanksgiving. In a farming society the gift marked the end of weeks of anxious labour.\n\nThe second is “the feast of ingathering, which is in the end of the year.” Israel’s agricultural year closed in the autumn, when grapes, olives and figs had been gathered and the early rains were due. The feast came to be called Tabernacles because the people lived in booths for a week (Leviticus 23:33-43). The year ended in thanksgiving and, as Deuteronomy says, in rejoicing before the Lord with sons, daughters, servants, Levites and strangers (Deuteronomy 16:9-15).\n\nThe law links each feast with a kind of labour. “Thy labours” is the word used for what a man’s hands have produced, and the farmer is reminded that the product of his work has a first claim in God’s presence. The year runs from bread without leaven at the start, through firstfruits in the middle, to a full harvest at the close, and together the three feasts tell of a God who rescued, who provides and who sustains.\n\nThe New Testament adds to the picture without forcing it. Paul calls the risen Christ the firstfruits of those who sleep (1 Corinthians 15:20), a figure drawn from the same law of offering the first of the crop. At Pentecost, fifty days after the Passover when Jesus died, the Holy Spirit was poured out on the church (Acts 2:1-4). Jesus stood in the temple on the last day of Tabernacles and cried that anyone who was thirsty should come to him (John 7:37-38). The feasts were yearly shadows, and Christ was the substance they pointed toward.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "קָצִיר (qatsir) — harvest, the cutting of grain",
+          "explanation": "Qatsir names the time and act of reaping, and it often describes the barley and wheat harvest in particular. Ruth’s return to Bethlehem coincided with its start. The name of this feast therefore points to the end of the cutting and the beginning of thanksgiving for the grain.",
+          "scriptureReferences": [
+            "Ruth 1:22",
+            "Exodus 34:22"
+          ]
+        },
+        {
+          "term": "אָסִיף (asif) — ingathering",
+          "explanation": "From the verb asaf, to gather, this noun names the bringing in of the late fruits and the closing of the year. The same verb appears in Deuteronomy where the farmer is told to rejoice when he has gathered in the produce of his threshing floor and his winepress. The feast is a thanksgiving at the full barn.",
+          "scriptureReferences": [
+            "Exodus 34:22",
+            "Deuteronomy 16:13"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 23:17",
+      "bibleText": "Three times in the year all thy males shall appear before the Lord GOD.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 34:23-24",
+        "Deuteronomy 16:16",
+        "1 Samuel 1:3-7",
+        "Psalm 122:1-4",
+        "John 7:10"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“Three times in the year all thy males shall appear before the Lord GOD.” The sentence repeats the number from verse 14 and gives the obligation a face. The men of Israel, the heads of households, are summoned to stand in the presence of the God who rules them. Women and children were welcome and often came, as the household of Elkanah did at Shiloh (1 Samuel 1:3-7), but the law fixes the duty on the man who would answer for his family.\n\nThe title is unusual. “The Lord GOD” renders a form in which the word for sovereign master is joined to the covenant name, the one who is both ruler and covenant-keeper. A man who appeared before him was coming to a king who had a name and a history with his people. That is why the feast is called an appearance. The pointing of the Hebrew reads “be seen,” yet the same consonants would also read “see,” and the passive form may have been chosen to soften the boldness of a man beholding God’s face. The longing behind it is plain in Psalm 42, where the psalmist asks when he may come and appear before him (Psalm 42:2).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "יֵרָאֶה (yera’eh) — shall appear, be seen",
+          "explanation": "The verb ra’ah is pointed here as passive, so the pilgrim is the one who is seen, though the same consonants would give the active sense of seeing. The wording seems to hold both ideas, since to stand in the sanctuary was to come under the Lord’s gaze and to look toward him. Psalm 42 plays on the same ambiguity, and Isaiah uses it against those who come to appear before the Lord and trample his courts without sincerity.",
+          "scriptureReferences": [
+            "Psalm 42:2",
+            "Isaiah 1:12"
+          ]
+        },
+        {
+          "term": "הָאָדֹן יְהוָה (ha’adon YHWH) — the Sovereign, the LORD",
+          "explanation": "Adon means master or lord, and with the definite article it names the one true sovereign. Joined to the covenant name YHWH, it is used of the God before whom the nations are summoned to stand. Isaiah employs the same combination when he announces the Lord’s judgment on Jerusalem.",
+          "scriptureReferences": [
+            "Isaiah 1:24",
+            "Exodus 34:23"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 23:18",
+      "bibleText": "Thou shalt not offer the blood of my sacrifice with leavened bread; neither shall the fat of my sacrifice remain until the morning.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 12:8-10",
+        "Exodus 34:25",
+        "Leviticus 2:11",
+        "1 Peter 1:18-19",
+        "Hebrews 10:10-14"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "These two verses close the feast calendar, and the first belongs to the Passover season. “Thou shalt not offer the blood of my sacrifice with leavened bread” is best read as a rule for the Passover lamb. Its blood was not to be shed while leaven still stood in the house, because the week of unleavened bread opened with that night (Exodus 12:15; 34:25). Leaven in the Old Testament pictures fermentation and decay, and it was kept off the altar (Leviticus 2:11). A sacrifice that stood for life given in place of another could not be joined to a sign of corruption.\n\nThe second half reads, “neither shall the fat of my sacrifice remain until the morning.” The parallel law calls this offering the sacrifice of the Passover feast, so the rule about morning goes with the lamb, of which nothing was to be left until daybreak (Exodus 12:10). If the word “fat” stands, it names the choicest part, which was burned on the altar the same day (Leviticus 3:16). Either way nothing was held over for later use. The Lord’s portion was to be given promptly and in full.\n\nPeter ties the price of redemption to the blood of a flawless lamb (1 Peter 1:18-19), and Hebrews says that one offering of Christ has no need of repeating (Hebrews 10:10-14).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "חָמֵץ (chametz) — leaven, leavened bread",
+          "explanation": "Chametz is dough that has risen through fermentation. In the law it stands for what has soured, and it was cleared from the houses before the Passover and kept from the altar. The New Testament takes up leaven as a figure for the spread of corruption, whether in doctrine or in behaviour, and sets against it the bread of sincerity.",
+          "scriptureReferences": [
+            "Exodus 12:15",
+            "Leviticus 2:11"
+          ]
+        },
+        {
+          "term": "חֵלֶב (chelev) — fat, the choicest part",
+          "explanation": "Chelev can mean the best portion of anything, as in the fat of the land. In the sacrificial system it names the fat of the animal that was reserved for the altar. Because it was the richest part, it represented what was due to God, and Leviticus says that all the fat belongs to him.",
+          "scriptureReferences": [
+            "Leviticus 3:16",
+            "Genesis 45:18"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 23:19",
+      "bibleText": "The first of the firstfruits of thy land thou shalt bring into the house of the LORD thy God. Thou shalt not seethe a kid in his mother's milk.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 34:26",
+        "Deuteronomy 14:21",
+        "Deuteronomy 26:1-11",
+        "Proverbs 3:9-10",
+        "1 Corinthians 15:20"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“The first of the firstfruits of thy land thou shalt bring into the house of the LORD thy God.” The wording stresses priority. The first and best of the crop is for God, which is the principle behind the offering of firstfruits in every season. The “house of the LORD” at this stage is the tabernacle that Israel was about to build, and the phrase looks ahead to settled worship in the land. Deuteronomy preserves the creed spoken when the basket was set before the altar, a confession of the God who rescued a wandering Aramean’s family and gave the land (Deuteronomy 26:1-11).\n\nThe offering recognised that the harvest came from God’s hand. A farmer who set aside the first portion before he took his own was saying that the land was a gift and that he himself was a steward. Proverbs links the practice to a promise, that barns will be filled when the Lord is honoured with the first of the increase (Proverbs 3:9-10).\n\nThe second sentence is short and surprising: “Thou shalt not seethe a kid in his mother’s milk.” It occurs three times in the law (Exodus 34:26; Deuteronomy 14:21), always in connection with the feasts or with food. The text gives no reason. Some have proposed that it opposed a Canaanite ritual, pointing to a damaged line in a text from Ugarit, but that line does not clearly speak of a kid cooked in its own mother’s milk, and the Bible gives no such reason. The clearest reading is as a rule of tenderness, since the milk that gives the young animal life should not be used in cooking its death. The law shows the same kind of compassion as the rule against taking a mother bird with her young (Deuteronomy 22:6-7).\n\nThe New Testament fulfils the firstfruits law in Christ. He is called the firstfruits of those who have fallen asleep (1 Corinthians 15:20), and believers, who have the first gift of the Spirit, wait for the redemption of the whole harvest (Romans 8:23). Giving the first and best to God points toward the God who gave his own Son.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "רֵאשִׁית (reshit) — first, beginning, best part",
+          "explanation": "Reshit means the first of something and, by extension, its choicest part. It opens Genesis as the word for the beginning, and Jeremiah uses it to describe Israel as the Lord’s firstfruits in the days of her devotion. In the offering law it declares that the first yield belongs to God before the farmer draws on it.",
+          "scriptureReferences": [
+            "Jeremiah 2:3",
+            "Genesis 1:1"
+          ]
+        },
+        {
+          "term": "תְבַשֵּׁל (tevashel) — you shall boil",
+          "explanation": "The verb bashal means to cook in liquid, to boil or stew. It is the same word that forbids eating the Passover lamb boiled in water, and it appears in the account of the manna being ground, boiled in pots and made into cakes. The prohibition concerns the particular practice of stewing a young animal in its mother’s milk.",
+          "scriptureReferences": [
+            "Exodus 12:9",
+            "Numbers 11:8"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 23:20",
+      "bibleText": "Behold, I send an Angel before thee, to keep thee in the way, and to bring thee into the place which I have prepared.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 14:19",
+        "Exodus 3:2-6",
+        "Isaiah 63:9",
+        "John 14:2-3",
+        "1 Corinthians 10:4"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The tone of the chapter changes at verse 20. The laws of justice, rest and worship give way to a promise: “Behold, I send an Angel before thee, to keep thee in the way, and to bring thee into the place which I have prepared.” Israel has been given the terms of the covenant, and now it learns who will take it across the wilderness. The word “Behold” asks the people to look up and take note of what God is doing on their behalf.\n\nThe Hebrew word malak means a messenger, and it can describe a human envoy or a heavenly being. In the earlier narrative, a divine figure called the Angel of God stood behind the camp as the cloud moved, guarding Israel from the pursuing Egyptians (Exodus 14:19). The Angel of the LORD also appeared in the bush, and he is spoken of there in words that treat him as God himself (Exodus 3:2-6). Here the same figure becomes Israel’s guide and guardian, “to keep thee in the way.” Israel has just received the written words of the covenant, and now it is given a living presence to listen to as well. Malachi later promises “the messenger of the covenant” (Malachi 3:1), and the Gospels apply the opening of that promise to the forerunner of Jesus, which confirms how the wilderness Angel was read.\n\nThe goal is as important as the journey. The Angel will bring the people “into the place which I have prepared.” God is not only a protector on the road. He has prepared a destination, and the whole journey is directed toward it. The language anticipates the promise of Jesus to his disciples that he goes to prepare a place and will come again to receive them (John 14:2-3).\n\nThe New Testament links the guiding presence in the wilderness with Christ. Paul says that Israel drank from a spiritual Rock that followed them, and that the Rock was Christ (1 Corinthians 10:4). Isaiah remembers that in all their affliction the Angel of his presence saved them (Isaiah 63:9). The one who led Israel to Canaan is the one who leads his people to a better country.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מַלְאָךְ (mal’akh) — messenger, angel",
+          "explanation": "Mal’akh is the common word for someone sent, whether a human messenger or a heavenly one. Its meaning depends on the context. When it is joined to the name of the Lord, as it was in the bush and again on the road to the land, the figure speaks with the authority of God and receives the worship due to him. The word, then, marks his office as one who is sent.",
+          "scriptureReferences": [
+            "Exodus 3:2",
+            "Judges 2:1"
+          ]
+        },
+        {
+          "term": "לִשְׁמָרְךָ (lishmorcha) — to keep you, to guard you",
+          "explanation": "The verb shamar, to guard, is the one used in the priestly blessing in which the Lord is asked to keep his people. It is also the verb of Psalm 121, where the Lord is called the keeper of Israel who neither slumbers nor sleeps. The Angel’s task is guardianship over a long road.",
+          "scriptureReferences": [
+            "Numbers 6:24",
+            "Psalm 121:7"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 23:21",
+      "bibleText": "Beware of him, and obey his voice, provoke him not; for he will not pardon your transgressions: for my name is in him.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 32:34",
+        "Exodus 34:6-7",
+        "John 17:11",
+        "Philippians 2:9-11",
+        "Mark 2:7-10"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The promise of a guide is followed by a warning that matches its weight. “Beware of him, and obey his voice, provoke him not; for he will not pardon your transgressions: for my name is in him.” The three commands are close together, and each gets sharper. The people are to take heed, to listen, and to avoid the kind of rebellion that tests his patience.\n\nThe reason is the most striking statement in the passage: “my name is in him.” In Hebrew thought a name expressed a person’s nature and authority. For God’s name to be in the Angel means that the Angel carries the full authority of God, and that to disobey him is to disobey God. This is how the Angel of the LORD is presented throughout the Old Testament, as someone who speaks as God and receives honour as God. He is distinct from the Father who sends him, yet he shares the divine name. Read with the whole Bible, the one speaking is the Father and the Angel who bears the name is the Son, equal with God and sent as his messenger.\n\nChristian readers have recognised in this Angel the one who later became flesh. Jesus prays that the Father will keep his disciples in the name given to him (John 17:11), and Paul writes that God has given him the name above every name, at which every knee will bow (Philippians 2:9-11). The wilderness generation experienced his presence in the cloud and rebelled against him, and Paul warns the Corinthians not to tempt Christ as some of them did (1 Corinthians 10:9).\n\nThe phrase “he will not pardon” needs care. The Hebrew says that he will not lift up, or carry away, rebellion. The sentence describes the response of a holy God to open and persistent revolt, which Israel soon displayed with the golden calf (Exodus 32:34). It does not set a limit on the mercy that God offers to those who turn to him, and the same Lord proclaims himself forgiving of iniquity and transgression (Exodus 34:6-7). In the days of his flesh, Jesus used the authority of the divine name to forgive sins, which provoked the charge that only God could do such a thing (Mark 2:7-10). The writer of Hebrews also warns that those who neglect so great a salvation will not escape (Hebrews 2:1-3).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "תַּמֵּר בּוֹ (tammer bo) — rebel against him, provoke him",
+          "explanation": "The consonants allow two readings. With one set of vowels the verb means to be bitter toward him, and with another it means to rebel against him; most translations choose the second. Either way the warning is against a hardened, resisting attitude. The same family of words describes Israel’s provoking of God in the wilderness and the grieving of his Holy Spirit. The instruction is a call to stay on the path of trust and avoid the habit of resistance.",
+          "scriptureReferences": [
+            "Psalm 78:40",
+            "Isaiah 63:10"
+          ]
+        },
+        {
+          "term": "לֹא יִשָּׂא לְפִשְׁעֲכֶם (lo yissa lefish’achem) — he will not lift up your rebellion",
+          "explanation": "The verb nasa means to lift or carry, and in the language of forgiveness it describes bearing away guilt. Pesha is deliberate revolt rather than accident. The line speaks of persistent rebellion that carries on in spite of every warning, and it should be read beside the later declaration that the Lord forgives iniquity and transgression.",
+          "scriptureReferences": [
+            "Exodus 34:7",
+            "Micah 7:18"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 23:22",
+      "bibleText": "But if thou shalt indeed obey his voice, and do all that I speak; then I will be an enemy unto thine enemies, and an adversary unto thine adversaries.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 20:2",
+        "Genesis 12:3",
+        "Numbers 24:9",
+        "Deuteronomy 28:1",
+        "Romans 8:31"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The warning of verse 21 is balanced by a promise: “if thou shalt indeed obey his voice, and do all that I speak; then I will be an enemy unto thine enemies, and an adversary unto thine adversaries.” The conditions are stated plainly, and the blessing is large. God commits himself to stand with his people against every opponent they meet on the way to the land. The promise is spoken in the first person, so the opposition Israel dreads is treated as already the Lord’s own quarrel, and listening to the Angel is the way to stand on his side of it.\n\nObedience here follows deliverance and does not purchase it. Israel has already been brought out of Egypt, and the covenant opened with the reminder of that rescue (Exodus 20:2). The words “do all that I speak” belong to a people who have been saved and are now learning how to live as the Lord’s own. The promise of a God who fights for them presupposes their standing as his redeemed.\n\nThe covenant promise to Abraham had already said that those who curse his seed would be cursed (Genesis 12:3), and the pagan prophet Balaam was forced to repeat it, saying that those who blessed Israel would be blessed (Numbers 24:9). The New Testament carries the thought to its end, asking who can be against us when God is for us (Romans 8:31). The one who sides with his people does so in the person of Christ, who has already defeated their deepest enemies, sin and death (1 Corinthians 15:55-57).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אִם־שָׁמוֹעַ תִּשְׁמַע (im shamoa tishma) — if you indeed hear",
+          "explanation": "This phrase joins the infinitive and the finite form of shama, to hear, which gives the verb extra force. In Hebrew, hearing includes obeying. The doubling is the language of a covenant in which attention and action belong together. Deuteronomy and Jeremiah use it for the people who truly listen to the Lord.",
+          "scriptureReferences": [
+            "Deuteronomy 28:1",
+            "Jeremiah 17:24"
+          ]
+        },
+        {
+          "term": "צֹרֵר (tsorer) — one who binds, an adversary",
+          "explanation": "The participle tsorer describes an opponent who presses on someone in hostility. It is used for the enemies who oppress a people in battle and for Haman, whom the book of Esther calls the adversary of the Jews. God’s promise is that he will stand as an adversary to Israel’s adversaries.",
+          "scriptureReferences": [
+            "Numbers 10:9",
+            "Esther 3:10"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 23:23",
+      "bibleText": "For mine Angel shall go before thee, and bring thee in unto the Amorites, and the Hittites, and the Perizzites, and the Canaanites, the Hivites, and the Jebusites: and I will cut them off.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 15:16",
+        "Genesis 15:18-21",
+        "Deuteronomy 7:1-2",
+        "Deuteronomy 9:4-5",
+        "Joshua 24:11"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“For mine Angel shall go before thee, and bring thee in unto the Amorites, and the Hittites, and the Perizzites, and the Canaanites, the Hivites, and the Jebusites: and I will cut them off.” The six peoples named here stand for the whole population of Canaan, and the same list recurs through the Old Testament in varied order. God’s Angel goes ahead, which means the conquest will not be a matter of Israel’s strength alone.\n\nThe language of cutting off needs to be read in light of the wider story. The peoples of Canaan were not removed without warning. God had told Abraham centuries earlier that his descendants would return after four generations, because the iniquity of the Amorites was not yet full (Genesis 15:16). The delay gave the Canaanites a long span of mercy. The cutting off fell on nations as organised powers and not on every person within them, and Rahab of Jericho, who turned to Israel’s God, was spared and lived among his people (Joshua 6:25). The chapter’s own verb for the process in the verses that follow is to drive out, which keeps the stress on removal from the land. The verdict that came was a judgment on entrenched wickedness, and Moses later made this plain to Israel, telling them that the land was not given because of their own righteousness but because of the wickedness of those nations (Deuteronomy 9:4-5).\n\nIsrael’s mission was therefore not conquest for its own sake, and the Lord’s judgment on Canaan was not a sign of favouritism. The same chapter that promises victory warns Israel that it too could be driven out if it copied the practices of the land. Deuteronomy 7 repeats the list of nations and sets the same reasons for removing them (Deuteronomy 7:1-2), and Joshua’s review of the history shows the Lord fulfilling the promise (Joshua 24:11).\n\nBeyond the immediate setting, the passage belongs to the great controversy between the kingdom of God and the powers that oppose it. The prophet Amos recalls that God destroyed the Amorite before Israel, a man as tall as the cedars and strong as the oaks (Amos 2:9). The conflict is real, but its outcome is in the hands of the Lord, and the final defeat of evil will not depend on any human army.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אֲכַחֲדֵם (akhachadem) — I will cut them off",
+          "explanation": "The verb kachad in this form means to efface or to make disappear. It is used of cutting off a house from the earth and of removing leaders in a nation’s collapse. In the conquest it describes the removal of the nations as a judgment from God and not as a project of Israel’s own initiative.",
+          "scriptureReferences": [
+            "1 Kings 13:34",
+            "Zechariah 11:8"
+          ]
+        },
+        {
+          "term": "אֱמֹרִי (Emori) — Amorite",
+          "explanation": "The Amorites were a widespread group in Canaan and the hill country, and the name is often used for the inhabitants of the land generally. Their iniquity is said to be incomplete when God speaks to Abraham, which shows that their destruction came after a period of patience. Amos later remembers their destruction as an act of God for Israel.",
+          "scriptureReferences": [
+            "Genesis 15:16",
+            "Amos 2:9"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 23:24",
+      "bibleText": "Thou shalt not bow down to their gods, nor serve them, nor do after their works: but thou shalt utterly overthrow them, and quite break down their images.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 20:4-5",
+        "Numbers 33:52",
+        "Deuteronomy 12:2-3",
+        "Judges 2:1-3",
+        "1 John 5:21"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The promise is followed at once by a command to keep from the religion of the land: “Thou shalt not bow down to their gods, nor serve them, nor do after their works: but thou shalt utterly overthrow them, and quite break down their images.” The three verbs run in descending order. Israel must not bow, must not serve, and must not imitate. Worship at the shrines of Canaan would begin with a gesture and could end with a way of life.\n\nThe commandment repeats the second of the Ten (Exodus 20:4-5), and it adds a duty that was easy to neglect, which is destruction. A pagan shrine left standing would remain a standing temptation. The “images” in the KJV are pillars, the upright stones set up at Canaanite places of worship, and the law commands that they be broken. The parallel instructions in Deuteronomy and Numbers say the same thing in more detail, ordering the destruction of altars, pillars and high places (Deuteronomy 12:2-3; Numbers 33:52).\n\nThe principle is not limited to the Canaanites. Paul tells the Corinthians that they cannot drink the cup of the Lord and the cup of demons, and John closes his first letter by telling his readers to keep themselves from idols (1 Corinthians 10:21; 1 John 5:21). The believer today is called to love the Lord with an undivided heart, and to remove whatever draws that heart away.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הָרֹס תְּהָרְסֵם (haros teharsem) — you shall utterly throw them down",
+          "explanation": "The verb haras means to tear down or demolish, and here it is doubled for force, so that the instruction is to destroy completely. Gideon used the same verb when he pulled down his father’s altar of Baal at night, and the prophets use it for the collapse of fortified walls. Half measures are not allowed.",
+          "scriptureReferences": [
+            "Judges 6:25",
+            "Ezekiel 26:4"
+          ]
+        },
+        {
+          "term": "מַצֵּבֹתֵיהֶם (matsevoteihem) — their standing pillars",
+          "explanation": "A matsevah is an upright stone set up as a memorial or as a sacred marker. Jacob raised one at Bethel as a mark of his encounter with God, but in the Canaanite setting such stones became objects of worship, and the law later forbade setting them up beside the altar of the Lord.",
+          "scriptureReferences": [
+            "Genesis 28:18",
+            "Deuteronomy 16:22"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 23:25",
+      "bibleText": "And ye shall serve the LORD your God, and he shall bless thy bread, and thy water; and I will take sickness away from the midst of thee.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 15:26",
+        "Deuteronomy 6:13",
+        "Deuteronomy 7:13-15",
+        "Psalm 103:2-3",
+        "Matthew 4:10"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Having warned against false service, the text turns to the true one. “And ye shall serve the LORD your God, and he shall bless thy bread, and thy water; and I will take sickness away from the midst of thee.” The verb for serve also means to work, and it is used of both worship and daily labour. The people are meant to live as servants of one God in the whole of their lives.\n\nThe blessing promised in return covers ordinary needs. Bread and water are what a person needs to live, and the promise that God will bless them means that his hand will be over the daily supply. Health is added to the gift. The Lord had already told Israel that he would put none of the diseases of Egypt upon them if they listened to his voice, since he was the Lord who healed them (Exodus 15:26). Deuteronomy later repeated the promise with the added note that all sickness would be removed (Deuteronomy 7:13-15).\n\nThese verses support the biblical view that health and holiness are linked. God’s laws about food, rest and cleanliness are not an arbitrary list but part of a way of life designed for human good, and the apostle’s greeting to Gaius prays that he may prosper and be in health as his soul prospers (3 John 1:2). Even so, the promise is a general principle of God’s covenant and does not guarantee that every faithful person will escape illness, as the book of Job and the experience of many believers make clear.\n\nThe passage recalls the words of Jesus in the wilderness: “Thou shalt worship the Lord thy God, and him only shalt thou serve” (Matthew 4:10). He kept faith where Israel failed, and he is the one who heals every disease of those who trust him (Psalm 103:2-3).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "עֲבַדְתֶּם (avadtem) — you shall serve",
+          "explanation": "The verb avad covers work, service and worship, and the noun avodah can describe either a day’s labour or the ritual service of the sanctuary. When Moses first approached Pharaoh he asked that the people be allowed to serve the Lord, and Joshua later put the same choice before the nation.",
+          "scriptureReferences": [
+            "Exodus 3:12",
+            "Joshua 24:15"
+          ]
+        },
+        {
+          "term": "וַהֲסִרֹתִי מַחֲלָה (vahasiroti machalah) — and I will remove sickness",
+          "explanation": "The verb sur means to turn aside or take away, and machalah is the ordinary noun for illness. The same expression occurs in Deuteronomy’s promise of blessing and in the psalmist’s thanks to the God who heals all diseases. The picture is of a physician who removes the cause of suffering from the camp.",
+          "scriptureReferences": [
+            "Deuteronomy 7:15",
+            "Psalm 103:3"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 23:26",
+      "bibleText": "There shall nothing cast their young, nor be barren, in thy land: the number of thy days I will fulfil.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 25:21",
+        "Deuteronomy 7:14",
+        "Psalm 91:16",
+        "Psalm 127:3",
+        "Isaiah 25:8"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“There shall nothing cast their young, nor be barren, in thy land: the number of thy days I will fulfil.” The promise concerns fertility and long life, the two forms of blessing that a farming people valued above others. Flocks and herds would not lose their young before birth, wives would bear children, and each person would live out his days.\n\nThe closing clause about the “number of thy days” points to a full and satisfying life. A person who died as an old man, full of years, was counted blessed (Genesis 25:8). The psalmist sets the same promise in the mouth of God, saying that with long life he will satisfy the one who loves him (Psalm 91:16). Children, too, are called a heritage from the Lord (Psalm 127:3).\n\nThese promises were given to Israel in the land under the old covenant, and they should be read in that setting. The New Testament does not take them as a guarantee of material ease for every believer. It teaches that faithful men and women may suffer and die before their time (Hebrews 11:35-38), and it points the hope of the Christian to the resurrection at Christ’s return. In the end the blessing of a full life is realised in the gift of eternal life to the redeemed, when death itself is swallowed up (Isaiah 25:8).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מְשַׁכֵּלָה (meshakkelah) — miscarrying, bereaved of young",
+          "explanation": "The root shakol means to lose offspring, and it names the loss of children or young animals. Jacob used the verb to say that Laban’s ewes had not lost their young in his care, and Hosea uses the participle when he speaks of a womb that miscarries. The promise removes this form of loss from the land.",
+          "scriptureReferences": [
+            "Genesis 31:38",
+            "Hosea 9:14"
+          ]
+        },
+        {
+          "term": "אֲמַלֵּא (amalle) — I will fill, I will fulfil",
+          "explanation": "The verb male means to be full or to fill up, and it is used for completing the span of a person’s life. Abraham died full of years, and Eliphaz speaks of a righteous man coming to his grave in full age. The idea is of a life brought to its natural completion.",
+          "scriptureReferences": [
+            "Genesis 25:8",
+            "Job 5:26"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 23:27",
+      "bibleText": "I will send my fear before thee, and will destroy all the people to whom thou shalt come, and I will make all thine enemies turn their backs unto thee.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 15:14-16",
+        "Deuteronomy 2:25",
+        "Joshua 2:9-11",
+        "Joshua 5:1",
+        "Colossians 2:15"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“I will send my fear before thee.” The first word of the promise gives the order of events: God’s fear goes first, and Israel’s army follows. The Hebrew term is closer to terror than to reverence, a dread that grips a population when a power greater than their own draws near. The Song of the Sea had already pictured the effect, with the peoples of Philistia, Edom, Moab and Canaan trembling as Israel passed (Exodus 15:14-16). The enemies are defeated in their minds before a spear is thrown.\n\nThe promise was kept in the next generation. When the spies entered Jericho, Rahab told them that terror of Israel had fallen on the land, because the people had heard how the Lord dried up the Red Sea and destroyed the kings of the Amorites (Joshua 2:9-11). Years later, the kings west of the Jordan lost heart when they heard how the waters had been dried up for Israel (Joshua 5:1). Reports of what God had done travelled faster than armies.\n\nThe New Testament reflects the same priority in a different battle. Paul tells believers that the weapons of their warfare are not worldly but mighty through God to the pulling down of strongholds (2 Corinthians 10:4). The victory over the powers of darkness was won at the cross, where Christ disarmed the rulers and authorities (Colossians 2:15). The church fights as those whose enemy has already been beaten.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אֵימָתִי (eimati) — my terror, my dread",
+          "explanation": "Eimah is the noun for a dread that paralyses the person who feels it. It is used of the terror that fell on Canaan’s inhabitants in the Song of the Sea and again in Rahab’s confession. In this verse it belongs to God, so it is his own terror that moves ahead of Israel’s ranks.",
+          "scriptureReferences": [
+            "Exodus 15:16",
+            "Joshua 2:9"
+          ]
+        },
+        {
+          "term": "וְהַמֹּתִי (vehammoti) — I will throw into confusion",
+          "explanation": "The verb hum means to stir up or throw into a panic, and the form used here has God as the one who causes it. The same verb describes the rout of the Amorite coalition at Gibeon, when the Lord discomfited them before Israel. The picture is of an army that loses its order and flees.",
+          "scriptureReferences": [
+            "Deuteronomy 7:23",
+            "Joshua 10:10"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 23:28",
+      "bibleText": "And I will send hornets before thee, which shall drive out the Hivite, the Canaanite, and the Hittite, from before thee.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 7:20",
+        "Joshua 24:12",
+        "Isaiah 7:18",
+        "Genesis 3:24",
+        "Exodus 6:1"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“I will send hornets before thee, which shall drive out the Hivite, the Canaanite, and the Hittite, from before thee.” The promise names three of the six nations listed earlier and gives the means of their removal. The Hebrew word tsir’ah is usually taken to mean the hornet, an insect whose sting can send a human crowd into flight. It is possible to read it literally, as swarms of insects that harassed the inhabitants, or figuratively, as a picture of the dread described in the previous verse or of invading armies that unsettled the land before Israel’s arrival. The text does not settle the matter, and either reading serves the same point.\n\nThe promise is repeated in Deuteronomy, where Moses says that God will send the hornet among the survivors until those who hide themselves are destroyed (Deuteronomy 7:20). Joshua’s farewell recalls the event as already past, saying that God sent the hornet before Israel and drove out the two kings of the Amorites, “but not with thy sword, nor with thy bow” (Joshua 24:12). The emphasis in each passage is on the Lord’s own action. The conquest of Canaan was a work he did for a people who could not have done it themselves.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הַצִּרְעָה (hatsir’ah) — the hornet",
+          "explanation": "The noun occurs only three times in the Hebrew Bible, here, in Deuteronomy 7:20 and in Joshua 24:12, and the ancient translations agree that it names a stinging insect such as a hornet or wasp. Whether the sting is literal or a picture of panic is left open. The sense in each place is that God’s weapon was out of proportion to the opposition, and that Israel’s own arms did not win the land.",
+          "scriptureReferences": [
+            "Deuteronomy 7:20",
+            "Joshua 24:12"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 23:29",
+      "bibleText": "I will not drive them out from before thee in one year; lest the land become desolate, and the beast of the field multiply against thee.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 7:22",
+        "Judges 2:21-23",
+        "Joshua 13:1",
+        "Matthew 13:31-32",
+        "Philippians 1:6"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "God’s plan for the conquest was gradual: “I will not drive them out from before thee in one year; lest the land become desolate, and the beast of the field multiply against thee.” A sudden removal of the whole population would have left towns empty, fields untended and wells and terraces going to ruin. Wild animals would have moved into the abandoned areas, and the small number of Israelites would have faced lions and bears where there had been farms.\n\nGod’s reason is practical. The land had to be occupied before it could be held, and the Lord shaped the pace of the conquest to the size of the people who were to receive it. The delay therefore protected Israel from a different danger than the enemy’s swords. It also served as a test, since the nations left in the land would show whether Israel kept faith (Judges 2:21-23). The danger of empty land was seen when the northern kingdom was emptied by exile and lions attacked the settlers who came in (2 Kings 17:24-25). Deuteronomy gives the same explanation, saying that the Lord will put out those nations little by little, since otherwise the beasts of the field would increase upon them (Deuteronomy 7:22).\n\nGradual growth is also a feature of how God builds his kingdom. Jesus compared it to a mustard seed that grows into a large plant (Matthew 13:31-32), and Paul told the Philippians that he who began a good work in them would carry it on to completion (Philippians 1:6). What looks slow to us is often the pace that protects what has been gained.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "שְׁמָמָה (shemamah) — desolation, a waste",
+          "explanation": "The noun describes land that has been emptied of its people and left to ruin. In Leviticus it names the condition of the land if Israel is scattered, and Isaiah uses it for a country laid waste by foreign armies. In this verse it is a danger to be avoided by slow and orderly settlement.",
+          "scriptureReferences": [
+            "Leviticus 26:33",
+            "Isaiah 1:7"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 23:30",
+      "bibleText": "By little and little I will drive them out from before thee, until thou be increased, and inherit the land.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 17:8",
+        "Numbers 34:2",
+        "Joshua 21:43-45",
+        "Judges 1:27-28",
+        "1 Peter 1:4-5"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“By little and little I will drive them out from before thee, until thou be increased, and inherit the land.” The sentence completes the thought of the previous verse and states the goal. The removal of the nations is tied to the growth of Israel. As the people multiplied, the territory they could hold would grow with them, and the two movements would proceed together until the land was fully theirs.\n\nThe word for “increased” is the verb used in the first blessing of Genesis, where God told the first humans to be fruitful (Genesis 1:28). The promise assumes that Israel will thrive. The land would be possessed by a people that had grown into its inheritance, and the phrase “inherit the land” keeps the focus on gift rather than conquest. The verb used for inheriting speaks of receiving a portion from a father, and the apportioning of the territory was later described in those terms (Numbers 34:2).\n\nThe history that follows shows how the promise was fulfilled and how it was delayed. Joshua closed his life with the statement that the Lord had given Israel all the land he had sworn to give to their fathers, and not one promise had failed (Joshua 21:43-45). Yet the book of Judges records tribes who did not drive out the Canaanites from the places they were given (Judges 1:27-28), and the delay was owing to Israel’s disobedience, not to a failure on God’s side. In the reign of Solomon the borders reached something close to their promised extent (1 Kings 4:21).\n\nThe promise of an inheritance gained in stages offers a pattern for the Christian life. Believers are already heirs, but they have not yet received the whole of what is promised, and Peter speaks of an inheritance that is reserved in heaven and kept by God’s power (1 Peter 1:4-5). The final possession belongs to the future, and the people of God are to wait for it with patience and trust.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "תִפְרֶה (tifreh) — you shall be fruitful, increase",
+          "explanation": "The verb parah means to bear fruit, and it is the word of the creation blessing on the first humans and again on the animals. Applied to Israel, it describes a nation growing enough in number to take and hold the whole land. The promise of fruitfulness is therefore bound to the promise of the land.",
+          "scriptureReferences": [
+            "Genesis 1:28",
+            "Genesis 17:6"
+          ]
+        },
+        {
+          "term": "וְנָחַלְתָּ (venachalta) — and you shall inherit",
+          "explanation": "The verb nachal means to receive as an inheritance or portion, and it is linked with the idea of a family estate passed down. It is used of the land allotted to the tribes, and Ezekiel employs it for the restored land in his vision. The wording presents Canaan as a family gift and treats Israel as the Lord’s children.",
+          "scriptureReferences": [
+            "Numbers 34:2",
+            "Ezekiel 47:14"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 23:31",
+      "bibleText": "And I will set thy bounds from the Red sea even unto the sea of the Philistines, and from the desert unto the river: for I will deliver the inhabitants of the land into your hand; and thou shalt drive them out before thee.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 15:18",
+        "Deuteronomy 1:7",
+        "Joshua 1:4",
+        "1 Kings 4:21",
+        "Romans 4:13"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“I will set thy bounds from the Red sea even unto the sea of the Philistines, and from the desert unto the river.” The verse sketches a territory far larger than Israel ever occupied for long. The southern boundary is the Red Sea, here meaning the Gulf of Aqaba at the head of the Sinai peninsula, and the western boundary is the Mediterranean, called the sea of the Philistines after the people on its coast. The eastern edge runs from the desert to “the river,” which in the Old Testament means the Euphrates.\n\nThe same borders appear in the covenant with Abraham, whose descendants were promised everything between the Nile frontier and the Euphrates (Genesis 15:18). Moses restated the extent of the promise before the second generation entered the land (Deuteronomy 1:7), and Joshua heard it again at the start of his campaign (Joshua 1:4). During the reign of Solomon, the writer of Kings notes that he ruled over all the kingdoms from the river to the land of the Philistines (1 Kings 4:21).\n\nThe New Testament enlarges the promise. Paul writes that Abraham was promised the world as his inheritance, through the righteousness of faith (Romans 4:13), and Jesus said that the meek would inherit the earth (Matthew 5:5). The writer to the Hebrews says that Abraham lived as a stranger in the promised land, looking for a city whose builder and maker is God (Hebrews 11:9-10). The boundaries of Canaan were real, and they were also a pledge of a larger inheritance.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "גְּבֻלְךָ (gevulcha) — your boundary",
+          "explanation": "Gevul means a boundary line, whether between fields, tribes or nations. The Law forbids moving a neighbour’s landmark, which shows that the borders of the promised land were fixed by God. The same word is used for tribal allotments in Joshua, where each family received a defined portion.",
+          "scriptureReferences": [
+            "Deuteronomy 19:14",
+            "Numbers 34:2"
+          ]
+        },
+        {
+          "term": "הַנָּהָר (hannahar) — the river",
+          "explanation": "When the Old Testament speaks of “the river” without a name, it normally means the Euphrates, the great river of the northeast. David reached it in his wars, and it formed the ideal limit of the promised land in the covenant with Abraham.",
+          "scriptureReferences": [
+            "Genesis 15:18",
+            "2 Samuel 8:3"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 23:32",
+      "bibleText": "Thou shalt make no covenant with them, nor with their gods.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 34:12",
+        "Deuteronomy 7:2-4",
+        "Joshua 9:14-15",
+        "Judges 2:2",
+        "2 Corinthians 6:14-16"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“Thou shalt make no covenant with them, nor with their gods.” The verse returns to the danger that has shadowed the whole passage. Israel is promised a land and a victory, and the people are told what could ruin both. Political treaties with the nations of Canaan would bring with them religious obligations, since ancient alliances were sealed in the names of the gods of each party. To make a treaty would have meant to acknowledge those gods.\n\nThe Hebrew expression for making a covenant is to cut one, from the ritual of cutting an animal to ratify an agreement. The Lord himself had cut a covenant with Abraham in that way (Genesis 15:18), and he had just sealed the covenant with Israel at Sinai with blood (Exodus 24:8). Israel was not to enter another agreement of the same kind with others. Its relationship to God is a matter of exclusive commitment, and a second loyalty would be a form of unfaithfulness.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "תִכְרֹת בְּרִית (tikhrot berit) — you shall cut a covenant",
+          "explanation": "To cut a covenant is the standard Hebrew idiom for making a binding agreement, and it recalls the sacrifice that sealed such pacts. The Lord cut a covenant with Abraham between the halves of the animals and again with Israel at Sinai, where Moses sprinkled the blood of the covenant. The same verb here forbids Israel to form such a bond with the nations.",
+          "scriptureReferences": [
+            "Genesis 15:18",
+            "Exodus 24:8"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 23:33",
+      "bibleText": "They shall not dwell in thy land, lest they make thee sin against me: for if thou serve their gods, it will surely be a snare unto thee.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 20:3",
+        "Deuteronomy 7:16",
+        "Judges 2:3",
+        "1 Kings 11:1-4",
+        "Psalm 106:34-37"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“They shall not dwell in thy land, lest they make thee sin against me: for if thou serve their gods, it will surely be a snare unto thee.” The final verse of the book of the covenant section states the danger in its simplest form. What looms here is the pull of Canaanite worship on a people who had just promised to obey the Lord. Idolatry is called a snare, an image taken from the trap of a hunter. It looks like an opportunity and closes on the one who reaches for it.\n\nThe ban fell on idolatrous settlement and not on people who turned to the Lord. Rahab came to trust Israel’s God and dwelt among his people, and the Gibeonites were set to serve at his altar (Joshua 6:25; 9:27). The stranger who joins the congregation is the stranger already protected in verse 9.\n\nThe prediction proved accurate. Deuteronomy repeats the warning almost word for word (Deuteronomy 7:16), and the angel at Bochim told the people the gods of the land would become a snare to them (Judges 2:3). Solomon’s wives turned his heart to other gods in his old age (1 Kings 11:1-4), and the psalmist looks back at the whole history with sorrow, saying that Israel mingled among the nations and served their idols, which became a snare to them (Psalm 106:34-37).\n\nThe chapter ends with a promise and a warning. God will give a land, an Angel and a victory, and he asks for undivided loyalty in return. The same appeal reaches the church, which is told to flee from idolatry and to follow the one who keeps his people to the end (1 Corinthians 10:14; Jude 1:24). The Angel who goes before Israel is the one who stands ready to present his people faultless before the presence of his glory.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מוֹקֵשׁ (moqesh) — a snare, a trap",
+          "explanation": "Moqesh is the word for a hunter’s trap, and it is used again and again for the idolatry of Canaan. Deuteronomy uses it for the gods of the nations, and the psalmist uses it when he reflects on what the Israelites’ worship of those gods eventually cost them. The picture is of something attractive that turns out to be a trap.",
+          "scriptureReferences": [
+            "Deuteronomy 7:16",
+            "Psalm 106:36"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    }
+  ],
+  "symbols": [],
+  "charts": [],
+  "images": [],
+  "crossReferences": [
+    "Leviticus 19:15-18",
+    "Deuteronomy 16:18-20",
+    "Leviticus 25:1-7",
+    "Leviticus 23:4-8",
+    "Isaiah 63:9",
+    "Joshua 24:11-13",
+    "Mark 2:27-28"
+  ],
+  "relatedConnections": [
+    {
+      "sourceText": "Exodus 23:12",
+      "relatedText": "Genesis 2:2-3",
+      "sources": []
+    },
+    {
+      "sourceText": "Exodus 23:20-21",
+      "relatedText": "Philippians 2:9-11",
+      "sources": []
+    },
+    {
+      "sourceText": "Exodus 23:9",
+      "relatedText": "Matthew 25:35",
+      "sources": []
+    }
+  ],
+  "teachingNotes": {
+    "openingQuestion": "What would it cost you to tell the truth when everyone around you has agreed on something else?",
+    "mainPoint": "The God who redeemed Israel asks his people to be honest, merciful and rested, to meet him at the appointed times, and to follow his Angel, whose name is God’s own, in undivided loyalty.",
+    "keyVerses": [
+      "Exodus 23:2",
+      "Exodus 23:9",
+      "Exodus 23:12",
+      "Exodus 23:21"
+    ],
+    "importantTerms": [
+      "false report",
+      "stranger",
+      "sabbath of the land",
+      "seventh day",
+      "feast of ingathering",
+      "my name is in him"
+    ],
+    "discussionQuestions": [
+      "Why does the law forbid favouring a poor man in court, and how does verse 6 keep that rule from becoming cruel?",
+      "What does the command to help an enemy’s animal reveal about the way God defines neighbour?",
+      "How are the weekly seventh day and the seventh year alike, and why are they different commandments?",
+      "What does it mean that the Angel carries God’s name, and where else do you see that figure in Scripture?",
+      "Why does God drive out the nations gradually, and what does that teach about waiting for his promises?"
+    ],
+    "commonMisunderstandings": [
+      "Verse 3 does not tell judges to ignore the poor. Verse 6 demands justice for them, and the two verses together require a verdict that rests on facts alone.",
+      "The seventh-year rest is not the same as the weekly Sabbath. The first belonged to farming in the land, while the seventh day was blessed at creation and stands in the Ten Commandments for everyone.",
+      "The command to drive out the nations does not teach hatred of any people. The Canaanites received centuries of patience, and those who turned to the Lord, like Rahab, were welcomed."
+    ],
+    "emphasis": "Stress that justice, mercy and worship are one subject in this chapter. The same God who forbids bribery also calls for rest, feasts and exclusive loyalty, and he goes ahead of his people in the person of the Angel who bears his name.",
+    "closingAppeal": "The Lord who asks for honest lips and a rested life has also sent a guide for the road. Listen to his voice, keep his day, and follow the one who is bringing his people to the place he has prepared."
+  },
+  "evangelisticNotes": {
+    "mainDoctrinalTheme": "God asks for truth, mercy and obedience from a redeemed people, gives a day of rest from creation, and leads them by an Angel who bears his name and points to Christ.",
+    "keyBibleTexts": [
+      "Exodus 23:12",
+      "Exodus 23:20-21",
+      "Mark 2:27-28",
+      "John 14:2-3"
+    ],
+    "flow": [
+      "God cares about how people treat one another, in courts, fields and homes, and he judges lies and bribes.",
+      "He gave a weekly seventh day at creation so that every worker, servant and animal could be refreshed.",
+      "The pilgrim feasts taught Israel to remember its deliverance and to give back the first of what God provided.",
+      "God sent an Angel who carried his own name to guard the people and bring them to a prepared place.",
+      "In Christ we meet the one who forgives, goes before us and prepares our home, and he asks for our trust."
+    ],
+    "simpleIllustrations": [
+      "A guide who knows the mountain pass walks ahead of the hikers and warns them of ice, so that they can reach the cabin by nightfall.",
+      "A judge who accepts a gift from one side has not simply gained a present, since he now sees the case through the giver’s eyes."
+    ],
+    "appealQuestion": "Will you follow the Angel whose name is God’s, and rest in the one who has prepared a place for you?",
+    "cautions": [
+      "Do not use the conquest verses to justify violence against any people today, since they belong to a particular judgment in a particular history.",
+      "Do not treat the annual feasts and the weekly Sabbath as one thing, or describe the Sabbath as a purely Jewish rule.",
+      "Do not promise that obedience always brings health and long life, since the blessings of verses 25 and 26 were covenant principles for Israel in the land."
+    ],
+    "sources": []
+  },
+  "reflectionQuestions": [
+    "Where am I tempted to go along with the crowd rather than tell the truth?",
+    "Whom do I treat as an enemy, and what would it look like to help that person carry a load?",
+    "How do I use the weekly Sabbath, and who around me could be refreshed if I protected it?",
+    "What are the first and best things I bring to God, and do I come before him empty-handed?",
+    "Which idols or loyalties have I allowed to live beside me, and how could they become a snare?"
+  ],
+  "sources": []
+}

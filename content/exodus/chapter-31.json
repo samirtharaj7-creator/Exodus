@@ -1,0 +1,1111 @@
+{
+  "chapterNumber": 31,
+  "title": "Craftsmen Called and the Sabbath Sign",
+  "summary": "God names Bezaleel and Aholiab to build the sanctuary, gives the Sabbath as a perpetual sign of creation and sanctification, and writes the tables with His finger.",
+  "historicalContext": "The scene is the summit of Sinai, near the end of Moses' forty days with the Lord. Israel has been a free nation for only a few months, and its people are skilled in brickmaking and field labour, not in goldsmithing or fine weaving. Yet they carry the wealth of Egypt, given at the exodus, and they will soon be asked to turn it into a portable sanctuary. Craftsmanship of this kind was valued in the ancient Near East, where temples were furnished by guilds of artisans whose work was often thought to be inspired by the gods. Here the inspiration is explicit and attributed to the Lord alone. The Sabbath was already known to the camp from the manna (16:22-30) and from the fourth commandment, and the stone tables mark the moment when the covenant document passes from God's voice to God's own writing. Below, the people are waiting, and their patience will not last.",
+  "literaryContext": "Chapter 31 closes the long block of instructions that began at 25:1, the seventh of the divine speeches introduced by the same formula. The first section completes the architectural plan by naming the human builders, and its list of furnishings in verses 7 to 11 gathers up everything described since chapter 25. The second section, on the Sabbath, was placed at the end of the plans and is repeated at the start of the construction in 35:1-3, so that the Sabbath frames the whole building project. The closing verse looks both backward and forward. It fulfils the promise of 24:12, returns to the topic of the testimony placed in the ark, and prepares the reader for chapter 32, where Moses will carry the finger-written tables down into the camp and meet the golden calf.",
+  "themes": [
+    "God calls and equips the workers He needs",
+    "Skill and art as gifts of the Spirit",
+    "Obedience to the divine pattern",
+    "The Sabbath as a perpetual sign of sanctification",
+    "The seventh day as a memorial of creation",
+    "The law written by God's own finger"
+  ],
+  "outline": [
+    {
+      "range": "31:1-6",
+      "title": "The Craftsmen Named and Filled",
+      "summary": "God calls Bezaleel of Judah and Aholiab of Dan by name, fills Bezaleel with wisdom and skill, and puts wisdom into every willing craftsman."
+    },
+    {
+      "range": "31:7-11",
+      "title": "What Is to Be Made",
+      "summary": "The full list of tent, ark, furniture, altars, laver, garments, anointing oil and incense is set out, all to be made as God has commanded."
+    },
+    {
+      "range": "31:12-17",
+      "title": "The Sabbath as a Perpetual Sign",
+      "summary": "The Lord restates the seventh-day Sabbath as a sign of sanctification and covenant, grounded in the six days of creation and the rest that followed."
+    },
+    {
+      "range": "31:18",
+      "title": "The Tables Written by God",
+      "summary": "At the end of the forty days, God gives Moses the two tables of testimony, written with His own finger on stone."
+    }
+  ],
+  "verses": [
+    {
+      "verse": "Exodus 31:1",
+      "bibleText": "And the LORD spake unto Moses, saying,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 25:1",
+        "Exodus 30:34",
+        "Exodus 35:30",
+        "Exodus 24:18"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "A new speech begins. Since 25:1 the Lord has spoken to Moses on the mountain in a series of units, each opened with the same formula, and this is the sixth of seven. The long run of blueprints for the ark, the table, the lampstand, the curtains, the altars and the priestly garments has covered every item down to the incense recipe. One question remains that no blueprint can answer: who is to build it?\n\nThe answer comes before Moses has any chance to ask. God does not hand the plans to a committee of volunteers and wish them luck. The same voice that dictated the design now names the people who will carry it out. Moses has been receiving instructions for forty days (24:18), and he is about to learn that the work will not rest on his own hands or his own talent, since he is a shepherd and a lawgiver, not a goldsmith.\n\nThe pattern is worth marking. In Scripture the Lord who gives a task also supplies the person and the ability for it. He called Moses from a bush (3:4), Aaron from the road (4:27), and now two craftsmen from the camp. Hearing that provision before leaving the mountain would have steadied Moses for the weeks ahead, and it gives every later reader the same assurance: what God commands, He also equips.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיְדַבֵּר יְהוָה אֶל־מֹשֶׁה (vayedabber YHWH el-Mosheh) — and the LORD spoke to Moses",
+          "explanation": "This opening formula marks a fresh section in the divine speech from Sinai. Seven such introductions divide chapters 25 to 31, and the seventh leads into the Sabbath, an arrangement that has often been read as an echo of the seven days of creation. Whether or not the pattern was designed for that purpose, the repeated formula reminds the reader that every measurement and every name in these chapters comes from God and not from Moses' invention.",
+          "scriptureReferences": [
+            "Exodus 25:1",
+            "Exodus 30:11",
+            "Exodus 31:12"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 31:2",
+      "bibleText": "See, I have called by name Bezaleel the son of Uri, the son of Hur, of the tribe of Judah:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 17:10",
+        "Exodus 33:12",
+        "Isaiah 43:1",
+        "1 Chronicles 2:20",
+        "Exodus 38:22"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“See, I have called by name Bezaleel.” The command “See” draws Moses to look at something new and important. To be called by name is rare language in the Old Testament. God used it of Cyrus (Isaiah 45:3-4) and of His servant Israel (Isaiah 43:1), and in Exodus it is used for no one else except Moses himself (33:12). Here it falls on an artisan, and the honour is unmistakable: the construction of God's dwelling is a personal commission, not an anonymous job.\n\nThe man's genealogy is given in three links. Bezaleel's name means “in the shadow of God,” a fitting name for one who would build the tent under which the glory of God would rest. His father Uri is otherwise unknown, but his grandfather Hur is not. Hur stood with Aaron to hold up the arms of Moses while Israel fought Amalek (17:10-12), and he was left alongside Aaron to judge the people when Moses went up the mountain (24:14). Bezaleel therefore came from a family already tested in faithful service, and a Judahite lineage is recorded as well in 1 Chronicles 2:19-20.\n\nThe tribe matters. Judah is the tribe of the promised ruler (Genesis 49:10), and from it came David and, in the line of promise, Christ. The first builder of the sanctuary came from the royal tribe, and the greater Builder of the true tabernacle would later come from the same tribe (Hebrews 3:3-4; 8:1-2). A skilled worker in gold and wood is thus counted worthy of a place in the sacred record beside prophets and priests.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "בְּצַלְאֵל (betsal'el) — in the shadow of God",
+          "explanation": "The name combines the word for shadow, which in the Psalms stands for God's sheltering care, with the divine name El. A man who bore this name would labour on a tent whose cloud of glory overshadowed the camp. The Old Testament uses the image of God's shadow for protection and nearness, and a tabernacle builder with that name fits the purpose of the whole structure.",
+          "scriptureReferences": [
+            "Psalm 91:1",
+            "Psalm 17:8",
+            "Exodus 40:35"
+          ]
+        },
+        {
+          "term": "קָרָאתִי בְשֵׁם (qarati veshem) — I have called by name",
+          "explanation": "The expression marks a personal summons and a purpose assigned. Elsewhere it describes God's choice of Moses and, in Isaiah, of Cyrus and Israel. The writer places Bezaleel in that company and shows that skilled manual work, when God appoints it, is as truly a calling as prophecy.",
+          "scriptureReferences": [
+            "Exodus 33:12",
+            "Isaiah 45:3",
+            "Isaiah 43:1"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 31:3",
+      "bibleText": "And I have filled him with the spirit of God, in wisdom, and in understanding, and in knowledge, and in all manner of workmanship,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 41:38",
+        "Proverbs 2:6",
+        "Proverbs 3:19",
+        "1 Corinthians 12:4",
+        "Exodus 28:3"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“I have filled him with the spirit of God.” The source of Bezaleel's ability is stated before the ability is described. The verb is the ordinary Hebrew word for filling, and the phrase “spirit of God” appears for a person in only a few places before this. Pharaoh used it of Joseph when he asked whether anyone could be found “in whom the Spirit of God is” (Genesis 41:38), and the same Spirit that moved on the waters of creation (Genesis 1:2) now equips a craftsman to build a dwelling for the Creator.\n\nThree terms follow, and they climb in a deliberate order. Wisdom (chokhmah) is the practical skill to do a thing well; Proverbs applies the word to every kind of expertise. Understanding (tevunah) is the ability to discern how parts fit and why. Knowledge (da'at) is the grasp of the facts and techniques involved. The same three terms describe how the Lord Himself founded the earth and the heavens (Proverbs 3:19-20), so Bezaleel's giftedness reflects the Maker's own way of working. Then comes “all manner of workmanship,” the Hebrew melakhah, the word for work that will soon appear in the Sabbath command, and the word used of God's own work in creation (Genesis 2:2).\n\nThe point deserves care. An old-covenant filling for a task is not identical to the indwelling that the New Testament promises to every believer, and it did not make Bezaleel a prophet. It did mean that artistic ability, technical learning and manual skill are gifts of God that He can use for holy ends. Paul would later say that the Spirit distributes different abilities to different people for the common good (1 Corinthians 12:4-7), and that principle already operates here.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "חָכְמָה (chokhmah) — wisdom",
+          "explanation": "In the Old Testament the word covers skill of every kind, from sewing priestly garments to governing a nation, and the context fixes its sense. In this chapter it means craft ability given by God. Because the same word is used of wise women who spun the goat hair for the tabernacle, the gift is not restricted to one gender, class or rank.",
+          "scriptureReferences": [
+            "Exodus 28:3",
+            "Exodus 35:25",
+            "Proverbs 8:30"
+          ]
+        },
+        {
+          "term": "מְלָאכָה (melakhah) — work, workmanship",
+          "explanation": "This term denotes purposeful labour or a finished product. It stands in Genesis 2 for the work God completed before resting on the seventh day, and in the fourth commandment for the labour forbidden on the Sabbath. Its appearance here, in a commission to build for God, ties the tabernacle to creation and to the seventh day that follows in verse 13.",
+          "scriptureReferences": [
+            "Genesis 2:2",
+            "Exodus 20:10",
+            "Exodus 35:2"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 31:4",
+      "bibleText": "To devise cunning works, to work in gold, and in silver, and in brass,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 25:3",
+        "Exodus 27:2",
+        "Exodus 38:8",
+        "Exodus 12:35"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The first task named is “to devise cunning works.” The word “cunning” in the King James Version simply means skilful, as it does in older English generally. The Hebrew speaks of devising designs or plans, so that Bezaleel is more than a labourer who copies a pattern. He is to think through how the instructions will become real objects, deciding how a golden lampstand will be hammered from a single piece or how an altar will be overlaid so that it survives years of travel.\n\nThree metals are listed: gold, silver and brass. Brass here is bronze, a copper alloy. The materials correspond to degrees of nearness to the presence of God. Gold covers the ark, the table, the lampstand and the incense altar inside the tent; silver forms the sockets and hooks of the court and the tabernacle structure (26:19; 27:10); bronze is used for the altar of burnt offering and the laver, where the people came into contact with the sanctuary (27:2; 30:18). The materials had been brought out of Egypt as freewill gifts from those who had been paid with plunder (12:35-36), and there is some fitness in the fact that Egypt's wealth now furnishes God's house.\n\nWorking in these metals also took technical knowledge. Gold had to be refined and beaten thin enough to cover wood without cracking, and bronze had to be cast in moulds for the bases and the great altar's fittings. Bezaleel's wisdom included knowing how heat, weight and thickness would behave over years of travel across rough ground, so that nothing would fail on the march.\n\nThere is no hint that skill in metal is a lower order of gift than skill in preaching or prayer. The Lord names the smith's trade as a Spirit-given ability and links it to His glory.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "לַחְשֹׁב מַחֲשָׁבֹת (lachshov machashavot) — to devise designs",
+          "explanation": "The verb and noun come from the same root, which means to think, plan or reckon. It describes the work of a designer who invents patterns. The term is applied to artisans who weave images into the tabernacle curtains and to the plans of a skilled craftsman, so Bezaleel is credited with creative insight and not only manual labour.",
+          "scriptureReferences": [
+            "Exodus 26:1",
+            "Exodus 35:32",
+            "2 Chronicles 2:14"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 31:5",
+      "bibleText": "And in cutting of stones, to set them, and in carving of timber, to work in all manner of workmanship.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 28:11",
+        "Exodus 25:5",
+        "Exodus 37:1",
+        "Mark 6:3"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The list of arts continues with “cutting of stones, to set them” and “carving of timber.” Stonecutting here refers to the gem work of the high priest's breastplate and shoulder pieces, where twelve stones were set in gold mounts and engraved with the names of the tribes (28:9-11, 17-21). A craftsman who could engrave a precious stone with a name and fit it into a gold setting was working at a level of precision that few possessed, and God's list shows that He knew exactly which skills the sanctuary would demand.\n\nWood is the other material of the sanctuary, mostly acacia, which was cut for the ark, the table, the altars, the frames and the bars. The tabernacle was a structure of dressed timber overlaid with metal and covered with curtains, so carpentry was no minor part of the work. The Son of God would later spend most of His earthly years in a carpenter's shop (Mark 6:3), and Paul would support his ministry by making tents (Acts 18:3). Honest craft work was never beneath the Lord's notice.\n\nThe precision required should not be underrated. An engraved stone had to carry a clear tribal name in a space smaller than a thumbnail, and the carved boards of the tabernacle had to join without gaps so that the frame stood true. A rough job would have shown at once. The Lord lingers over these skills because He wants His house made well, and He treats careful workmanship as part of honouring Him. Israel would have to learn that holiness is not served by haste or by whatever happens to be nearby.\n\nThe closing phrase, “all manner of workmanship,” repeats verse 3 and works as a frame around the list. Gold, silver, bronze, stone and wood are examples, and what is promised is competence for whatever the finished design requires. Nothing in the building depended on luck or on whatever skill the people happened to have after Egypt's brick pits.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "חֲרֹשֶׁת (charoshet) — cutting, carving",
+          "explanation": "The noun names the work of a craftsman who cuts or engraves, whether in stone or in wood. In this verse it governs both jewel-setting and carpentry. The related word for an artisan appears in lists of those who built Solomon's temple, showing that the tradition of skilled work begun at Sinai continued into the later sanctuary.",
+          "scriptureReferences": [
+            "Exodus 35:33",
+            "1 Chronicles 22:15",
+            "Exodus 28:11"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 31:6",
+      "bibleText": "And I, behold, I have given with him Aholiab, the son of Ahisamach, of the tribe of Dan: and in the hearts of all that are wise hearted I have put wisdom, that they may make all that I have commanded thee;",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 35:34",
+        "Exodus 36:1",
+        "Exodus 38:23",
+        "2 Chronicles 2:14",
+        "Exodus 25:9"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“And I, behold, I have given with him Aholiab.” The emphatic “I” echoes verse 2 and shows that the second appointment is as much God's act as the first. Aholiab, whose name means “tent of the father” or “my father is a tent,” belongs to the tribe of Dan, and the pairing is striking. Bezaleel came from Judah, one of the leading tribes, while Dan was a son of Jacob by Bilhah, the maidservant, and later stood among the smaller tribes. The Lord joined the two so that the sanctuary would be the work of the whole nation, and not of one favoured family. Centuries afterward, Hiram, whose mother was from Dan, would be the master worker for Solomon's temple (2 Chronicles 2:13-14).\n\nThe tent was to be made by cooperation and teaching. Aholiab is given as helper, and a later chapter shows both men able to teach others (35:34). God also says that in the hearts of all that are “wise hearted” He has put wisdom. The phrase assumes that the people who responded to the call already had something to offer, and that the Lord increased it. Later the narrative shows skilled women spinning and men and women alike bringing what they had (35:25-26).\n\nThe verse ends with a purpose clause: “that they may make all that I have commanded thee.” The wisdom is not given for self-expression or reputation. Its entire point is obedience to what God has commanded, and the closing words of the next verses will repeat that standard. Gifts that are surrendered to a revealed pattern become tools of worship. Gifts used to supplant the pattern, as Israel's later calf shows, become the tools of idolatry.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אָהֳלִיאָב (oholiav) — tent of the father",
+          "explanation": "The name joins the word for tent to the word for father, and it is usually taken to mean that God, the Father, is a tent or covering for His servant. A man named for a tent was assigned to build the Lord's tent. The same Hebrew word for tent appears in the phrase tent of meeting, which in the King James Version is translated tabernacle of the congregation.",
+          "scriptureReferences": [
+            "Exodus 35:34",
+            "Exodus 38:23",
+            "Exodus 40:34"
+          ]
+        },
+        {
+          "term": "חַכְמֵי־לֵב (chakhme-lev) — wise of heart",
+          "explanation": "The heart in Hebrew thought is the centre of thinking, will and skill, and so a heart that is wise is both capable and willing. The phrase describes ordinary workers whom God endowed or enlarged for the sanctuary, and it is used of those who made the priestly garments as well as of the artisans who built the structure.",
+          "scriptureReferences": [
+            "Exodus 28:3",
+            "Exodus 35:10",
+            "Exodus 36:2"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 31:7",
+      "bibleText": "The tabernacle of the congregation, and the ark of the testimony, and the mercy seat that is thereupon, and all the furniture of the tabernacle,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 25:22",
+        "Exodus 26:1",
+        "Exodus 37:6",
+        "Leviticus 16:14",
+        "Hebrews 9:4"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The commission now turns from the workers to the work, and the list begins at the centre. “The tabernacle of the congregation” is the tent of meeting, the structure that gives the whole project its name and purpose. Beside it stands “the ark of the testimony,” the chest that would hold the two tables of stone, and “the mercy seat that is thereupon,” the golden cover where the Lord promised to meet Moses (25:22). The list does not follow the order of the earlier instructions, which began with the ark and moved outward. Here the tent comes first, since a dwelling must exist before its furniture can be placed in it, and the ark and its lid are named next as the heart of the whole.\n\nThe ark is called the ark of the testimony because the testimony, the Ten Commandments, would lie inside it (25:16, 21). The mercy seat covered those tables, so that the law of God and the atoning provision of God were set together in one place. When the blood was sprinkled on the cover on the day of atonement, the demands of the law beneath it were met by a sacrifice (Leviticus 16:14-15). This is the Old Testament pattern in miniature: the law stays, and mercy rests upon it.\n\nBy beginning with these pieces, God also reminds Moses that the sanctuary exists for a purpose beyond the beauty of its craftsmanship. It is the place where a holy God dwells among sinners and speaks with them.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "כַּפֹּרֶת (kapporet) — mercy seat, covering",
+          "explanation": "The word comes from the root for atonement and covering, and it names the solid gold lid of the ark. The Greek Old Testament renders it with a term that Hebrews also uses for the place of propitiation. In Exodus it is both a physical object and a theological statement: the place where the Lord met His people was a place of atonement, set over the law they had broken.",
+          "scriptureReferences": [
+            "Exodus 25:17",
+            "Leviticus 16:2",
+            "Hebrews 9:5"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 31:8",
+      "bibleText": "And the table and his furniture, and the pure candlestick with all his furniture, and the altar of incense,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 25:30",
+        "Exodus 25:31",
+        "Exodus 30:1",
+        "John 8:12",
+        "Revelation 8:3"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The inventory moves to the Holy Place, the first apartment of the tent. “The table and his furniture” refers to the table of the bread of the Presence, with its dishes, bowls and flagons (25:23-30). “The pure candlestick with all his furniture” is the golden lampstand, hammered from a single talent of pure gold, with its seven lamps and its snuffers (25:31-40). “The altar of incense” stood before the veil that hid the ark, where fragrant smoke rose before the Lord each morning and evening (30:1-8).\n\nThese three pieces describe the daily life of the Holy Place: bread for fellowship, light for guidance and incense for prayer. The priest who entered saw them every day. The bread was the Lord's provision, set out in His presence as a sign of covenant; the lamps burned continually before Him; the incense went up as the people's petitions through a mediator. The New Testament picks up these images when it speaks of Christ as the bread of life (John 6:35), the light of the world (John 8:12) and the one whose intercession ascends as incense with the prayers of the saints (Revelation 8:3-4).\n\nThese pieces were also made to be moved, with rings and poles for carrying, so each was designed to bear the stresses of the march. Craft and journey were considered together.\n\nThe adjective “pure” is repeated for the lampstand because the gold had to be unmixed. God allowed no cheaper alloy in the light that burned in His house, and the craftsman's task was to carry out that standard without compromise.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מְנֹרָה (menorah) — lampstand",
+          "explanation": "The Hebrew word names a stand for lamps and in this chapter refers to the seven-branched golden lampstand of the Holy Place. It was beaten from one piece of gold with cups shaped like almond blossoms, and its light was never to go out. The prophet Zechariah later saw a vision of a golden lampstand fed by olive oil, which he explained as the work of God's Spirit.",
+          "scriptureReferences": [
+            "Exodus 25:31",
+            "Zechariah 4:2",
+            "Zechariah 4:6"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 31:9",
+      "bibleText": "And the altar of burnt offering with all his furniture, and the laver and his foot,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 27:1",
+        "Exodus 30:18",
+        "Exodus 38:1",
+        "Hebrews 10:22"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“The altar of burnt offering with all his furniture, and the laver and his foot” brings the list out to the court. Here stood the places where the sinner met the sanctuary. The great altar of acacia wood overlaid with bronze was the first thing a worshipper reached on entering, and it was the place of daily sacrifice (27:1-8; 29:38-42). Its utensils, the pans, shovels, basins, forks and firepans, are included under “all his furniture.”\n\nThe laver, a bronze basin with its base, stood between the altar and the tent. Priests washed their hands and feet there before serving, on pain of death (30:17-21). The sequence of the court shows the order of approach: first sacrifice, then cleansing, then entry. A person could not reach the holy places by washing alone, and could not remain in them without being clean. The Lord set both requirements in place, and the New Testament sees them fulfilled in the blood of Christ and the washing of regeneration (Titus 3:5; Hebrews 10:19-22).\n\nThe laver's foot is mentioned in the Hebrew as a detail of design, a base that held the basin. Nothing in the sanctuary was left to chance, even a stand for water.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "כִּיּוֹר (kiyyor) — basin, laver",
+          "explanation": "The word names a large vessel, in the tabernacle a bronze basin used by the priests for washing hands and feet. Elsewhere the same word is used for a firepot, and in Solomon's temple ten such basins stood beside the great sea. In Exodus the laver is placed between the altar and the tent, marking the cleansing needed before service.",
+          "scriptureReferences": [
+            "Exodus 30:18",
+            "Exodus 38:8",
+            "1 Kings 7:38"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 31:10",
+      "bibleText": "And the cloths of service, and the holy garments for Aaron the priest, and the garments of his sons, to minister in the priest's office,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 28:2",
+        "Exodus 39:1",
+        "Hebrews 7:26",
+        "Isaiah 61:10"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“The cloths of service” are named next, followed by “the holy garments for Aaron the priest” and the garments of his sons. The first expression is difficult. It probably refers to finely woven or plaited garments, perhaps those used for covering the sacred furniture when the camp moved (compare Numbers 4:6-13), or to the woven vestments of the priests in general. The priestly garments themselves are described at length in chapter 28: the ephod, the breastplate, the robe with its bells and pomegranates, the tunic, the turban and the golden plate engraved “Holiness to the LORD.”\n\nThe clothing mattered because the priests stood before God on behalf of the people. Their garments were “for glory and for beauty” (28:2), and they displayed the names of the tribes on the shoulders and over the heart. Aaron could carry Israel into the Holy Place only by wearing the signs of that representation. For a Christian reader the picture points to Christ, who ministers as a high priest without the need for sin offerings of His own (Hebrews 7:26-27) and who clothes His people with a righteousness that is not their own (Isaiah 61:10).\n\nThe closing phrase, “to minister in the priest's office,” states the purpose of the garments in a few words. They were tools for service in the sanctuary, not ornaments, and they were made by hands God had filled with wisdom.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "בִּגְדֵי הַשְּׂרָד (bigdei hasserad) — cloths of service, woven garments",
+          "explanation": "The second word occurs only in connection with the tabernacle and is of uncertain meaning. The Greek translation understood it as garments of ministry, and many modern versions render it as finely worked or woven garments. The sense is of special cloths used in the sanctuary service, distinct from the holy vestments named next.",
+          "scriptureReferences": [
+            "Exodus 35:19",
+            "Exodus 39:1",
+            "Numbers 4:6"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 31:11",
+      "bibleText": "And the anointing oil, and sweet incense for the holy place: according to all that I have commanded thee shall they do.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 30:23",
+        "Exodus 30:34",
+        "Exodus 39:43",
+        "Exodus 25:40",
+        "Hebrews 8:5"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The inventory ends with “the anointing oil, and sweet incense for the holy place.” Both were compounded to a divine recipe (30:22-38). The oil was a blend of myrrh, cinnamon, cane and cassia in olive oil, and it consecrated the tent, its furniture and the priests (30:26-30). The incense combined spices with frankincense and salt, to be burned only on the golden altar. Neither might be copied for private use, which shows that holiness belongs to God's provision and cannot be reproduced at will.\n\nThen comes the standard for the whole commission: “according to all that I have commanded thee shall they do.” That sentence closes the list and becomes the refrain of the building account, where the writer reports again and again that the work was done as the Lord commanded (Exodus 39:32; 39:42-43; 40:16). The earthly tent was made after a pattern shown on the mountain (25:9, 40), and nothing was to depart from it. Hebrews recalls this when it speaks of earthly priests who serve a copy and shadow of heavenly things (Hebrews 8:5).\n\nThe whole section, from the Spirit-filled worker to the final spice, teaches that worship is not a matter of improvisation. The people could bring their gifts and their skills, but the plan itself came from heaven. That is the setting in which the Sabbath command arrives next.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "שֶׁמֶן הַמִּשְׁחָה (shemen hammishchah) — anointing oil",
+          "explanation": "The phrase names the sacred oil by which persons and objects were set apart for the Lord. The verb behind it gives the title Messiah, the anointed one, and Christos in Greek. Priests and later kings were anointed in this way, and the oil's use for the tent shows that holiness was conferred by God's act rather than by human craft.",
+          "scriptureReferences": [
+            "Exodus 30:25",
+            "Leviticus 8:10",
+            "1 Samuel 16:13"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 31:12",
+      "bibleText": "And the LORD spake unto Moses, saying,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 35:1",
+        "Exodus 25:1",
+        "Leviticus 19:30",
+        "Genesis 2:2"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The seventh speech opens with the same formula as the others, and it brings the instructions of chapters 25 to 31 to their close. After the tent, the vessels, the priesthood and the craftsmen, God turns to a day. The placement is intentional. A building programme of this size could easily have swallowed every hour of the camp, and the Lord stops it with a reminder before the first board is cut.\n\nThe parallel notice in chapter 35 does the same thing from the other side. There Moses gathers the congregation and repeats the Sabbath command before the work begins (35:1-3), so that the Sabbath stands both as a conclusion to the instructions and as an introduction to the construction. Sacred work for the sanctuary is not a licence to disregard the sacred day. Even the building of God's own house must pause on the seventh day.\n\nThe seven speeches may also echo the seven days of creation, with the last concerned with rest. That connection cannot be pressed beyond what the text says, but verse 17 will make the link to creation explicit, and the reader is already prepared for it.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיֹּאמֶר יְהוָה (vayyomer YHWH) — and the LORD said",
+          "explanation": "The phrase introduces each of the seven speeches in this section and marks a change of subject. Here it signals that what follows is a new instruction, set apart from the building plans before it. The same opening is used in the other six divisions, so that the Sabbath is presented as the climax of the sequence.",
+          "scriptureReferences": [
+            "Exodus 30:11",
+            "Exodus 30:22",
+            "Exodus 31:1"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 31:13",
+      "bibleText": "Speak thou also unto the children of Israel, saying, Verily my sabbaths ye shall keep: for it is a sign between me and you throughout your generations; that ye may know that I am the LORD that doth sanctify you.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Ezekiel 20:12",
+        "Genesis 2:3",
+        "Leviticus 20:8",
+        "Mark 2:27",
+        "Hebrews 4:9"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“Verily my sabbaths ye shall keep.” The word order in Hebrew places “my sabbaths” first and gives it emphasis. These are not days the nation invented or borrowed, and they are not a human arrangement. The seventh day belongs to the Lord, and He calls it His own. Israel did not choose it at Sinai; they had already learned it in the wilderness through the manna (16:22-30), and it had been written at the centre of the Ten Commandments (20:8-11). Here the Lord adds what the day means.\n\nIt is “a sign between me and you throughout your generations.” A sign in Scripture is a visible mark of a relationship: the rainbow for the covenant with Noah (Genesis 9:12-13), circumcision for the covenant with Abraham (Genesis 17:11). The Sabbath is the sign of the covenant made at Sinai, and it is given to be seen week by week as a reminder that Israel belongs to this God. Ezekiel returns to the words in his own time, where the Lord says that He gave His sabbaths “to be a sign between me and them, that they might know that I am the LORD that sanctify them” (Ezekiel 20:12). Because every seventh day returns without change, the sign is perpetual and cannot be mistaken.\n\nThe sign has a purpose: “that ye may know that I am the LORD that doth sanctify you.” To sanctify is to set apart and make holy, and it is God's work, not Israel's. The Sabbath does not earn holiness. It confesses that holiness is received from the Lord who rested, blessed and hallowed the day at creation (Genesis 2:3), and who redeemed the people before He gave the law (20:2). A rest that humans did nothing to produce is the clearest picture of a salvation they did nothing to produce.\n\nObedience here is therefore a response to grace. Those who keep the seventh day are acknowledging both the Creator and the Sanctifier. Jesus, who is Lord of the Sabbath (Mark 2:28), taught that the day was made for people (Mark 2:27), and the sign still points to the Sanctifier whose work is complete in Christ (Hebrews 4:9-10).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אוֹת ('ot) — sign",
+          "explanation": "The word names a mark that points beyond itself. It describes the rainbow, circumcision, the miracles of the exodus and the blood on the doorposts. By calling the Sabbath a sign, the text declares that the day tells something about the relationship between God and His people and that its meaning is not exhausted by rest alone. It signals loyalty to the Creator who sanctifies.",
+          "scriptureReferences": [
+            "Genesis 9:13",
+            "Genesis 17:11",
+            "Exodus 12:13"
+          ]
+        },
+        {
+          "term": "מְקַדִּשְׁכֶם (meqaddishkhem) — who sanctifies you",
+          "explanation": "The participle describes a continuing action of God. The root qadash means to set apart as holy, and the Lord is its subject throughout the Law. The same title is joined to the Sabbath in Ezekiel and to the priests and people in Leviticus. Holiness is the Lord's gift, and the Sabbath is its weekly witness.",
+          "scriptureReferences": [
+            "Leviticus 20:8",
+            "Leviticus 22:32",
+            "Ezekiel 20:12"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 31:14",
+      "bibleText": "Ye shall keep the sabbath therefore; for it is holy unto you: every one that defileth it shall surely be put to death: for whosoever doeth any work therein, that soul shall be cut off from among his people.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 15:32",
+        "Leviticus 23:3",
+        "Isaiah 58:13",
+        "Luke 13:15",
+        "Matthew 12:12"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“Ye shall keep the sabbath therefore; for it is holy unto you.” The verb “keep” is the Hebrew shamar, to guard or watch over, the same verb used of the keeping of a garden and of a covenant. The day is holy, and because it is holy the people are asked to guard it. They do not make it holy by keeping it; God made it holy at creation, and Israel is invited to protect what He has set apart.\n\nThe penalty then follows with great severity: death for whoever profanes it, and being cut off for whoever does any work in it. These were national laws for a people living under God as their direct king, and the severity must be read with that in mind. Rejecting the Sabbath meant rejecting the sign of the covenant and with it the God who made the covenant, so that it was a form of treason against the theocracy. A man was executed in the wilderness for gathering sticks on the day (Numbers 15:32-36), and the case shows that the law was meant to be taken seriously and not as a custom open to negotiation.\n\nProfaning the day is not the same as doing something helpful on it. Later, Jesus healed on the Sabbath and defended His disciples, and He taught that it is lawful to do good on that day (Matthew 12:1-13; Luke 13:10-17). He did not set the Sabbath aside. He stripped away the burdens that traditions had added and restored the day to its purpose as a gift of rest, mercy and worship. The commandment is not an obstacle to kindness; both come from the same Lord.\n\nThe Christian reader will not apply Israel's civil penalties, since they belonged to the national covenant and to a theocratic court. The sacredness of the day they protected has not changed, and the seriousness with which God treats His sign should still be felt.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מְחַלְלֶיהָ (mechalleha) — those who profane it",
+          "explanation": "The verb means to make common, to treat as ordinary what God has set apart. It is the opposite of making holy. The Sabbath is profaned when its sacred hours are handed over to ordinary labour and gain. The same verb is used elsewhere of defiling the name of the Lord and the sanctuary, which shows how closely the Sabbath is tied to God's holiness.",
+          "scriptureReferences": [
+            "Ezekiel 20:13",
+            "Isaiah 56:2",
+            "Nehemiah 13:17"
+          ]
+        },
+        {
+          "term": "נִכְרְתָה (nikhretah) — shall be cut off",
+          "explanation": "The verb is used for severance from the covenant people, and it could mean exclusion, early death or the loss of a line of descendants. It is applied to those who despised circumcision and to other grave offences. Since only God can fully carry out such a sentence, it stands beside the death penalty as a divine judgment on the offender.",
+          "scriptureReferences": [
+            "Genesis 17:14",
+            "Leviticus 20:3",
+            "Exodus 12:15"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 31:15",
+      "bibleText": "Six days may work be done; but in the seventh is the sabbath of rest, holy to the LORD: whosoever doeth any work in the sabbath day, he shall surely be put to death.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 20:10",
+        "Exodus 16:26",
+        "Leviticus 23:3",
+        "Isaiah 58:13",
+        "Genesis 2:1"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“Six days may work be done; but in the seventh is the sabbath of rest.” The pattern of the week is laid down in a sentence: six days for labour, one for rest. The six days are not a concession. Work belongs to the created order and to human dignity (Genesis 2:15), and the verse speaks well of it. The command to rest on the seventh does not despise labour. It sets a limit on it, so that no one is owned by their work and no work becomes an idol.\n\nThe key phrase is “sabbath of rest,” in Hebrew shabbat shabbaton. The doubling is a way of expressing the highest degree, as in “holy of holies,” and it describes a day of complete rest. That includes slaves, animals and guests, as the fourth commandment spells out (20:10), and it means rest from the working week's ordinary concerns. The day is “holy to the LORD,” which tells the reader whose day it is and why it cannot be treated as free time to use as one pleases (Isaiah 58:13).\n\nThe penalty is repeated from verse 14 for emphasis. A law that is restated within two verses is clearly central to the covenant. The seriousness of the repetition shows that the Sabbath was the mark that distinguished the people of God from the nations around them, who had no such day.\n\nThe weekly cycle is also a creation ordinance, not a Jewish invention. Nothing in nature divides time into sevens; the week comes only from the creation account (Genesis 2:1-3), and that is why the Sabbath keeps the memory of the Creator alive. Mark 2:27 states the purpose of the day plainly: it was made for humanity, who need rest and a reminder of the One who gives it.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "שַׁבַּת שַׁבָּתוֹן (shabbat shabbaton) — a sabbath of solemn rest",
+          "explanation": "The doubled form intensifies the idea of rest. It is used for the weekly Sabbath and for the Day of Atonement, and in both cases it indicates a complete cessation of ordinary work. The expression combines the noun for the day with a related noun for observance, giving the sense of a day of full and sacred rest.",
+          "scriptureReferences": [
+            "Exodus 35:2",
+            "Leviticus 16:31",
+            "Leviticus 23:3"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 31:16",
+      "bibleText": "Wherefore the children of Israel shall keep the sabbath, to observe the sabbath throughout their generations, for a perpetual covenant.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 9:16",
+        "Isaiah 56:6",
+        "Isaiah 66:23",
+        "Luke 4:16",
+        "Hebrews 8:10"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“Wherefore the children of Israel shall keep the sabbath, to observe the sabbath throughout their generations, for a perpetual covenant.” The verse gathers up the two earlier statements and joins them to the language of covenant. The Hebrew literally says that they are “to make the sabbath,” to do it as a practice that shapes the week, and the line runs “throughout their generations” so that no future age of Israel is excused. The word “perpetual” translates olam, which means lasting or enduring, and it is the same word used for the covenants with Noah and Abraham (Genesis 9:16; 17:7). The Sabbath is the sign of a covenant that was never meant to expire.\n\nThe reasoning should be read in sequence. The Sabbath was made at creation (Genesis 2:2-3), before Israel existed and before any nation had a law. It was set in the heart of the Decalogue (20:8-11), which God Himself wrote. It was called a perpetual covenant at Sinai, and later the prophets promised foreigners who kept it a place in the house of prayer (Isaiah 56:6-7) and described its keeping in the new earth (Isaiah 66:22-23). Jesus attended the synagogue on the Sabbath “as his custom was” (Luke 4:16), and the women who loved Him rested on the day after His death “according to the commandment” (Luke 23:56). Nothing in Scripture moves the commandment to the first day of the week; Hebrews 4:9 speaks of a Sabbath-keeping that still remains for the people of God.\n\nTo keep the day as a covenant is to treat it as a relationship and not a rule alone. The same God who redeemed Israel from slavery asks for a day in which the redeemed remember it. In Christ the covenant is renewed with a better promise (Hebrews 8:6-10), and the law that it writes on the heart is the same law of God that the Sabbath belongs to.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "בְּרִית עוֹלָם (berit olam) — perpetual covenant",
+          "explanation": "The phrase describes a covenant that endures without end. It is applied to the promise to Noah, the promise to Abraham, the bread of the Presence and the priesthood of Phinehas. By attaching it to the Sabbath, the text gives the day the same permanence as the other covenant signs and marks it as a lasting sign for the people of God.",
+          "scriptureReferences": [
+            "Genesis 17:7",
+            "Leviticus 24:8",
+            "Numbers 25:13"
+          ]
+        },
+        {
+          "term": "לַעֲשׂוֹת (la'asot) — to make, to observe",
+          "explanation": "The verb literally means to do or to make, and here it is used with the Sabbath as its object. The sense is that Israel is to practise the day as a regular and deliberate act, building it into the rhythm of life. It is the same verb used for the Lord's own making of heaven and earth in the next verse.",
+          "scriptureReferences": [
+            "Exodus 20:9",
+            "Deuteronomy 5:15",
+            "Exodus 31:17"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 31:17",
+      "bibleText": "It is a sign between me and the children of Israel for ever: for in six days the LORD made heaven and earth, and on the seventh day he rested, and was refreshed.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 2:2",
+        "Exodus 20:11",
+        "Exodus 23:12",
+        "Isaiah 66:23",
+        "Matthew 11:28"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“It is a sign between me and the children of Israel for ever: for in six days the LORD made heaven and earth, and on the seventh day he rested, and was refreshed.” The verse supplies the reason behind everything said about the Sabbath. It is a sign because it points back to creation. The six days of work and the seventh of rest are the pattern of the Creator, and the people who keep the pattern show that they know who made the world. The same ground is given in the fourth commandment (20:11), and the repetition shows how central it is.\n\nThe verse also places the Sabbath within the whole of God's purpose. Every week Israel was to remember that the world is not eternal and not accidental: a personal God made it in an ordered sequence and then stopped, not from exhaustion but from completion (Genesis 2:1-2). The sign is “for ever,” which means that as long as there is a creation to remember, there is a memorial to it. Isaiah envisions all flesh coming to worship from one Sabbath to another in the new earth (Isaiah 66:22-23), and so the day belongs to the beginning and the end of the story.\n\nThe last words, “and was refreshed,” use a rare verb, vayyinnafash, from the word for breath or soul. It is a human way of speaking of God, and it conveys that the Creator took delight in what He had made. The same verb describes the rest of slaves and animals in Exodus 23:12, so the Lord's example and the instruction to Israel come together. The God who rested wants His people to rest and to delight in what He has given them. In Christ this rest is deepened, for He invites the weary to come to Him and find it (Matthew 11:28), and the gospel makes the weekly sign a pledge of the final rest still to come (Hebrews 4:9-11).\n\nAs the Sabbath unites creation and redemption, it ties together the two reasons given for it in the Decalogue, one in Exodus 20:11 and one in Deuteronomy 5:15. The Creator and the Redeemer are one God, and the day honours both.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיִּנָּפַשׁ (vayyinnafash) — and he was refreshed",
+          "explanation": "The verb comes from the same root as nefesh, the word for life or breath. In its reflexive form it means to draw breath or to be refreshed, and it is used of rest after toil. Applied to God, it is figurative language that speaks of the Creator's satisfaction, not weariness, and it appears again when the Sabbath rest of workers and animals is described.",
+          "scriptureReferences": [
+            "Exodus 23:12",
+            "2 Samuel 16:14",
+            "Genesis 2:2"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 31:18",
+      "bibleText": "And he gave unto Moses, when he had made an end of communing with him upon mount Sinai, two tables of testimony, tables of stone, written with the finger of God.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 24:12",
+        "Exodus 32:16",
+        "Deuteronomy 9:10",
+        "Jeremiah 31:33",
+        "2 Corinthians 3:3"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“And he gave unto Moses, when he had made an end of communing with him upon mount Sinai, two tables of testimony, tables of stone, written with the finger of God.” The forty days on the mountain close with a gift. The long speech has covered the dwelling, the priesthood, the oil and the Sabbath, and now God hands Moses the object that will be placed at the heart of the sanctuary. The “testimony” is the Ten Commandments, called that because they bear witness to God's will for His people (25:16).\n\nTwo features of the tables matter. The first is the writer. They are “written with the finger of God.” The phrase is used again when Moses descends and the narrator stresses that the tables were God's work and the writing was God's writing (32:16; Deuteronomy 9:10). Moses wrote other things in a book, the laws and ordinances of the covenant, which he read to the people and which they accepted (24:4, 7). Those were civil and ceremonial regulations and were kept beside the ark in a scroll (Deuteronomy 31:24-26). The ten words were different. God spoke them from the mountain with His own voice (20:1; Deuteronomy 4:12-13) and then wrote them with His own finger, and only these were deposited inside the ark (25:21; Deuteronomy 10:4-5). The separate treatment marks the Decalogue as the unchanging moral standard, while the ceremonial provisions pointed forward to Christ and were fulfilled in Him.\n\nThe second feature is the material. Stone endures. The commandments were to stand when the tent was taken down, and the writing on stone signifies permanence. In the wilderness the finger of God had brought judgment on Egypt (8:19), and Jesus cast out demons by the same finger (Luke 11:20). The finger that carves the law is the power that delivers.\n\nThe new covenant promise is that God will write the same law on the heart (Jeremiah 31:33; 2 Corinthians 3:3). That promise would be empty if the law were abolished, for what God writes on the heart is the law He once wrote on stone. Paul says that faith does not void the law but establishes it (Romans 3:31). The verse also forms a bridge to chapter 32: while the finger of God was writing, the people below were preparing to break the first commandments in the camp.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "בְּאֶצְבַּע אֱלֹהִים (be'etsba Elohim) — with the finger of God",
+          "explanation": "The phrase uses the finger as a figure for God's direct action. Egyptian magicians used it when they confessed that the plague of gnats was beyond their arts, and the Gospel of Luke renders it as a parallel to the Spirit of God. Applied to the tables, it states that the commandments came from God personally and were not shaped by Moses.",
+          "scriptureReferences": [
+            "Exodus 8:19",
+            "Luke 11:20",
+            "Deuteronomy 9:10"
+          ]
+        },
+        {
+          "term": "לֻחֹת הָעֵדֻת (luchot ha'edut) — tables of the testimony",
+          "explanation": "The term names the two stone slabs of the Decalogue. The word for testimony means witness, and it names the tables as God's witness to His covenant and to His moral will. The ark that held them was called the ark of the testimony, and the tent that housed it was the tent of the testimony.",
+          "scriptureReferences": [
+            "Exodus 25:16",
+            "Numbers 9:15",
+            "Deuteronomy 10:5"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    }
+  ],
+  "symbols": [],
+  "charts": [],
+  "images": [],
+  "crossReferences": [
+    "Exodus 35:30",
+    "Exodus 20:8",
+    "Genesis 2:1",
+    "Ezekiel 20:12",
+    "Deuteronomy 9:10",
+    "Hebrews 4:9",
+    "1 Corinthians 12:4"
+  ],
+  "relatedConnections": [
+    {
+      "sourceText": "Exodus 31:3",
+      "relatedText": "1 Corinthians 12:4-7",
+      "sources": []
+    },
+    {
+      "sourceText": "Exodus 31:13-17",
+      "relatedText": "Hebrews 4:9-10",
+      "sources": []
+    },
+    {
+      "sourceText": "Exodus 31:18",
+      "relatedText": "2 Corinthians 3:3",
+      "sources": []
+    }
+  ],
+  "teachingNotes": {
+    "openingQuestion": "If God gives skill to build a tent, what does that tell us about the value of ordinary work done for Him?",
+    "mainPoint": "The Lord who designs His dwelling also equips the people who build it, and He gives His covenant people the Sabbath as the sign that He sanctifies them, grounded in creation and joined to the law written by His own finger.",
+    "keyVerses": [
+      "Exodus 31:3",
+      "Exodus 31:13",
+      "Exodus 31:17",
+      "Exodus 31:18"
+    ],
+    "importantTerms": [
+      "called by name",
+      "wisdom, understanding and knowledge",
+      "sign",
+      "sanctify",
+      "perpetual covenant",
+      "finger of God"
+    ],
+    "discussionQuestions": [
+      "What does the naming of Bezaleel and Aholiab teach about the dignity of skilled manual work?",
+      "Why would God place the Sabbath command at the end of the building instructions, and again at the start of the construction?",
+      "How do the words 'sign', 'sanctify' and 'perpetual covenant' work together in verses 13 to 17?",
+      "What is the difference between the tables written by God and the ordinances written by Moses in a book?",
+      "How does the link between the six days of creation and the Sabbath shape the way we understand the day?"
+    ],
+    "commonMisunderstandings": [
+      "The Spirit's filling of Bezaleel was a gift for a task and is not the same as the New Testament indwelling of every believer, though the principle that God equips His workers continues.",
+      "The death penalty for profaning the Sabbath belonged to Israel's national covenant, but it shows the seriousness of the day, not that the day was only for that nation or period.",
+      "Calling the Sabbath a sign does not make it an empty symbol; the sign rests on the actual seventh day God made holy at creation, and nothing in Scripture transfers it to another day.",
+      "The writing of the tables with God's finger does not make the whole Law of Moses equal; the ceremonial ordinances were written by Moses and pointed to Christ, while the Ten Commandments remain the moral law."
+    ],
+    "emphasis": "Hold together the creative God who equips workers, the Sabbath given as a sign of creation and sanctification, and the unchanging law written by His finger, so that obedience is understood as response to grace.",
+    "closingAppeal": "Offer your gifts and your rest to the Lord who has already called you by name and who sanctifies those who trust Him."
+  },
+  "evangelisticNotes": {
+    "mainDoctrinalTheme": "The Creator who sanctifies His people gives them the Sabbath as a weekly sign of His rest and of salvation, and He writes His law with His own finger.",
+    "keyBibleTexts": [
+      "Exodus 31:13",
+      "Genesis 2:2",
+      "Hebrews 4:9",
+      "Jeremiah 31:33"
+    ],
+    "flow": [
+      "God made all things in six days and rested on the seventh, setting apart a day that belongs to Him.",
+      "At Sinai the Lord called the Sabbath a sign that He is the One who sanctifies His people.",
+      "He wrote the Ten Commandments with His own finger on stone, showing their permanence.",
+      "Christ invites the weary to find rest in Him and writes the same law on the hearts of those who trust Him.",
+      "The Sabbath remains a weekly sign of rest in the Creator and Redeemer."
+    ],
+    "simpleIllustrations": [
+      "A signet ring marks a document as belonging to the king; the Sabbath marks a week as belonging to the Lord.",
+      "A builder works from the architect's plan; Bezaleel and Aholiab built the sanctuary from the pattern God gave, and the Spirit supplied their skill."
+    ],
+    "appealQuestion": "Will you receive the rest and sanctification that the Lord offers, and make His day a sign of your trust in Him?",
+    "cautions": [
+      "Do not present the Sabbath as a way of earning salvation; it is the sign of a relationship that God has already begun.",
+      "Do not apply Israel's civil penalties to the present, and do not use them to ridicule the commandment.",
+      "Speak charitably with those who keep another day, and let the text of Scripture carry the argument."
+    ],
+    "sources": []
+  },
+  "reflectionQuestions": [
+    "What gift or skill do I have that I have never thought of as coming from God?",
+    "Am I building my life by the pattern God has given, or by my own improvising?",
+    "What would it mean for me to receive the Sabbath as a sign that the Lord sanctifies me?",
+    "Do I treat the seventh day as holy time or as extra time for my own projects?",
+    "How does it affect me that God Himself wrote the commandments, and what does it mean that He now writes them on hearts?"
+  ],
+  "sources": []
+}

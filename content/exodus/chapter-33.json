@@ -1,0 +1,1301 @@
+{
+  "chapterNumber": 33,
+  "title": "Your Presence Must Go With Us",
+  "summary": "After the golden calf God refuses to go up among Israel; Moses intercedes at the tent outside the camp, wins God’s presence, and is shown His goodness.",
+  "historicalContext": "The chapter belongs to the weeks at Sinai after the golden calf, probably in the first year after the exodus. Israel has broken the covenant it ratified only days before, and the Lord has announced that an angel will lead them instead of his own presence. In the ancient Near East a deity’s presence was bound to a sanctuary, so the removal of the Lord from the camp meant, for Israel, the loss of the one thing that distinguished them from the surrounding nations. Removing jewelry was a recognized sign of mourning, and jewelry was also the very material the calf had been cast from. Moses’ provisional tent, pitched at a distance from the camp, gave the displaced worshipper a place to seek the Lord until the permanent sanctuary could be built and the covenant renewed.",
+  "literaryContext": "Exodus 32-34 forms a single unit. Chapter 32 narrates the sin and its judgment, and chapter 34 narrates the renewal of the covenant and the proclamation of the divine name. Chapter 33 sits between them as the hinge, and it is built as a chain of exchanges between the Lord and Moses, framed by two descriptions of the tent of meeting. It opens with refusal (33:1-6), pauses at the tent that Moses used repeatedly (33:7-11), then moves through intercession (33:12-17) and a request for glory (33:18-23). Word repetition holds it together: favor, know, presence and people each recur several times. The final promise to pass by Moses looks forward to 34:5-7, where the Lord himself will proclaim who he is.",
+  "themes": [
+    "The presence of God as Israel’s distinguishing mark",
+    "Repentance shown in deeds",
+    "Intercession by a mediator who stands for the people",
+    "Friendship with God and the limits of sight",
+    "God’s freedom in showing mercy",
+    "Revelation of God’s goodness and name"
+  ],
+  "outline": [
+    {
+      "range": "33:1-6",
+      "title": "The Lord Withdraws His Presence",
+      "summary": "God commands Israel to leave Sinai with an angel as guide, and the people mourn and strip off their ornaments."
+    },
+    {
+      "range": "33:7-11",
+      "title": "The Tent Outside the Camp",
+      "summary": "Moses pitches the tent of meeting at a distance, the cloud descends at its door, and the Lord speaks with him as a friend."
+    },
+    {
+      "range": "33:12-17",
+      "title": "Moses Pleads for God’s Presence",
+      "summary": "Moses presses the Lord to accompany the whole people, and the Lord promises that his presence will go with them."
+    },
+    {
+      "range": "33:18-23",
+      "title": "Show Me Thy Glory",
+      "summary": "Moses asks to see the glory, and the Lord promises to proclaim his name and cover Moses in the rock while he passes by."
+    }
+  ],
+  "verses": [
+    {
+      "verse": "Exodus 33:1",
+      "bibleText": "And the LORD said unto Moses, Depart, and go up hence, thou and the people which thou hast brought up out of the land of Egypt, unto the land which I sware unto Abraham, to Isaac, and to Jacob, saying, Unto thy seed will I give it:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 12:7",
+        "Genesis 26:3",
+        "Genesis 28:13",
+        "Exodus 32:13",
+        "Exodus 32:34"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The chapter opens with God still speaking after the judgment of chapter 32. The last word there was that an angel would lead the people and that sin would be visited upon them in the day of reckoning (32:34-35). Now the Lord gives the marching order: “Depart, and go up hence.” Sinai has been the place of covenant, law and blueprint for a sanctuary, and Israel is told to leave it. The grammar of the sentence is cold. God no longer says “my people,” as in 32:7 he said “thy people” to Moses, and the nation is described as the people Moses “brought up out of the land of Egypt.” The distance between the Lord and the camp is audible before the content of the command is even reached.\n\nYet the command rests on a promise. The land is the one sworn to Abraham, Isaac and Jacob, and the oath is repeated with its original wording: “Unto thy seed will I give it.” Moses had pleaded precisely this oath on the mountain (32:13), and now God himself recites it to him. The gift of Canaan therefore stands independent of Israel’s conduct. The golden calf could not cancel it, because it never depended on Israel’s merit in the first place. That is the first gleam of grace in a passage that sounds severe, and the whole chapter turns on the difference between a promise God keeps and a presence God may withdraw.\n\nThe verse draws a line that the rest of the chapter will test: the inheritance is secure, while the fellowship along the way is in question. Israel can reach the land and still lose what made the journey worth taking. Moses senses this at once, which is why the rest of the chapter is an argument about presence and not about real estate.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "עֲלֵה (aleh) — go up",
+          "explanation": "The command is a plain imperative of the verb for ascending, the same verb used of the journey up from Egypt. Canaan lay on higher ground than the Sinai wilderness, and the language of going up belongs to the whole story of departure and arrival. Here it is sharpened by what follows: the people may go up, but the Lord says he will not go up in their midst (33:3). The same verb therefore carries both the command and its painful condition.",
+          "scriptureReferences": [
+            "Exodus 3:8",
+            "Exodus 33:3"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 33:2",
+      "bibleText": "And I will send an angel before thee; and I will drive out the Canaanite, the Amorite, and the Hittite, and the Perizzite, the Hivite, and the Jebusite:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 23:20",
+        "Exodus 23:23",
+        "Exodus 32:34",
+        "Joshua 24:11",
+        "Deuteronomy 7:1"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "God sets an angel in the place where he had meant to walk himself. The promise sounds like a continuation of the earlier covenant words, where an angel was to guard Israel in the way and bring them to the prepared place (23:20-23). The six nations of the land are listed again, with the same ones named in the earlier promise, and the Lord says he will drive them out. Nothing about the conquest is withdrawn.\n\nWhat has changed is the character of the messenger in the context of the narrative. In chapter 23 the angel carried the divine name within him, and the people were warned to heed his voice. Here the angel stands in the sentence as a substitute, because the next verse states that the Lord himself will not go up.\n\nMoses will not accept the substitution (33:12-15), and God in the end concedes what Moses asks and promises that his own presence will go. The chapter thus keeps the angel of verse 2 in view while moving beyond it, and the angel is not a lesser provision so much as an incomplete one for a people who want the Lord himself.\n\nJudgment and mercy overlap here. God could have ended the journey at Sinai. He instead pledges victory over the nations and a guide for the road. Even in displeasure he keeps working for the very people he has rebuked.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מַלְאָךְ (malakh) — messenger, angel",
+          "explanation": "The Hebrew word names anyone sent with a commission, human or heavenly, and it takes its weight from the sender. In 23:21 the messenger bears God’s name; in 33:2 he is described without that language, which fits the surrounding refusal. Context decides whether the term points to a created attendant or to the Lord’s own self-disclosure, and chapter 33 moves through both senses as Moses presses for the presence of God himself.",
+          "scriptureReferences": [
+            "Exodus 23:21",
+            "Exodus 33:14"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 33:3",
+      "bibleText": "Unto a land flowing with milk and honey: for I will not go up in the midst of thee; for thou art a stiffnecked people: lest I consume thee in the way.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 3:8",
+        "Exodus 32:9",
+        "Deuteronomy 9:13",
+        "Isaiah 63:10",
+        "Acts 7:51"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The sentence runs on from verse 1, with verse 2 standing as a parenthesis: go up “unto a land flowing with milk and honey.” That phrase, first spoken at the burning bush (3:8), now arrives with a shadow over it. The land is still promised. The company that was supposed to make it a home is withdrawn: “I will not go up in the midst of thee.”\n\nThe reason is given twice over, and both halves are mercy dressed as threat. Israel is “a stiffnecked people,” an image from the ox that locks its neck against the yoke and will not turn to the driver’s hand. The Lord had used the same charge on the mountain (32:9). And then comes the purpose clause, “lest I consume thee in the way.” God’s holiness is not a mood he can set aside, and a camp that has just danced around a calf cannot live with a consuming fire in its midst. The withdrawal is therefore protective. The Lord keeps his distance so that the people may be alive at the end of the road.\n\nThis helps explain why the sentence feels worse to the people than it sounds. They had been told that destruction was possible, and they had been told that it was being held back by absence. To be spared by being left alone is a bitter kind of grace. There are seasons when God removes the felt nearness of his presence because the people have shut him out, and he never forces himself on those who prefer the idol. The loss is meant to drive them to seek him, as the next verses show.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "קְשֵׁה־עֹרֶף (qeshe-oref) — stiff of neck",
+          "explanation": "The phrase pictures an animal that locks its neck muscles and refuses the driver’s pull on the yoke. Applied to a people, it names a habit of resisting correction. The Lord uses it here and at 32:9, and Moses will turn it around in 34:9, asking that the Lord pardon the people in spite of it.",
+          "scriptureReferences": [
+            "Exodus 32:9",
+            "Exodus 34:9"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 33:4",
+      "bibleText": "And when the people heard these evil tidings, they mourned: and no man did put on him his ornaments.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 35:4",
+        "Exodus 12:35",
+        "Exodus 32:2",
+        "Joel 2:12",
+        "Ezekiel 26:16"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The people hear the message and respond with grief. The narrator calls it “evil tidings,” which is not a moral label but a plain description of news that felt like disaster. Israel has wanted a god they could carry, and now they are told that the God who actually carried them will keep away. The order of events is worth noticing. The confession is not spoken. It shows itself in conduct: they mourned, and nobody put on his ornaments.\n\nOrnaments in this setting were more than decoration. The jewelry in the camp had come from Egypt (12:35-36), and part of it had been melted down into the calf (32:2-4). To leave off such things was the ancient way of displaying sorrow, much as sackcloth marked mourning elsewhere. Jacob’s household had once put away rings and idols at Bethel before they approached God (Genesis 35:2-4), and the same instinct shows here. The verse honors the first stirrings of repentance. The people do not argue or bargain; they grieve over what they have lost, and the loss of the Lord’s company outweighs the promise of the land. That reaction is the right beginning, although the Lord’s further word in the next verse shows that grief must still be tested and deepened. A sorrow that responds to the withdrawal of God is the turning point from which restoration becomes possible.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיִּתְאַבָּלוּ (vayit’abbalu) — and they mourned",
+          "explanation": "The verb is the reflexive form of the root for mourning, describing an inward grief that shows itself outwardly. It is used for mourning over a death and for sorrow over disaster. Here the cause is the loss of God’s company. The same stem appears when the people grieve at the report of judgment after the spies, though there the sorrow arrived too late to change the outcome.",
+          "scriptureReferences": [
+            "Numbers 14:39",
+            "Genesis 37:34"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 33:5",
+      "bibleText": "For the LORD had said unto Moses, Say unto the children of Israel, Ye are a stiffnecked people: I will come up into the midst of thee in a moment, and consume thee: therefore now put off thy ornaments from thee, that I may know what to do unto thee.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 32:9",
+        "Numbers 16:21",
+        "Isaiah 57:15",
+        "Hosea 6:4",
+        "Joel 2:13"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The verse looks back to a word the Lord had given Moses to carry to the people, and it repeats the charge of stiffneckedness with a sharper edge: “I will come up into the midst of thee in a moment, and consume thee.” In verse 3 the Lord explained why he would stay away. Here he states what would happen if he drew near. Holiness and unrepentant sin cannot dwell together, and a single moment of nearness would be enough.\n\nThen comes the instruction: “put off thy ornaments from thee, that I may know what to do unto thee.” The people had left the jewelry unworn; now they are told to remove what they still have on. The first reaction in verse 4 was the instinct of grief, and the command here makes the gesture deliberate and public. God does not need information, for he knows the heart. The phrase marks a stage in a relationship, as when a king says he will wait to see what a subject does. The outward act is a place for sorrow to become choice.\n\nThe tension in the verse is the tension in the whole chapter. Mercy has already been shown, because the people are alive. Judgment still hangs over them. Moses must not read the first sign of sorrow as the end of the matter. Genuine turning needs time, and the delay serves them by deepening their longing for the Lord himself instead of for his gifts. That longing, once present, becomes the soil in which the promise of presence can grow.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "כְּרֶגַע (kerega) — in a moment",
+          "explanation": "The noun describes the briefest span of time, a blink. The Lord says that nearness would mean sudden ruin for an unrepentant camp. The same word appears where the psalmist says that God’s anger lasts but a moment while his favor lasts a lifetime, and the pairing shows that brevity belongs to judgment’s speed and to mercy’s promise alike.",
+          "scriptureReferences": [
+            "Psalm 30:5",
+            "Isaiah 54:7"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 33:6",
+      "bibleText": "And the children of Israel stripped themselves of their ornaments by the mount Horeb.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 3:5",
+        "Exodus 3:22",
+        "Exodus 12:36",
+        "Exodus 32:3",
+        "Genesis 35:2"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The Israelites obey. They “stripped themselves of their ornaments,” and the verse closes with a puzzling phrase, “by the mount Horeb.” The Hebrew can be read as “from Mount Horeb onward,” which would mean that the jewelry stayed off for the rest of the stay at the mountain and perhaps beyond. Either way the act has some permanence. It is a renunciation that marks the place where it happened. The contrast with chapter 32 is complete. Earlier the people tore off their earrings to pour them into a mold (32:2-3). Now they take off what remains. The same gold that had served an idol is now a sign of sorrow. The book of Exodus repeatedly treats the Egyptian jewelry as plunder given by God (3:22; 12:35-36), and here the Israelites show that they know how it was misused.\n\nThere is also an echo of Moses himself. At the same mountain he had been told to remove his sandals because the ground was holy (3:5). His people now remove their ornaments at the same place, and where he acted from awe they act from guilt. Both gestures show what the presence of God does to human display: it strips away what is carried for show and leaves a person open to be addressed.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיִּתְנַצְּלוּ (vayitnatselu) — and they stripped themselves",
+          "explanation": "A reflexive form of a verb that elsewhere describes snatching away or despoiling. When Israel left Egypt the same root described how they took the Egyptians’ valuables. Now the object is reversed: the people take things off themselves. The wordplay may be deliberate, since plunder received at the exodus is the very material surrendered at Horeb.",
+          "scriptureReferences": [
+            "Exodus 3:22",
+            "Exodus 12:36"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 33:7",
+      "bibleText": "And Moses took the tabernacle, and pitched it without the camp, afar off from the camp, and called it the Tabernacle of the congregation. And it came to pass, that every one which sought the LORD went out unto the tabernacle of the congregation, which was without the camp.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 18:7",
+        "Exodus 25:8",
+        "Exodus 29:42",
+        "Numbers 2:2",
+        "Hebrews 13:13"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "A new scene begins with a verb pattern that signals habit. Moses “took” the tent and pitched it, and the sense is that he used to do so, repeatedly, during this period. The tent is placed “without the camp, afar off from the camp.” The definite article in Hebrew (“the tent”) suggests a structure already familiar, most likely Moses’ own tent, since the plans for the grand sanctuary have been given but nothing has yet been built from them (chapters 35-40). This is therefore a provisional meeting place. It is not the tabernacle with its ark and golden furniture, though it carries the same name, the tent of meeting.\n\nThe site is the point. The sanctuary was meant to stand in the middle of Israel, with the tribes arranged around it. Now the place of meeting stands outside, at a distance, a visible record of the break. Every glance at the empty center of the camp reminded the people what they had cost themselves. The location speaks the same message as the angel and the refusal: the Lord is available, but he is no longer at home among them.\n\nAnd yet the verse closes with an invitation. “Every one which sought the LORD went out.” The door is open to anyone who will leave the camp and walk to it. The way back to God is costly, since it means going out beyond the familiar circle, and it is also public, since the whole camp could watch who went. Whoever wanted to be forgiven could not remain in the middle of the crowd. The New Testament later says of Christ that he suffered outside the gate, and urges believers to go out to him bearing his reproach (Hebrews 13:12-13).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אֹהֶל מוֹעֵד (ohel mo’ed) — tent of meeting",
+          "explanation": "The phrase combines the word for a tent with a noun for an appointed time or place of meeting. It names the place where God and his people keep their appointment. The King James rendering “tabernacle of the congregation” hides the sense of a scheduled encounter. Later the same name is used for the large sanctuary, but in this passage it refers to a smaller, temporary tent that Moses pitched outside the camp.",
+          "scriptureReferences": [
+            "Exodus 27:21",
+            "Exodus 40:34"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 33:8",
+      "bibleText": "And it came to pass, when Moses went out unto the tabernacle, that all the people rose up, and stood every man at his tent door, and looked after Moses, until he was gone into the tabernacle.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 18:19",
+        "Numbers 12:5",
+        "Psalm 99:6",
+        "1 Timothy 2:5",
+        "Hebrews 9:24"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The camp’s attention follows Moses. When he leaves for the tent, the people “rose up” and stood, each at the entrance of his own tent, and watched until he disappeared inside. The scene is full of suspense. Nobody knows yet how God has received them. Moses is their representative, carrying all their uncertainty on his walk, and they stand like a congregation waiting for a verdict. The detail of each man at his own door is moving. They do not crowd forward to the tent of meeting, and they do not turn away. They stay where they are and watch. Their posture is that of people who have lost standing and know it, and who nevertheless hope that someone can speak for them. This is the earliest picture in the chapter of what intercession looks like from below: ordinary people at their doors, and one man walking toward the Lord on behalf of them all.\n\nIt prepares for the later argument. Moses walks out as the people’s mediator, and when he reaches the tent he will press the Lord for a promise that covers them (33:12-16). The watching eyes explain why he does so with such urgency. Their lives are on that walk. Later Scripture speaks of the one mediator between God and men, Christ Jesus, who went outside the camp for his people and entered into God’s presence on their behalf (1 Timothy 2:5; Hebrews 9:24). Moses’ walk is an early shadow of that greater approach, though it remains his own act in his own day.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וְהִבִּיטוּ (vehibbitu) — and they looked",
+          "explanation": "The verb means to look attentively, to gaze with expectation, rather than to glance. It is the word used when Israel looked at the bronze serpent, and when Abraham was told to look toward the stars. The camp’s gaze at Moses’ back carries hope as well as fear, since they are waiting to learn whether God will receive them.",
+          "scriptureReferences": [
+            "Numbers 21:9",
+            "Genesis 15:5"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 33:9",
+      "bibleText": "And it came to pass, as Moses entered into the tabernacle, the cloudy pillar descended, and stood at the door of the tabernacle, and the LORD talked with Moses.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 13:21",
+        "Exodus 14:19",
+        "Exodus 40:34",
+        "Numbers 12:5",
+        "Psalm 99:7"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "When Moses entered the tent, “the cloudy pillar descended.” That is the answer the camp had been waiting for. The pillar that had led Israel out of Egypt and stood between them and Pharaoh’s army (13:21-22; 14:19-20) now comes down and stands at the tent’s door. From the people’s vantage it was the cloud that did the talking, though the narrator makes plain that the Lord was speaking with Moses from within it.\n\nThe pillar is a double sign. It is a sign of presence, since God has not abandoned the camp; and it is a sign of limit, since it stands at the door of a tent outside the camp rather than moving back to its former place above the people. The Lord answers the intercessor, and the mediator’s tent becomes the point where heaven touches the wilderness. A cloud that screens the glory also protects the one who stands before it, for no one could remain in the unveiled brightness of God.\n\nThe pattern of cloud, door and speech anticipates the later tabernacle, where the same cloud will settle on the finished sanctuary and fill it with glory (40:34-35). What is happening here is a rehearsal of that coming nearness. The people see in miniature what the sin of the calf had put at risk: God willing to dwell with his people and speak. The cloud’s descent at the door is the first sign that the story is turning.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "עַמּוּד הֶעָנָן (ammud he’anan) — pillar of cloud",
+          "explanation": "The phrase names the visible sign of God’s guiding presence, by day a cloud and by night a fire. The Hebrew picture is of a column standing upright, which suits the description of it stationed at the tent’s entrance. It appears at the exodus, at the sea, at Sinai, and over the finished tabernacle, so its coming to Moses’ tent ties this scene into the whole record of divine guidance.",
+          "scriptureReferences": [
+            "Exodus 13:21",
+            "Nehemiah 9:19"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 33:10",
+      "bibleText": "And all the people saw the cloudy pillar stand at the tabernacle door: and all the people rose up and worshipped, every man in his tent door.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 4:31",
+        "Exodus 12:27",
+        "Exodus 34:8",
+        "Nehemiah 9:3",
+        "Psalm 95:6"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The people’s response is worship. They saw the pillar standing at the door, and each one, at the door of his own tent, rose and bowed down. The posture mirrors that of verse 8, where they rose and watched in suspense. Now they rise and bow in relief and reverence. The watching has become adoration. No priest has led them and no altar has been built. They are not in the presence of the tent itself, being at a distance. What sets them in motion is the visible proof that God has answered. It is striking that the sin of the golden calf was a worship rushed through in the camp’s center, with feasting and dancing, while this worship is quiet and scattered, a nation of households each bowing at its own entrance. Reverence of this kind is the opposite of the earlier frenzy.\n\nThe Lord’s withdrawal did not mean that all fellowship had ended. Israel could still see the cloud from afar and respond to it. The one request God makes of those he rebukes is that they turn to him, and here they do. This small act prepares for Moses’ great prayer, because it supplies him with a people who are repenting, not defying.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיִּשְׁתַּחֲווּ (vayishtachavu) — and they bowed down",
+          "explanation": "The verb describes prostrating oneself in homage, whether before a king or before God. Here it marks the people’s response to the cloud at the tent door. Its use at the first sign of divine action repeats the pattern from Egypt, where Israel bowed when they heard that the Lord had seen their affliction.",
+          "scriptureReferences": [
+            "Exodus 4:31",
+            "Exodus 12:27"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 33:11",
+      "bibleText": "And the LORD spake unto Moses face to face, as a man speaketh unto his friend. And he turned again into the camp: but his servant Joshua, the son of Nun, a young man, departed not out of the tabernacle.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 12:8",
+        "Deuteronomy 34:10",
+        "Deuteronomy 5:4",
+        "Genesis 32:30",
+        "James 2:23"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The first sentence says what no earlier line has said so plainly: “the LORD spake unto Moses face to face, as a man speaketh unto his friend.” The simile governs the whole phrase. It describes the manner of the conversation, direct and unguarded, in which one person speaks to another without a messenger between them. It does not describe a visual encounter with the unveiled God, as the same chapter will make clear when God says that no man can see his face and live (33:20). The cloud stood at the door, and the Lord spoke from within it. Moses heard, and the intimacy lay in the speech.\n\nElsewhere the Lord himself explains the difference between Moses and other prophets. To them he makes himself known in visions and dreams, while with Moses he speaks “mouth to mouth,” and Moses beholds the “similitude” of the Lord (Numbers 12:6-8). The same phrase “face to face” is used in Deuteronomy for the way the whole nation heard the voice of God out of the fire at Sinai (Deuteronomy 5:4), where plainly no one saw a form. So the expression means personal address, openness and nearness, and verse 20 marks the boundary of what that nearness includes.\n\nThe second half of the verse supplies a small but telling detail. Moses went back to the camp, since the people needed him. His servant Joshua, “a young man,” stayed in the tent. The young attendant was already learning where his master’s strength came from, and he is the one who will one day carry the work forward. The friend of God has an apprentice who does not leave the place of meeting.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "פָּנִים אֶל־פָּנִים (panim el-panim) — face to face",
+          "explanation": "The idiom pictures two people turned toward each other, and in Hebrew usage it speaks of direct personal encounter. It is used of Jacob’s wrestling at Peniel and of Israel’s hearing the voice at Sinai, and in neither case does it assert an unveiled sight of the divine essence. In this verse the context supplies the sense: speaking as a friend speaks, with no go-between.",
+          "scriptureReferences": [
+            "Genesis 32:30",
+            "Deuteronomy 5:4"
+          ]
+        },
+        {
+          "term": "רֵעֵהוּ (re’ehu) — his friend",
+          "explanation": "The word means a companion or neighbor, someone who stands close and shares one’s concerns. It is the ordinary word for the person with whom one converses as an equal in trust. Moses is not made God’s equal by the word. The comparison concerns the freedom of the conversation. Abraham later bears the title friend of God on similar grounds.",
+          "scriptureReferences": [
+            "Proverbs 18:24",
+            "2 Chronicles 20:7"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 33:12",
+      "bibleText": "And Moses said unto the LORD, See, thou sayest unto me, Bring up this people: and thou hast not let me know whom thou wilt send with me. Yet thou hast said, I know thee by name, and thou hast also found grace in my sight.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 3:10",
+        "Exodus 32:34",
+        "Exodus 28:9",
+        "Isaiah 43:1",
+        "John 10:3"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses begins by laying the Lord’s own words before him. “See, thou sayest unto me, Bring up this people.” The Lord had given the command to lead, and yet he had left the leader without a companion: “thou hast not let me know whom thou wilt send with me.” The angel of 33:2 is not enough for Moses. Prayer at its best reasons with God from what God has already said, and Moses prays by quoting promises back to their Giver.\n\nThen he cites two commitments that he claims to remember. “I know thee by name” and “thou hast also found grace in my sight.” The Lord’s exact words are not recorded earlier, and the point is that Moses holds them as settled. To be known by name is to be singled out and personally addressed, as Israel’s priests would later carry the tribes’ names on their shoulders and breastplate. Moses stands on the ground of a relationship, not on a title of office. The prayer is bolder than it first appears. Moses is saying that if the Lord has favored him, the Lord cannot consistently send him into the desert with a population of rebels and an unnamed escort. His opening complaint contains an argument that grows through the next verses until it reaches the people themselves. The friend who has just been spoken to face to face now uses the friendship in service of others, which is the use God most welcomes.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "חֵן (chen) — favor, grace",
+          "explanation": "The word names favor freely given by one who is under no obligation to give it. It is the first of the great vocabulary of grace in these chapters, appearing repeatedly from here to 34:9, and its adjective turns up in the Lord’s own self-description in 34:6. In verse 12 Moses uses it as the basis for his request, and the lesson of the chapter is that it extends from the mediator to the people.",
+          "scriptureReferences": [
+            "Exodus 34:9",
+            "Genesis 6:8"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 33:13",
+      "bibleText": "Now therefore, I pray thee, if I have found grace in thy sight, shew me now thy way, that I may know thee, that I may find grace in thy sight: and consider that this nation is thy people.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Psalm 25:4",
+        "Psalm 103:7",
+        "Exodus 32:11",
+        "Deuteronomy 9:29",
+        "Psalm 86:11"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The first petition comes: “shew me now thy way, that I may know thee.” The “way” is more than a route. It means the Lord’s manner of acting, his plans and his purposes, what he intends for the journey. Moses is asking to understand God so as to lead in harmony with him. The stated goal is knowledge, and the verb for knowing carries the sense of intimate acquaintance, repeated several times in this exchange.\n\nAt the end of the verse comes the second request, and it is the one that carries the argument: “consider that this nation is thy people.” In 32:7 the Lord had told Moses that the people were his, brought up by him out of Egypt, and in 32:11 Moses had replied that they were the Lord’s. He returns to that reply here. The nation that has just built an idol is still the nation redeemed by the Lord’s arm, and the Lord cannot disown them without disowning his own work at the Red Sea.\n\nMoses asks first that he himself may know God better, and then that the people be seen as God’s. The order is instructive. Persons who truly know the Lord find that their prayer turns outward to those he loves. The psalmist later asks in the same spirit to be taught the Lord’s way (Psalm 25:4; 86:11), and the pattern throughout Scripture is that knowing God’s way leads to walking in his truth.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "דַּרְכֶּךָ (darkekha) — thy way",
+          "explanation": "The noun for road or path is often used for a person’s manner of life or the course of his actions. When Moses asks to know the Lord’s way, he is asking to understand how God acts and what he intends, not only which direction to travel. The psalmist later says that God made known his ways to Moses.",
+          "scriptureReferences": [
+            "Psalm 103:7",
+            "Psalm 25:4"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 33:14",
+      "bibleText": "And he said, My presence shall go with thee, and I will give thee rest.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 12:10",
+        "Joshua 21:44",
+        "Isaiah 63:9",
+        "Matthew 11:28",
+        "Hebrews 4:9"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The Lord answers in a few words that are among the most comforting in the Old Testament: “My presence shall go with thee, and I will give thee rest.” The Hebrew says literally “my face will go,” the same word used in the phrase “face to face.” The one who spoke to Moses as a friend now promises that his own face, his personal attention and nearness, will lead the march. This is more than the angel of verse 2. The refusal of verse 3 is reversed in its core.\n\nThe verb “go” and the pronoun “thee” are singular, so the promise is first made to Moses. The next verses show Moses extending it to the whole people. “Rest” in this setting points to the settled life in the promised land, the end of wandering and warfare, which the book of Deuteronomy later describes as the rest the Lord would give (Deuteronomy 12:9-10).\n\nThe New Testament takes the theme further. The writer to the Hebrews argues that Joshua’s settlement did not exhaust the promise and that a rest remains for the people of God, entered through faith in Christ (Hebrews 4:8-11).\n\nPrayer and God’s plans work together here. The Lord had not changed his character; he was responding to an intercessor who stood in the gap. His presence is promised in reply to a plea that appeals to his own earlier words and to his love for a people he had redeemed.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "פָּנַי (panay) — my face, my presence",
+          "explanation": "The Hebrew noun for face, with the suffix for “my,” is rendered “presence” here because the face stands for the person turned toward someone. Later Scripture speaks of the angel of his presence, who saved Israel. The word links this verse to 33:11 and prepares for verse 20, where the unveiled face of God remains beyond human sight.",
+          "scriptureReferences": [
+            "Isaiah 63:9",
+            "Exodus 33:20"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 33:15",
+      "bibleText": "And he said unto him, If thy presence go not with me, carry us not up hence.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 19:4",
+        "Deuteronomy 31:6",
+        "Psalm 27:4",
+        "Psalm 84:10",
+        "Isaiah 63:14"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses answers with a condition that sounds almost like a refusal: “If thy presence go not with me, carry us not up hence.” He has been promised the presence for himself, and he immediately turns the word “me” into “us.” The shift shows where his heart lies. A leader who would gladly enter Canaan alone with God’s favor insists on staying in the wilderness rather than go without the people.\n\nThe sentence also shows what Moses thinks of the land. Canaan with its milk and honey, its conquered cities and its inheritance, is not worth reaching without the Lord. Israel had been told to depart from Sinai. Moses, for the first time, says that he does not wish to depart unless God goes too. The promised land has no value in itself. It is a gift from the Lord, and a gift is hollow when the giver is absent. This is the same lesson the people felt in verse 4, now stated plainly by their leader.\n\nThe verb “carry us up” recalls the old picture of God bearing his people on eagles’ wings (19:4). Moses will not be carried by an angel while the Lord stays behind. The prayer teaches that the best gifts of God’s hand are inferior to the company of God himself, and that to be sent without him is a worse fate than to stay put.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "תַּעֲלֵנוּ (ta’alenu) — carry us up",
+          "explanation": "This is the causative form of the verb for going up, so it means to cause to ascend, to lead up. The Lord had used the same stem in the opening of the chapter when he spoke of the people Moses had brought up from Egypt. Moses reverses its force: he will not lead them up unless the Lord goes with them.",
+          "scriptureReferences": [
+            "Exodus 33:1",
+            "Exodus 3:8"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 33:16",
+      "bibleText": "For wherein shall it be known here that I and thy people have found grace in thy sight? is it not in that thou goest with us? so shall we be separated, I and thy people, from all the people that are upon the face of the earth.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 19:5",
+        "Exodus 32:32",
+        "Deuteronomy 4:7",
+        "Matthew 18:20",
+        "John 14:23"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Here Moses gives the reason for his insistence by asking how anyone could ever know that he and Israel had found grace. “Is it not in that thou goest with us?” The mark of the people is not a land, a law code or a victory. It is the presence of the Lord among them. Without it they are one more migrating tribe among the nations, and with it they are visibly set apart. The phrase “I and thy people” is the key. Twice in this verse Moses ties himself to Israel. He had stood for the nation at the mountain, offering even to be blotted out of God’s book (32:32), and now he claims no favor that the people do not share. Where the Lord had said “thy people” to distance himself from Israel (32:7), Moses says it again in the other direction, binding the Lord to them as his own.\n\nThe word “separated” carries holiness with it. The covenant at Sinai had called Israel to be priestly and holy among the peoples (19:5-6), distinct from others because the Lord was in their midst. The distinction was never about superiority; it was about nearness. In the New Testament the same idea applies to the church, where the presence of Christ among his people marks them out, as the Lord promised to be with those gathered in his name and to dwell with those who keep his word (Matthew 18:20; John 14:23).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וְנִפְלִינוּ (venifleinu) — and we shall be distinguished",
+          "explanation": "The verb means to be set apart or made distinct, and it is related to the language of wonders. Israel’s distinction was to be visible in the sight of the world, and the cause of it was God’s going with them. The King James rendering “separated” fits the sense of being marked out. The same stem describes how the Lord set apart Israel from Egypt in the plagues.",
+          "scriptureReferences": [
+            "Exodus 8:22",
+            "Exodus 9:4"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 33:17",
+      "bibleText": "And the LORD said unto Moses, I will do this thing also that thou hast spoken: for thou hast found grace in my sight, and I know thee by name.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 18:32",
+        "Numbers 14:20",
+        "Psalm 106:23",
+        "James 5:16",
+        "Hebrews 7:25"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The Lord grants the whole request: “I will do this thing also that thou hast spoken.” The word “also” carries weight. The Lord is saying that, beyond the promise already given to Moses, the entire plea for the people is granted. The prayer has succeeded to the full.\n\nThe ground of the answer is stated in the same words Moses used in verse 12: “thou hast found grace in my sight, and I know thee by name.” The Lord does not praise Moses’ argument or call attention to the strength of the case. He rests the answer on his own favor and his own knowledge of Moses. This is the pattern of every answered prayer in Scripture, for God hears because of who he is and who the petitioner is to him, and the plea is only the channel.\n\nThe chain of events is clear. The people sinned and the Lord withdrew his presence. The people mourned, Moses interceded, and the Lord restored his presence. Nothing in Israel’s conduct had earned the restoration, and the whole sequence rests on grace, with repentance as the way in which grace is received. The New Testament says that a righteous person’s prayer has great power in its working (James 5:16), and Moses is among the examples that tradition holds up. The greater Intercessor, who always lives to make intercession, secures the presence of God with his people with a better covenant and better promises (Hebrews 7:25; 8:6).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וָאֵדָעֶךָ בְּשֵׁם (va’edaekha veshem) — and I know thee by name",
+          "explanation": "To know someone by name in Hebrew is to have a personal relationship with that person, not merely to be able to identify him. The Lord applies the phrase to Moses here and at verse 12. In the prophets he speaks the same way of Israel and of Cyrus, whom he calls by name for his purposes.",
+          "scriptureReferences": [
+            "Exodus 33:12",
+            "Isaiah 45:3"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 33:18",
+      "bibleText": "And he said, I beseech thee, shew me thy glory.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 24:16",
+        "Exodus 3:6",
+        "John 14:8",
+        "2 Corinthians 4:6",
+        "Psalm 27:8"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“I beseech thee, shew me thy glory.” After four requests for the people, this one is Moses’ own. It follows naturally from what he has just received. He has heard the Lord speak as to a friend and has been promised God’s presence on the road, and the experience leaves him wanting more. Whoever has tasted fellowship with God finds that it increases the appetite.\n\nThe word “glory” is heavy in Exodus. It has described the fiery brightness on Sinai that looked like a devouring fire to the people (24:16-17) and the cloud-shrouded splendor seen in the wilderness (16:10). Moses asks for something beyond the cloud. The next verses suggest that he wants to see God himself, more openly than ever before, and to have an assurance that would steady him for the work ahead. His request is not rebuked. The earlier boldness before a burning bush, when he hid his face (3:6), has given way to a longing to look.\n\nThe prayer shows two truths together. First, it is good to want more of God, and the Lord answers the desire with real disclosure. Second, the creature does not set the terms. Moses does not receive the form of sight he asked for, but he receives something better than he could have framed.\n\nThe same pattern recurs when the disciples ask to be shown the Father and Christ answers that whoever has seen him has seen the Father (John 14:8-9). In him the longing finds its answer, and the apostle later says that the light of the knowledge of God’s glory shines in the face of Jesus Christ (2 Corinthians 4:6).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "כָּבוֹד (kavod) — glory",
+          "explanation": "The noun comes from the idea of weight, and it describes the full, weighty presence of God made visible. In Exodus it often takes the form of fire and cloud. Moses asks for the kavod, and the Lord replies by speaking of his goodness and his name, which suggests that God’s glory includes his character as well as a brilliance seen with the eyes.",
+          "scriptureReferences": [
+            "Exodus 16:10",
+            "Exodus 40:34"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 33:19",
+      "bibleText": "And he said, I will make all my goodness pass before thee, and I will proclaim the name of the LORD before thee; and will be gracious to whom I will be gracious, and will shew mercy on whom I will shew mercy.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 3:14",
+        "Exodus 34:5",
+        "Romans 9:15",
+        "Psalm 145:9",
+        "Isaiah 30:18"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The Lord does not turn Moses away. He promises three things in a single sentence. First, “I will make all my goodness pass before thee.” The Hebrew word for goodness is wide, covering the beauty, the kindness and the moral excellence of God. Moses asked to see glory; the Lord offers to cause his goodness to pass by. The request is answered by a revelation of character, and the next chapter shows what that looks like when the Lord passes by and speaks.\n\nSecond, “I will proclaim the name of the LORD before thee.” At the burning bush God had given the name and explained it (3:14-15). Now the name is to be proclaimed with its content filled out. A name in Scripture stands for the whole person, so to hear the name proclaimed is to be told who God is. What Moses will actually hear is deferred to 34:6-7, and nothing in this verse needs to anticipate it beyond the promise that the declaration will come.\n\nThird comes the sentence that Paul takes up in Romans 9:15: “I will be gracious to whom I will be gracious, and will shew mercy on whom I will shew mercy.” In the setting of Exodus the sentence follows the golden calf. Israel deserved nothing, and the Lord shows that grace is his to give and cannot be demanded or earned. It answers the despair that might say forgiveness was impossible. The freedom of God’s mercy is the people’s hope, since no one could claim it by merit, yet the Lord has already shown that he gives it generously to those who turn to him.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "טוּבִי (tuvi) — my goodness",
+          "explanation": "The noun covers what is good, beautiful and kind, and when it is applied to God it speaks of his generous character as well as his moral excellence. The Greek Old Testament renders it with the word for glory, which shows that early readers understood the Lord’s answer as a disclosure of what his glory consists of. The same word appears in the psalmist’s confidence that goodness follows him all his days.",
+          "scriptureReferences": [
+            "Psalm 23:6",
+            "Psalm 31:19"
+          ]
+        },
+        {
+          "term": "וְחַנֹּתִי (vechannoti) — and I will be gracious",
+          "explanation": "The verb comes from the root that gives the noun for favor, the word Moses has used throughout the chapter. In the Lord’s mouth it speaks of grace given by his sovereign choice. The doubling of the verb in the sentence stresses the freedom of the gift: the Lord does not owe it, and the place of its giving is entirely his.",
+          "scriptureReferences": [
+            "Exodus 34:6",
+            "Numbers 6:25"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 33:20",
+      "bibleText": "And he said, Thou canst not see my face: for there shall no man see me, and live.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 32:30",
+        "Judges 13:22",
+        "Isaiah 6:5",
+        "John 1:18",
+        "1 Timothy 6:16"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Now the boundary is stated. “Thou canst not see my face: for there shall no man see me, and live.” This is the other side of verse 11, and it needs to be read next to it. Moses spoke with the Lord “face to face,” as a friend, and the Lord now says that no man can see his face. The two statements do not contradict each other, because they describe different things. The idiom in verse 11 speaks of direct conversation, in the clear speech of a friend. Verse 20 speaks of seeing the unveiled majesty of God, which a sinful mortal cannot endure.\n\nThe line is consistent through Scripture. Jacob marveled that he had seen God face to face and his life was preserved (Genesis 32:30), and the sense there is the same as in verse 11, an encounter in which God drew near in a form that could be borne. Manoah feared that he and his wife would die after seeing the angel of the Lord (Judges 13:22). Isaiah cried out that he was undone when he saw the Lord’s glory (Isaiah 6:5). In the New Testament, John says that no man has seen God at any time, and that the only begotten Son has made him known (John 1:18).\n\nThe refusal protects Moses. It is a mercy to keep the creature from what would destroy him, and it also teaches that the holy God cannot be handled, tamed or set before the eye like an idol. The golden calf was the people’s attempt to have a visible god. The Lord answers with a better disclosure that cannot be made into an image.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וָחָי (vachai) — and live",
+          "explanation": "The verb for living stands at the end of the sentence and gives the warning its weight. Seeing God’s face is not forbidden as a matter of etiquette; it is fatal to mortals. Yet Scripture also records people who spoke with God and lived, such as Jacob, who named his place Peniel for that reason, so the sentence marks the limit of safe sight and not the end of fellowship.",
+          "scriptureReferences": [
+            "Genesis 32:30",
+            "Judges 6:22"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 33:21",
+      "bibleText": "And the LORD said, Behold, there is a place by me, and thou shalt stand upon a rock:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 17:6",
+        "Psalm 18:2",
+        "Psalm 61:2",
+        "1 Corinthians 10:4",
+        "Isaiah 33:16"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“Behold, there is a place by me.” The Lord offers Moses a place of safety next to himself. He does not send Moses away empty. He provides a spot on a rock where a man can stand and watch the glory pass by without being destroyed. The place is “by me,” which says that the Lord himself prepares the setting of the meeting and holds it together.\n\nThe rock has a long biblical life. It was the rock at Horeb from which water flowed for the thirsty people (17:6), and it became a favorite image of God as refuge and strength (Psalm 18:2). Paul writes that the rock that followed Israel in the wilderness was Christ (1 Corinthians 10:4), and the passage need not be allegorized to see the point: a sinful person can stand before the glory of God only where God has made a place for him, and the New Testament names that place as Christ.\n\nMoses’ request, though it could not be granted in the way he asked, was not wasted. The Lord arranges for a real encounter on the mountain in the same place where the covenant had been given. The details are concrete: a spot, a stone, a position, and the Lord’s own care that Moses should be in the right place when the glory passes. Revelation here is both a gift and an arrangement, and the Lord supplies both the sight and the shelter.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "צוּר (tsur) — rock",
+          "explanation": "The noun names a rock mass or crag, and it is a common title for God as a refuge and a stable ground. Here the rock is a physical place on the mountain, and the later poetry of Israel took its imagery from it. Moses himself sings of the Lord as the Rock whose work is perfect.",
+          "scriptureReferences": [
+            "Deuteronomy 32:4",
+            "Psalm 62:2"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 33:22",
+      "bibleText": "And it shall come to pass, while my glory passeth by, that I will put thee in a clift of the rock, and will cover thee with my hand while I pass by:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Psalm 17:8",
+        "Psalm 91:4",
+        "Isaiah 51:16",
+        "1 Kings 19:11",
+        "Colossians 3:3"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The picture is vivid and tender. As the glory passes, the Lord will place Moses “in a clift of the rock” and cover him “with my hand while I pass by.” The cleft is a narrow opening in the mountainside, the sort of hollow that gives a man cover. The hand that covers him is the hand that had stretched out against Egypt and that wrote the tables, and now it serves as a canopy. The language is figurative, speaking of God in the terms of human action, and yet it is meant to convey real protection.\n\nThe protection is needed because of the one who is passing. Moses could not endure the unveiled presence, and the Lord does not let him face it. This is a picture of grace that recurs throughout the Bible: the sinner hidden from a consuming holiness by a covering that the holy one himself provides. The psalmist asks to be hidden in the shadow of God’s wings (Psalm 17:8), and he declares that the Lord will cover him with his feathers (Psalm 91:4).\n\nThe same mountain, centuries later, will hold another prophet in a cave when the Lord passes by. Elijah stands at the entrance in his discouragement and hears not wind, earthquake or fire, but a still small voice (1 Kings 19:9-13). The two scenes share an interest in the way God reveals himself to a servant in distress. The Lord comes close, he shields the servant, and what the servant receives is word and presence. The covering that sheltered Moses finds its fullest expression when Christ becomes the one in whom his people are hidden from judgment (Colossians 3:3).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "נִקְרַת הַצּוּר (niqrat hatsur) — cleft of the rock",
+          "explanation": "The noun is a rare one for a fissure or crevice in rock, formed from a verb meaning to gouge out. It occurs only here and in Isaiah’s picture of people fleeing in terror from the Lord’s majesty. The Lord’s use of it sets a place of safety in the very mountain that quaked at his coming, and Moses stands in the gap that God has prepared for him.",
+          "scriptureReferences": [
+            "Isaiah 2:21",
+            "Exodus 19:18"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 33:23",
+      "bibleText": "And I will take away mine hand, and thou shalt see my back parts: but my face shall not be seen.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 34:5",
+        "John 1:14",
+        "1 Corinthians 13:12",
+        "1 John 3:2",
+        "Revelation 22:4"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The chapter ends with a final promise and a final limit. “I will take away mine hand, and thou shalt see my back parts: but my face shall not be seen.” After the glory has passed, the hand will be lifted and Moses will look. The expression “back parts” is the language of picture, since God is spirit and has no body. It means that Moses will perceive what the glory has left behind, the afterglow of a presence that was too bright to be seen directly, and not the full shining of it. The word can also describe what lies behind, which suggests the trail of the Lord’s passing.\n\nThe final clause repeats verse 20: “my face shall not be seen.” The chapter is constructed with care. Moses asks for more than he can have, and he is granted something real and specific. Nothing in the answer lowers the dignity of God or promises what a sinner cannot bear. Yet what Moses is given is sufficient. The very next scene will present him again on Sinai with fresh tablets, hearing the name declared at last, and the fulfillment of this promise belongs to that passage.\n\nThe chapter has moved from a God who says he will not go up among his people to a God who stands beside his servant on a rock. It ends with a revelation that keeps the Lord’s majesty intact while drawing him close. The New Testament carries the movement to its goal. The Word became flesh, and the apostles beheld his glory, full of grace and truth (John 1:14), and the believer who now sees only in part will see face to face when the Lord appears (1 Corinthians 13:12; 1 John 3:2; Revelation 22:4).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אֲחֹרָי (achorai) — my back parts",
+          "explanation": "The form is plural, with the suffix for “my,” and it names what is behind or after. The word is used for the rear of a structure and for what follows after an event. Applied to the Lord, it does not give him a body. It describes the aftermath of his passing, a view that Moses can bear because it comes after the unveiled glory has gone by.",
+          "scriptureReferences": [
+            "Exodus 26:12",
+            "1 Kings 7:25"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    }
+  ],
+  "symbols": [],
+  "charts": [],
+  "images": [],
+  "crossReferences": [
+    "Exodus 32:34",
+    "Exodus 34:6",
+    "Numbers 12:8",
+    "Deuteronomy 31:6",
+    "John 1:18",
+    "Hebrews 13:13",
+    "Romans 9:15"
+  ],
+  "relatedConnections": [
+    {
+      "sourceText": "Exodus 33:11",
+      "relatedText": "Numbers 12:6-8",
+      "sources": []
+    },
+    {
+      "sourceText": "Exodus 33:19",
+      "relatedText": "Romans 9:14-16",
+      "sources": []
+    },
+    {
+      "sourceText": "Exodus 33:20-23",
+      "relatedText": "John 1:14-18",
+      "sources": []
+    }
+  ],
+  "teachingNotes": {
+    "openingQuestion": "Would you rather reach every promise God has made, or have God himself beside you on the road?",
+    "mainPoint": "The Lord removes his presence from a sinning people in order to spare them, and he restores it in answer to a mediator’s plea, because God’s company matters more than any gift he gives.",
+    "keyVerses": [
+      "Exodus 33:11",
+      "Exodus 33:14",
+      "Exodus 33:19",
+      "Exodus 33:20"
+    ],
+    "importantTerms": [
+      "stiffnecked",
+      "tent of meeting",
+      "face to face",
+      "presence",
+      "glory",
+      "goodness"
+    ],
+    "discussionQuestions": [
+      "Why does God say he will not go up among the people, and how is that protective?",
+      "What does the removal of ornaments show about the first stage of repentance?",
+      "How can Moses speak with God face to face in verse 11 while verse 20 says no one can see his face?",
+      "Why does Moses refuse to go without the Lord’s presence, even though the land is promised?",
+      "What does the cleft of the rock teach about how a sinful person can stand before God?"
+    ],
+    "commonMisunderstandings": [
+      "Face to face does not mean Moses saw God’s unveiled form; the same chapter says no man can do that and live.",
+      "God’s freedom in showing mercy in verse 19 is no sign of arbitrariness; in this setting it answers the people’s sin with grace they did not earn.",
+      "The tent outside the camp is not the tabernacle described later; it is a provisional place of meeting used until the sanctuary was built."
+    ],
+    "emphasis": "Show how the chapter moves from refusal to promise by way of intercession, and keep the two statements about God’s face side by side. Then point to Christ, who makes the invisible God known and in whom believers are hidden.",
+    "closingAppeal": "Seek the Lord where he can be found, even if that means going outside the camp, and ask him for his presence above every other gift."
+  },
+  "evangelisticNotes": {
+    "mainDoctrinalTheme": "Sinners cannot stand before a holy God by their own merit, yet he provides a mediator and a shelter so that his presence can remain with those who turn to him.",
+    "keyBibleTexts": [
+      "Exodus 33:14",
+      "Exodus 33:19",
+      "John 1:18",
+      "Hebrews 7:25"
+    ],
+    "flow": [
+      "Israel sinned and lost the nearness of God, and the loss was felt as grief.",
+      "Those who wanted the Lord had to go outside the camp to find him.",
+      "Moses pleaded for the people and was heard on the ground of God’s own grace.",
+      "No one can see God’s face and live, so God covered his servant in the rock.",
+      "In Christ, God has made himself known, and the believer is hidden in him and invited to draw near."
+    ],
+    "simpleIllustrations": [
+      "A child who has done wrong may find the parent’s silence harder than any punishment; Israel felt that silence when the Lord withdrew.",
+      "A traveler on a mountain road would rather have a guide beside him than a map in his pocket; Moses wanted the Lord himself and not just directions."
+    ],
+    "appealQuestion": "Will you ask the Lord to go with you, and will you trust the shelter he has provided?",
+    "cautions": [
+      "Do not teach that God changes his character when people pray; the chapter shows him acting on grace he has always possessed.",
+      "Do not claim that Moses saw God’s unveiled face; the text says he saw only what followed the glory’s passing.",
+      "Do not treat the tent outside the camp as proof that God now lives only outside the church; it describes a temporary arrangement after sin."
+    ],
+    "sources": []
+  },
+  "reflectionQuestions": [
+    "Do I feel the loss when God seems distant, or do I get used to it?",
+    "What ornaments, comforts or habits do I need to put aside to seek him more honestly?",
+    "Whom am I praying for as boldly as Moses prayed for Israel?",
+    "Would I choose the company of God over the gifts of God if I had to choose?",
+    "How does the shelter of Christ change the way I think about standing before a holy God?"
+  ],
+  "sources": []
+}

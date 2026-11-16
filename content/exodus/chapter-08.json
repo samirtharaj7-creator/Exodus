@@ -1,0 +1,1776 @@
+{
+  "chapterNumber": 8,
+  "title": "Frogs, Lice, Flies, and a Hardened Heart",
+  "summary": "The Lord sends frogs, lice, and flies on Egypt, sets Goshen apart, silences the magicians, and exposes Pharaoh’s broken promises and refused compromises.",
+  "historicalContext": "The Nile has run with blood for seven days (7:25), and Egypt’s life-giving river has become a source of death. Chapter 8 carries the contest into the homes, bodies, and fields of the Egyptians. Frogs were linked in Egyptian religion with Heqet, a goddess of birth and fruitfulness; insects swarmed out of the soil and the air after the annual flood; and Egypt’s priestly magicians, keepers of sacred texts and spells, still claimed access to divine power. Pharaoh himself was hailed as the guardian of cosmic order. Israel lived apart in Goshen, the eastern Delta pasture granted in Joseph’s day (Genesis 45:10; 47:6), and animal sacrifice of the kind Israel practised would have offended neighbours who revered certain animals. Against this background each plague strikes at something Egypt trusted, and each negotiation shows a king bargaining to keep slaves he cannot afford to lose.",
+  "literaryContext": "The chapter holds three plagues: frogs (8:1-15), lice or gnats (8:16-19), and flies (8:20-32). They complete the first cycle of three and open the second, and the cycles follow a pattern: the first plague of each set comes with a morning warning at the water, the second with a warning at the palace, and the third with no warning at all. In the English Bible 8:1-4 corresponds to Hebrew 7:26-29, so verse numbers differ in Hebrew editions. The narrative tightens as it goes. The magicians imitate the frogs, fail at the lice, and vanish from the flies. Pharaoh moves from asking for prayer, to bargaining over terms, to breaking his word twice. A new element appears in verse 22, where God separates Goshen from Egypt, a distinction that will mark the plagues to come (9:4, 26; 10:23; 11:7). Each episode ends with Pharaoh’s heart unmoved, and twice the text says he hardened it himself (8:15, 32).",
+  "themes": [
+    "The Lord’s sovereignty over creation and Egypt’s gods",
+    "Pharaoh hardening his own heart against mercy",
+    "The limit of counterfeit power: “the finger of God”",
+    "God’s distinction between His people and Egypt",
+    "Compromise refused for the sake of true worship",
+    "Moses as intercessor for his enemy"
+  ],
+  "outline": [
+    {
+      "range": "8:1-7",
+      "title": "Frogs from the River",
+      "summary": "God warns Pharaoh and then fills Egypt with frogs through Aaron’s outstretched rod, and the magicians add to the plague by imitating it."
+    },
+    {
+      "range": "8:8-15",
+      "title": "A Promise Made and Broken",
+      "summary": "Pharaoh begs for prayer and promises release; Moses lets him set the time, the frogs die at God’s word, and Pharaoh hardens his heart when relief comes."
+    },
+    {
+      "range": "8:16-19",
+      "title": "Lice from the Dust and the Finger of God",
+      "summary": "Without warning the dust becomes lice; the magicians fail and confess divine power, but Pharaoh will not listen."
+    },
+    {
+      "range": "8:20-24",
+      "title": "Flies on Egypt, Rest in Goshen",
+      "summary": "God announces swarms of flies, sets Goshen apart so that Pharaoh may know Him, and ruins the land of Egypt while sparing His people."
+    },
+    {
+      "range": "8:25-32",
+      "title": "Compromises Refused, Deceit Repeated",
+      "summary": "Pharaoh offers to let Israel sacrifice within Egypt, then not far away; Moses insists on God’s terms, prays, and the flies vanish, yet Pharaoh hardens his heart again."
+    }
+  ],
+  "verses": [
+    {
+      "verse": "Exodus 8:1",
+      "bibleText": "And the LORD spake unto Moses, Go unto Pharaoh, and say unto him, Thus saith the LORD, Let my people go, that they may serve me.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 5:1-2",
+        "Exodus 4:22-23",
+        "Exodus 7:16",
+        "Romans 6:22"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Seven days after the Nile turned to blood (7:25), the Lord sends Moses back to the palace with the same demand. “Go unto Pharaoh” places this second meeting indoors, in the king’s own court, rather than at the riverbank where the first plague was announced (7:15). Nothing in the command has softened. God does not lower His terms because Pharaoh has already refused once; the word comes again in identical form: “Let my people go, that they may serve me.”\n\nThe phrase “Thus saith the LORD” is the formula of a herald who carries a king’s message. Pharaoh had asked, “Who is the LORD, that I should obey his voice?” (5:2), and every repetition of the divine name answers that question in public. Pharaoh calls Israel his labour force; God calls them “my people.” The claim of ownership is the heart of the conflict. The Hebrews are not Egypt’s property on loan to their God; they belong to the Lord, who has come to reclaim them (4:22-23).\n\nThe purpose clause matters just as much. Israel is to be released “that they may serve me.” The same Hebrew verb describes the forced service Egypt exacted (1:13-14) and the worship Israel will offer God. The exodus is a change of masters, from a tyrant who crushes to a Lord who redeems. Paul uses the same logic when he says that believers, freed from sin, have become servants of righteousness and of God (Romans 6:17-22). Freedom in Scripture is never aimless; it is freedom to worship. The repeated demand also reveals the patience of God. Each new message is a fresh opportunity for Pharaoh to obey before the next blow falls.\n\nReaders with a Hebrew Bible will find this verse numbered 7:26, since Hebrew chapter 7 runs on for four more verses and chapter 8 there has only twenty-eight. The English numbering is followed throughout this study.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וְיַעַבְדֻנִי (veya‘avduni) — that they may serve me",
+          "explanation": "From the verb ‘avad, to work or serve. In Exodus 1:13-14 the related noun and verb describe the bitter labour Egypt imposed; here the same word names Israel’s service to God, which includes sacrifice, feast, and obedience. The book turns on this contrast between two kinds of service. Later the tabernacle work is called service as well, and Jesus echoes the principle that no one can serve two masters.",
+          "scriptureReferences": [
+            "Exodus 1:14",
+            "Exodus 3:12",
+            "Matthew 6:24"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 8:2",
+      "bibleText": "And if thou refuse to let them go, behold, I will smite all thy borders with frogs:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Psalm 78:45",
+        "Psalm 105:30",
+        "Jeremiah 18:7-8",
+        "Exodus 9:2-3"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "For the first time in the plague narrative the threat is stated as a condition: “if thou refuse to let them go.” The door is open. Pharaoh is not told that the frogs will certainly come, only that they will come if he persists. God’s warnings are genuine offers; the outcome depends on the king’s response, and that response is his own (compare Jeremiah 18:7-10).\n\n“I will smite all thy borders with frogs.” The word translated smite is the language of a blow struck in battle, and “borders” stands for the whole territory enclosed by them. The weapon is surprising. Pharaoh commanded chariots and archers, yet the Lord attacks him with small amphibians. Frogs were common along the Nile, and Egyptians associated them with Heqet, a goddess pictured with a frog’s head and linked with birth and fertility. The creature that symbolised life and increase will become a plague that defiles every room. God does not need an army to humble a king; ordinary creatures under His command are enough. Psalm 78:45 recalls the event as frogs that “destroyed” Egypt, a reminder that this was far more than a nuisance.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "צְפַרְדְּעִים (tsefarde‘im) — frogs",
+          "explanation": "This word occurs in the Old Testament only in the account of this plague and in the two psalms that recall it. The Greek Old Testament renders it batrachoi, and Revelation 16:13 uses the same Greek word when it describes three unclean spirits “like frogs” coming from the mouths of the dragon, the beast, and the false prophet, spirits that work deceptive signs. The Exodus plague thus supplies imagery for the final conflict between God and counterfeit power.",
+          "scriptureReferences": [
+            "Psalm 105:30",
+            "Revelation 16:13-14"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 8:3",
+      "bibleText": "And the river shall bring forth frogs abundantly, which shall go up and come into thine house, and into thy bedchamber, and upon thy bed, and into the house of thy servants, and upon thy people, and into thine ovens, and into thy kneadingtroughs:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 1:20-21",
+        "Exodus 1:7",
+        "Leviticus 11:10-12",
+        "Ecclesiastes 10:20"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“The river shall bring forth frogs abundantly.” The verb describes swarming, teeming life. It is the word used in Genesis 1:20-21 when God told the waters to bring forth living creatures, and in Exodus 1:7 when Israel “increased abundantly” in Egypt. The echoes are pointed. Pharaoh’s predecessors feared the swarming Hebrews and tried to drown their sons in this very river; now the Nile swarms against Egypt itself. The creation blessing of fruitfulness has turned into a judgment of excess.\n\nThe list of places is meant to be read slowly: house, bedchamber, bed, servants’ houses, people, ovens, kneadingtroughs. The frogs move from the public spaces into the most private and the most necessary. A king’s bedchamber was the place of rest and security, guarded from intruders, yet nothing can keep these intruders out. Ovens and kneading bowls are the means of daily bread; frogs in the dough and on the baking surfaces would make every meal repulsive and unclean.\n\nThe plague deliberately begins with Pharaoh. “Thine house” and “thy bedchamber” come before the houses of the servants and the people. The ruler who hardened his heart will feel the judgment personally. Yet the order also shows how a nation shares the consequences of its leader’s choices; the people suffer because their king refuses.\n\nFor Israel, which would later learn that swarming water creatures without fins and scales were unclean (Leviticus 11:10-12), the image of frogs on beds and in bread would speak of defilement as well as discomfort. Egypt’s homes are being filled with what God’s law would treat as unfit, while the God who rules the river shows that its gifts are His to give or to turn.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "שָׁרַץ (sharats) — bring forth abundantly",
+          "explanation": "To swarm or teem, used of the prolific multiplication of small creatures. It appears in the creation account for the waters teeming with life and in Exodus 1:7 for Israel’s growth. Applied here to the Nile and its frogs, it shows the Creator directing the same power of increase against the oppressor. Context, not the root alone, determines whether swarming is blessing or plague.",
+          "scriptureReferences": [
+            "Genesis 1:21",
+            "Exodus 1:7",
+            "Genesis 9:7"
+          ]
+        },
+        {
+          "term": "חֲדַר מִשְׁכָּבְךָ (chadar mishkavkha) — thy bedchamber",
+          "explanation": "Literally the room of thy lying down. The phrase appears in only a few other places, often where a king’s private chamber proves vulnerable: Ishbosheth was murdered on his bed in his bedchamber, and Elisha could report what the Syrian king spoke in his. Pharaoh’s inner room is equally open to the Lord.",
+          "scriptureReferences": [
+            "2 Samuel 4:7",
+            "2 Kings 6:12"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 8:4",
+      "bibleText": "And the frogs shall come up both on thee, and upon thy people, and upon all thy servants.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 8:21",
+        "Exodus 9:14",
+        "Isaiah 2:11-12",
+        "Daniel 4:37"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“And the frogs shall come up both on thee, and upon thy people, and upon all thy servants.” The final line of the warning narrows from rooms to bodies. The frogs will not stay on floors and tables; they will climb onto the king himself. Royal dignity offers no shelter. The divine-born ruler of Egypt, whose person was treated as sacred, will have frogs crawling over him like any peasant.\n\nThe threefold sequence, Pharaoh, people, servants, repeats the pattern of verse 3 and stresses that no level of society escapes. The court officials who carried out Pharaoh’s policies and the people who benefited from slave labour share his discomfort. Later plagues will draw a sharp line between Israel and Egypt; here the line runs between those under Pharaoh’s rule and the God who sends the frogs. The warning ends abruptly, leaving Pharaoh to weigh it. Scripture repeatedly shows the Lord bringing down those who exalt themselves, and a king humbled by frogs is an early lesson in that truth (Daniel 4:37).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "יַעֲלוּ (ya‘alu) — shall come up",
+          "explanation": "The ordinary verb for going up or ascending, used three times in verses 3-6 for the frogs’ movement from the river onto the land and onto people. The repetition gives the scene a sense of relentless advance. The same verb will describe Israel going up out of Egypt, a quiet contrast between the plague that rises against Egypt and the people who will rise out of it.",
+          "scriptureReferences": [
+            "Exodus 8:6",
+            "Exodus 13:18"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 8:5",
+      "bibleText": "And the LORD spake unto Moses, Say unto Aaron, Stretch forth thine hand with thy rod over the streams, over the rivers, and over the ponds, and cause frogs to come up upon the land of Egypt.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 7:19",
+        "Exodus 7:1-2",
+        "Exodus 4:17",
+        "Numbers 21:8-9"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The narrator moves straight from the warning to the instruction for carrying it out, leaving Pharaoh’s silence to speak for itself. Moses relays God’s command to Aaron, keeping the arrangement set out earlier: Moses stands in the place of God to Pharaoh, and Aaron speaks and acts as his prophet (7:1-2). The chain of authority is clear. The power belongs to the Lord; Moses receives the word; Aaron performs the visible act.\n\nAaron is to stretch his hand with the rod “over the streams, over the rivers, and over the ponds.” The three terms cover the main Nile channels, the irrigation canals branching from them, and the standing pools left by the floodwaters. Every source of water in Egypt is included, just as in the first plague (7:19). The frogs will not come from one stretch of river where natural conditions might explain them; they will rise from the whole water system at a signal.\n\nThe rod itself is the same staff that became a serpent and struck the Nile (4:2-4; 7:20). It had no power of its own. In the hand of an obedient servant it became the visible sign that God was acting, much as later the brazen serpent or the waters of Jordan served as signs of divine power without containing it (Numbers 21:8-9; 2 Kings 5:14).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "יְאֹרִים … אֲגַמִּים (ye’orim … agammim) — rivers … ponds",
+          "explanation": "Ye’or is an Egyptian loanword for the Nile, used in the plural for its branches and canals in the Delta. Agammim are pools or marshes, standing water left by the inundation. Together with the word for streams, they describe every kind of water in Egypt. Isaiah uses the same vocabulary when he foretells the drying of Egypt’s canals and reed pools in judgment.",
+          "scriptureReferences": [
+            "Isaiah 19:6",
+            "Exodus 7:19"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 8:6",
+      "bibleText": "And Aaron stretched out his hand over the waters of Egypt; and the frogs came up, and covered the land of Egypt.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 6:6",
+        "Exodus 14:21",
+        "Psalm 105:30",
+        "Isaiah 53:1"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“And Aaron stretched out his hand over the waters of Egypt; and the frogs came up, and covered the land of Egypt.” The fulfilment is reported in one brief sentence, which itself is part of the message. God speaks, the servant obeys, and the result follows at once. There is no struggle, delay, or partial success. Whatever happened in Pharaoh’s presence in the meantime, the narrator passes over it, assuming the reader can guess the king’s answer.\n\nIn Hebrew the word frog here is singular: literally, “the frog came up and covered the land.” Hebrew often uses a singular noun for a mass of creatures, but the effect is vivid. The frogs are so many that they merge into one creeping body spread over the country. “Covered” is the language of a flood, used later of the sea covering Pharaoh’s chariots (14:28) and of locusts covering the face of the earth (10:5, 15). The land disappears under the plague.\n\nThe outstretched hand will become a signature of the exodus. Aaron stretches his hand here; Moses will stretch his over the sea (14:16, 21); and God describes the whole deliverance as the work of “a stretched out arm” (6:6). Behind the servant’s hand stands the hand of the Lord, who brings His people out with power. The same image is applied to the Messiah’s saving work in Isaiah, where the arm of the Lord is revealed in the suffering Servant (Isaiah 53:1).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַתְּכַס (vattekhas) — and covered",
+          "explanation": "From kasah, to cover or conceal. The verb paints the frogs as a blanket hiding the ground. Exodus uses it again for the locusts that cover the earth so that it cannot be seen and for the Red Sea waters that cover the Egyptian army. The repeated vocabulary links the early plagues to the final judgment at the sea.",
+          "scriptureReferences": [
+            "Exodus 10:5",
+            "Exodus 14:28",
+            "Exodus 15:5"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 8:7",
+      "bibleText": "And the magicians did so with their enchantments, and brought up frogs upon the land of Egypt.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 7:11",
+        "2 Timothy 3:8-9",
+        "2 Thessalonians 2:9-10",
+        "Revelation 16:13-14",
+        "Deuteronomy 13:1-3"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“And the magicians did so with their enchantments, and brought up frogs upon the land of Egypt.” For the third time Pharaoh’s experts answer a sign with an imitation (7:11, 22). The irony is plain. Egypt is already overrun with frogs, and the best its religious specialists can do is produce more of them. They can add to the misery; they cannot relieve it. Not one of them offers to send the frogs back to the river. Their display may have reassured Pharaoh that Moses had done nothing unique, but it left his bed no less crowded.\n\nHow the magicians achieved their effect is not explained. Some suppose skilful manipulation, since frogs were everywhere and could easily be gathered; others take the text at face value as a display of real supernatural power from a source opposed to God. Scripture elsewhere recognises that deceptive spiritual powers can work signs to keep people from the truth. Paul names the Egyptian magicians as Jannes and Jambres, who “withstood Moses” and are a pattern for those who resist the truth in the last days (2 Timothy 3:8). He warns of lying wonders that accompany the final deception (2 Thessalonians 2:9), and Revelation describes spirits like frogs working miracles to gather the world to battle against God (Revelation 16:13-14).\n\nThe great controversy behind the plagues is therefore more than a contest between two nations. It sets the living God against counterfeit power that mimics His works without sharing His character. The test of such power is visible here: it cannot heal, restore, or save. When the time comes to remove the plague, Pharaoh will have to call for the servants of the Lord.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "חַרְטֻמִּים (chartummim) — magicians",
+          "explanation": "A term apparently borrowed from Egyptian, referring to priestly scholars who studied sacred writings and practised ritual spells. The same word describes the specialists in Pharaoh’s court in Joseph’s day, who could not interpret the king’s dreams, and the Babylonian wise men in Daniel. In each case they fail where the true God’s servant succeeds.",
+          "scriptureReferences": [
+            "Genesis 41:8",
+            "Daniel 2:10-11"
+          ]
+        },
+        {
+          "term": "בְּלָטֵיהֶם (belateihem) — with their enchantments",
+          "explanation": "From a root meaning secrecy; the phrase means by their secret arts. Exodus 7:11 uses a closely related form. The word stresses hidden, esoteric technique as opposed to the open word of the Lord spoken through Moses before witnesses. Israel was later forbidden to practise such arts, because God’s people were to listen to His prophet instead.",
+          "scriptureReferences": [
+            "Exodus 7:22",
+            "Deuteronomy 18:10-15"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 8:8",
+      "bibleText": "Then Pharaoh called for Moses and Aaron, and said, Intreat the LORD, that he may take away the frogs from me, and from my people; and I will let the people go, that they may do sacrifice unto the LORD.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 5:2",
+        "Exodus 9:27-28",
+        "Psalm 78:34-37",
+        "Acts 8:24"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“Then Pharaoh called for Moses and Aaron.” The king who said he did not know the Lord (5:2) now asks His servants to pray to Him. “Intreat the LORD” uses the covenant name, the very name Pharaoh had dismissed. Something has shifted. His magicians could multiply frogs but could not remove a single one, and Pharaoh recognises that only the God who sent the plague can end it. In asking for intercession he concedes, at least in words, that the Lord is real and powerful and that Egypt’s gods cannot help.\n\nThe request is personal before it is national: “that he may take away the frogs from me, and from my people.” Then comes the promise: “I will let the people go, that they may do sacrifice unto the LORD.” For the first time Pharaoh agrees to the demand. On its face this is a full concession, matching the request of 5:1-3 for a feast and sacrifice in the wilderness.\n\nThe rest of the chapter shows how much such words are worth. Pharaoh’s promise is made under pressure, while the frogs are on his bed. It is a bargain to escape discomfort, not a surrender to God’s will. Scripture often records this kind of repentance of convenience: Israel in the wilderness sought God when He slew them and then “lied unto him with their tongues” (Psalm 78:34-37). Real repentance changes the direction of the life; Pharaoh’s merely changes his tone for a day. Even so, his request gives the Lord an occasion to show that the end of a plague, as much as its beginning, is in His hand.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הַעְתִּירוּ (ha‘tiru) — intreat",
+          "explanation": "From ‘atar, to pray or plead earnestly, a verb used especially of intercession that God hears. It recurs through the plague narrative whenever Pharaoh asks Moses to pray (8:28; 9:28; 10:17). Isaac “intreated the LORD” for barren Rebekah and was answered. The irony is that the oppressor must ask the oppressed to pray for him.",
+          "scriptureReferences": [
+            "Genesis 25:21",
+            "Exodus 10:17-18"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 8:9",
+      "bibleText": "And Moses said unto Pharaoh, Glory over me: when shall I intreat for thee, and for thy servants, and for thy people, to destroy the frogs from thee and thy houses, that they may remain in the river only?",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Matthew 5:44",
+        "1 Kings 18:36-37",
+        "Judges 7:2",
+        "1 Timothy 2:1-2"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“Glory over me” is a courteous idiom, roughly “Have the honour of deciding over me,” or as some translations put it, “I leave to you the honour of setting the time.” Moses yields to the king the privilege of naming the hour. The gesture carries both humility and confidence. Moses does not gloat over a humbled ruler; he lets Pharaoh keep his dignity. Yet he is also so sure of God’s power that he allows the opponent to set the conditions of the test.\n\n“When shall I intreat for thee?” The point of the offer is evidential. If Moses chose the time, Pharaoh might suspect that he had simply waited for the frogs to die off naturally. If Pharaoh chooses it, the removal will plainly come from the Lord at the moment the king himself specified. The answer to prayer becomes a sign.\n\nMoses lists the beneficiaries carefully: “for thee, and for thy servants, and for thy people,” and he defines the result: the frogs will be destroyed from the houses and “remain in the river only.” God does not abolish frogs from Egypt; He returns them to their proper place. The plague consisted in creatures out of order, and the remedy restores the boundary that God set at creation. Moses’ readiness to pray for the man who had oppressed his people also anticipates the teaching of Christ: “pray for them which despitefully use you” (Matthew 5:44).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הִתְפָּאֵר עָלַי (hitpa’er ‘alai) — glory over me",
+          "explanation": "The verb pa’ar in this reflexive form means to take glory or honour to oneself; with ‘al it can mean to boast over someone, as when God warned that Israel might vaunt itself against Him in Gideon’s day, or when Isaiah asks whether the axe shall boast against the one who swings it. Here the idiom is softened into polite deference. The Greek Old Testament paraphrases it as “appoint for me.”",
+          "scriptureReferences": [
+            "Judges 7:2",
+            "Isaiah 10:15"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 8:10",
+      "bibleText": "And he said, To morrow. And he said, Be it according to thy word: that thou mayest know that there is none like unto the LORD our God.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 15:11",
+        "Deuteronomy 4:35",
+        "Isaiah 46:9",
+        "Jeremiah 10:6",
+        "Matthew 8:27"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“And he said, To morrow.” Pharaoh’s answer is curious. Why not ask for immediate relief? Perhaps he hoped the frogs would vanish on their own before then, so that he could avoid owing anything to the Hebrews’ God. Perhaps the phrase means “by tomorrow,” setting a firm deadline. Either way, Pharaoh accepts another night with the frogs, and the delay makes the test clearer: the removal will come at a fixed time that the king himself has chosen.\n\nMoses accepts at once: “Be it according to thy word.” He has no fresh instruction from God that we read of, yet he commits himself to a specific outcome. This is faith acting on the known character and purpose of God. The Lord had already said that the plagues would make Him known, and Moses trusts that He will honour a sign designed for that end.\n\nThe purpose is stated plainly: “that thou mayest know that there is none like unto the LORD our God.” This is the confession that runs through Israel’s worship. At the sea Israel will sing, “Who is like unto thee, O LORD, among the gods?” (15:11). Moses will later tell the nation that the Lord did these things so that they might know there is none else beside Him (Deuteronomy 4:35). The incomparability of God is the central lesson of the plagues. Egypt worshipped many gods tied to river, sun, and fertility; the Lord shows that He governs all of these and is unlike every one of them.\n\nThe New Testament carries the same truth forward. There is one God and one Mediator (1 Timothy 2:5), and the works of Jesus, done at a word and at a set time, led people to ask, “What manner of man is this?” (Matthew 8:27). Pharaoh is offered knowledge of the true God through a timed answer to prayer. Whether he receives it depends on what he does when the frogs are gone.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אֵין כַּיהוָה אֱלֹהֵינוּ (’ein kaYHWH ’Eloheinu) — none like unto the LORD our God",
+          "explanation": "A formula of incomparability: literally, there is none as the LORD our God. The same confession appears in the Song of the Sea, in Hannah’s prayer, and in David’s prayer after the covenant promise. It does not merely rank Israel’s God first among many; it sets Him in a category of His own as Creator and Redeemer. Pharaoh will hear the phrase again in 9:14.",
+          "scriptureReferences": [
+            "1 Samuel 2:2",
+            "2 Samuel 7:22",
+            "Exodus 9:14"
+          ]
+        },
+        {
+          "term": "לְמָחָר (lemachar) — to morrow",
+          "explanation": "Literally for tomorrow, possibly meaning by tomorrow. Exodus repeatedly fixes divine acts to the next day (8:23; 9:5, 18; 10:4), giving people time to respond and making the event unmistakably God’s doing. The fixed day removes any appeal to chance.",
+          "scriptureReferences": [
+            "Exodus 9:5",
+            "Joshua 3:5"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 8:11",
+      "bibleText": "And the frogs shall depart from thee, and from thy houses, and from thy servants, and from thy people; they shall remain in the river only.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 8:3-4",
+        "Job 38:8-11",
+        "Psalm 104:9"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses spells out the promise in terms that mirror the plague announcement. The frogs that were threatened against “thee … thy houses … thy servants … thy people” (8:3-4) will now depart from each in turn. Every place the judgment touched, the mercy will reach. God’s relief is as complete as His stroke.\n\nThe closing phrase repeats verse 9: “they shall remain in the river only.” The Nile is not cursed forever, nor are its creatures removed from existence. The frogs simply return to the waters where they belong. Pharaoh will be able to see frogs in the river every day and remember who sent them out and who called them back. The boundary of creation is restored by the Creator’s word, a small picture of the order that God brings wherever His will is done.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "רַק בַּיְאֹר (raq bay’or) — in the river only",
+          "explanation": "Raq is a restrictive particle: only, nothing beyond. The repetition of the phrase in verses 9 and 11 stresses that the plague will end exactly where God sets the limit. Scripture describes God setting bounds for the sea that it may not pass, and the same Lord fixes the bounds of the frogs.",
+          "scriptureReferences": [
+            "Jeremiah 5:22",
+            "Proverbs 8:29"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 8:12",
+      "bibleText": "And Moses and Aaron went out from Pharaoh: and Moses cried unto the LORD because of the frogs which he had brought against Pharaoh.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 14:10",
+        "Exodus 32:11",
+        "1 Kings 18:36-38",
+        "James 5:16-18"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“And Moses and Aaron went out from Pharaoh: and Moses cried unto the LORD.” The intercession happens away from the palace, in private, between the servant and his God. There is no ritual display for Pharaoh to watch. Moses goes out and prays.\n\nThe verb “cried” is strong. It describes an urgent call for help, the same word used for Israel’s cry under bondage (3:7, 9) and for the people’s cry at the sea (14:10). Moses does not treat the outcome as automatic just because he has announced it. He has put God’s name on the line by promising relief at a fixed time, and he pleads earnestly that the Lord will honour it. Up to this point Moses has acted under explicit commands; here he has taken a step of faith and now brings it to God in prayer. This is the first of many intercessions that will mark his ministry, culminating in his pleas for sinful Israel (32:11-14, 31-32; Numbers 14:13-19).\n\nThe phrase “because of the frogs which he had brought against Pharaoh” is slightly ambiguous in Hebrew. It may mean the frogs the Lord had brought on Pharaoh, or the matter of the frogs that Moses had arranged with Pharaoh. Either reading keeps the focus on God’s control: He sent the frogs, and He alone will remove them. Elijah would later stand in a similar place, having staked a public outcome on prayer, and the God who answered by fire honoured His servant’s word (1 Kings 18:36-38). James draws on Elijah to show that the earnest prayer of a righteous person has great effect (James 5:16-18).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיִּצְעַק (vayyits‘aq) — and cried",
+          "explanation": "From tsa‘aq, to cry out for help, often in distress. Elsewhere in Exodus the word is used for the outcry of the oppressed that God hears and for Israel’s terror at the sea. Applied to Moses here, it marks intense, urgent prayer rather than routine petition. The Psalms use it of those who cried to the Lord in trouble and were delivered.",
+          "scriptureReferences": [
+            "Exodus 3:7",
+            "Psalm 107:6"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 8:13",
+      "bibleText": "And the LORD did according to the word of Moses; and the frogs died out of the houses, out of the villages, and out of the fields.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 10:14",
+        "Psalm 145:18-19",
+        "1 John 5:14-15"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“And the LORD did according to the word of Moses.” The sentence is astonishing in its simplicity. The Creator of heaven and earth acts according to the word of a man who prays. Moses’ word was not a spell that compelled God; it was a request offered in faith and in line with God’s revealed purpose, and God chose to honour it. Joshua 10:14 records a similar day when the Lord “hearkened unto the voice of a man.”\n\nThe frogs died “out of the houses, out of the villages, and out of the fields.” The middle word may mean courtyards, the open spaces attached to houses, and the list moves outward from indoor rooms to enclosed yards to open country. Every region that the frogs invaded is cleared. Yet the relief comes by death, not by a return to the river. The frogs do not hop back to the Nile; they die where they are. Mercy has arrived, but the consequences remain visible.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "חֲצֵרֹת (chatserot) — villages",
+          "explanation": "This plural noun can mean settlements without walls or the courtyards of houses and of the sanctuary. Here, set between houses and fields, it likely refers to the enclosed courtyards around Egyptian homes. The same word later names the courts of the tabernacle and temple, where God’s people gathered to worship.",
+          "scriptureReferences": [
+            "Psalm 84:2",
+            "Leviticus 25:31"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 8:14",
+      "bibleText": "And they gathered them together upon heaps: and the land stank.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 7:21",
+        "Exodus 5:21",
+        "Isaiah 34:3"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“And they gathered them together upon heaps: and the land stank.” The Egyptians are left to clean up the dead frogs themselves, raking them into piles. The Hebrew doubles the word for heaps, “heaps, heaps,” to convey enormous quantities. The same noun is a large dry measure, so the image may be of frogs piled by the bushel.\n\nThe stench is the lingering signature of the plague. The first plague ended with a stinking river (7:18, 21); the second ends with a stinking land. Earlier, Israel’s foremen had accused Moses of making them “abhorred,” literally made to stink, in Pharaoh’s eyes (5:21). Now it is Egypt that reeks, and the smell drifts into every street as a reminder of who has authority over the land.\n\nThe heaps also leave a warning. God’s deliverance from a judgment does not always erase its marks. Sin and rebellion leave consequences even after mercy is shown, and the stench should have kept Pharaoh mindful of what he had promised. Whether he would let that reminder shape his conduct is the question the next verse answers.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַתִּבְאַשׁ (vattiv’ash) — and stank",
+          "explanation": "From ba’ash, to stink or become odious. It describes the putrid Nile in the first plague and spoiled manna in the wilderness. In a figurative sense it means to become repugnant to someone, which is how the Israelite foremen used it of their standing with Pharaoh. The physical stench of Egypt answers that earlier complaint.",
+          "scriptureReferences": [
+            "Exodus 16:20",
+            "Exodus 5:21",
+            "Genesis 34:30"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 8:15",
+      "bibleText": "But when Pharaoh saw that there was respite, he hardened his heart, and hearkened not unto them; as the LORD had said.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Romans 2:4-5",
+        "Hebrews 3:15",
+        "Ecclesiastes 8:11",
+        "Isaiah 26:10",
+        "2 Peter 3:9"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“But when Pharaoh saw that there was respite, he hardened his heart.” The relief Pharaoh begged for becomes the occasion of his relapse. While the frogs were on his bed he promised release; once the pressure lifts, the promise evaporates. The verse exposes a pattern that recurs through the plagues and through human experience: mercy that is not received with gratitude becomes an opportunity for renewed resistance.\n\nThe statement is clear about who acts. “He hardened his heart.” The verb is causative and Pharaoh is its subject: he made his own heart heavy. Hebrew speaks of the heart as the centre of thought, will, and decision, and a heavy heart is one that is dull, unresponsive, unwilling to move. Pharaoh has seen God’s power, has acknowledged it in words, has received a timed answer to prayer, and still decides to keep Israel. Nothing in the text suggests that he wanted to obey but was prevented. He chose to break his word.\n\nThe narrator adds, “as the LORD had said.” God had foretold Pharaoh’s refusal (3:19; 4:21; 7:3-4). That foreknowledge did not compel the king. God knew the man and announced what he would do; Pharaoh fulfilled the prediction by his own free and repeated decisions. Where Exodus elsewhere says that God hardened Pharaoh’s heart, it describes God’s judicial response to a heart already set against Him. He kept presenting light, and the light that softens a willing heart confirms an unwilling one in its course. As the same sun melts wax and hardens clay, the identical mercy produced opposite effects in different hearts.\n\nPaul draws the lesson directly: those who despise “the riches of his goodness and forbearance and longsuffering” fail to see that God’s goodness leads to repentance, and by a hard and impenitent heart they store up wrath (Romans 2:4-5). Hebrews applies it to the believer as well: “To day if ye will hear his voice, harden not your hearts” (Hebrews 3:7-8, 15). Pharaoh’s heaviness of heart did not arrive in one moment. It was built by refusals like this one, each easier than the last.\n\nThe word “respite” deserves notice. It means breathing room, a space to recover. God gave Pharaoh exactly that, a pause in which to reflect and obey. The same patience is extended to every sinner. God is “longsuffering to us-ward, not willing that any should perish” (2 Peter 3:9). The tragedy of Pharaoh is not that he lacked opportunity but that he used it to harden himself.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וְהַכְבֵּד (vehakhbed) — and he hardened",
+          "explanation": "A causative form of kaved, to be heavy, with Pharaoh as subject: he made his heart heavy. Exodus uses three verbs for Pharaoh’s heart: kaved (heavy, insensitive), chazaq (strong, obstinate), and qashah (hard). In this chapter the heavy-heart verb appears with Pharaoh as the actor in both verses 15 and 32. The same root gives kavod, glory; Pharaoh makes his heart heavy, while God will get Himself glory, literally make Himself heavy, over Pharaoh at the sea.",
+          "scriptureReferences": [
+            "Exodus 8:32",
+            "Exodus 14:4",
+            "1 Samuel 6:6"
+          ]
+        },
+        {
+          "term": "הָרְוָחָה (harvachah) — respite",
+          "explanation": "Relief or breathing space, from a root related to wide or spacious. It occurs only here and in Lamentations 3:56, where the poet asks God not to hide His ear from his breathing, his cry for relief. Pharaoh receives exactly the room to breathe that sufferers pray for, and squanders it.",
+          "scriptureReferences": [
+            "Lamentations 3:56",
+            "Psalm 78:38-39"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 8:16",
+      "bibleText": "And the LORD said unto Moses, Say unto Aaron, Stretch out thy rod, and smite the dust of the land, that it may become lice throughout all the land of Egypt.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Psalm 105:31",
+        "Genesis 3:19",
+        "Exodus 7:19",
+        "Ecclesiastes 3:20",
+        "Exodus 9:8"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The third plague arrives with no audience and no warning. In the first two, Moses confronted Pharaoh by the river and announced what was coming; here the command goes to Aaron alone, and the staff falls on the ground. The plagues are being arranged in groups of three, with the third of each group striking unannounced, and the abrupt style fits a blow that cannot be bargained over. The creatures themselves climb through the realms of creation: frogs from the water, lice from the dust, and, in the next plague, swarms that arrive on the wing.\n\nThe target is “the dust of the land.” Dust is the most common thing in Egypt, the stuff under every foot and wheel and hoof, and the one resource no one can ration or fence off. The frogs came out of the river that Egypt worshipped; the lice come out of the ground itself. The material of the earth turns against the people who walked on it with such confidence. Dust also carries older echoes in Scripture. The man was formed from it and returns to it (Genesis 2:7; 3:19), and a life that forgets its Maker eventually learns what it is made of.\n\nThe creatures are called kinnim, a word found only in this story and in the psalm that recalls it. Ancient translators thought of tiny biting insects, and English versions waver between lice, gnats, and mosquitoes. The vagueness does not blur the point. Whatever the species, it was small, countless, and clinging, and it attacked skin and hair with no way to wash it off.\n\nGod again uses the rod of Aaron. The rod that became a serpent and struck the Nile is now laid on the soil, and the same instrument that spoke judgment on water speaks it on land. Nothing about the rod is magical in itself; it is a pointer to the word that stands behind it. Moses and Aaron are carrying out orders, and the command, not the staff, makes the dust move.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "כִּנִּם (kinnim) — lice, gnats",
+          "explanation": "A rare plural noun used only in this narrative and in the psalm that retells it. Its exact meaning is uncertain: the Greek Old Testament renders it with a word for small stinging insects, and later Hebrew uses a related form for maggots. The context requires something tiny, abundant, and painful to man and beast. Translators who choose lice, gnats, or mosquitoes are all guessing at the same swarm.",
+          "scriptureReferences": [
+            "Psalm 105:31",
+            "Isaiah 51:6"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 8:17",
+      "bibleText": "And they did so; for Aaron stretched out his hand with his rod, and smote the dust of the earth, and it became lice in man, and in beast; all the dust of the land became lice throughout all the land of Egypt.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Psalm 105:31",
+        "Exodus 8:24",
+        "Exodus 7:5",
+        "Jeremiah 5:22"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“And they did so.” The sentence is short because the obedience was complete, and the verse then pours out the result in widening circles: dust, then lice, then man and beast, then the whole land. Moses and Aaron add no speech and no flourish. The narrator wants the reader to watch the dust move.\n\nThe phrase “in man, and in beast” matters for what follows. Nothing in the account exempts Goshen from the lice, and the text never says that Israel was spared the plagues before this one. The sorting of the two peoples is announced for the first time with the flies, as a sign. The lice fall on everyone alike, which prepares the ground for that contrast.\n\nNotice the stress on “all the dust of the land.” The Hebrew builds a wave, and nothing is left outside it. Egyptian priests were required to keep themselves clean, and the infestation would have troubled even temple service. A land proud of its order was made restless from morning to night, and a pinch of dust was enough to do it.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "עָפָר (‘afar) — dust",
+          "explanation": "The common word for loose earth, used for the material from which man was made and to which he returns. In this verse it also stands for the whole surface of Egypt, so that the land itself becomes the instrument of the plague. The same word later describes the descendants of Abraham as countless as the dust of the earth.",
+          "scriptureReferences": [
+            "Genesis 2:7",
+            "Genesis 13:16"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 8:18",
+      "bibleText": "And the magicians did so with their enchantments to bring forth lice, but they could not: so there were lice upon man, and upon beast.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "2 Timothy 3:8-9",
+        "Exodus 7:11",
+        "Psalm 115:3-8",
+        "Isaiah 44:25"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The magicians tried again, and this time they could not. “With their enchantments to bring forth lice, but they could not.” Up to this point they had matched the staff turned serpent, the Nile turned to blood, and the multiplied frogs. The pattern may have encouraged Pharaoh, who could tell himself that the prophet's God and his own servants stood on roughly the same footing. Now the pattern breaks.\n\nThe verb for what they tried is the same one used when they succeeded earlier, so the narrator is deliberately setting the two attempts side by side. Their arts had a limit, and the limit was the creation of something living from lifeless dust. It is one thing to imitate a change in already existing matter or to multiply an existing plague; it is another to bring forth life. The Creator holds that power, and no spell reaches it. Whatever the source of their earlier tricks, it could not go further than God allowed.\n\nThe final clause is easy to pass over: “so there were lice upon man, and upon beast.” The magicians were not only unable to produce the lice; they could not remove them either, and they themselves were bitten. The people who had been Pharaoh's strongest argument against the God of Israel stood scratching in the same dust as everyone else.\n\nPaul later remembers these men by name, Jannes and Jambres, as the type of those who oppose the truth, and he adds that their folly would become plain to all (2 Timothy 3:8-9). Counterfeit power may succeed for a season. It always meets the point where it cannot continue, and the failure becomes public.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וְלֹא יָכֹלוּ (velo yakholu) — but they could not",
+          "explanation": "A flat statement of inability, said of the court's own experts. In earlier plagues the same group is said to have done likewise by their arts. Here the narrator draws the sharpest contrast with the plain verb of failure, and the sentence turns the whole contest: the question is no longer whether the magicians can compete but whether Pharaoh can still pretend that they can.",
+          "scriptureReferences": [
+            "Exodus 7:22",
+            "Exodus 9:11"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 8:19",
+      "bibleText": "Then the magicians said unto Pharaoh, This is the finger of God: and Pharaoh's heart was hardened, and he hearkened not unto them; as the LORD had said.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 31:18",
+        "Luke 11:20",
+        "Deuteronomy 9:10",
+        "Daniel 5:5",
+        "Romans 1:20-21"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The magicians speak, and what they say is the most surprising line in the chapter. It is the first time in the whole contest that they say anything at all. “This is the finger of God.” Egypt's own wise men, who have spent three plagues trying to duplicate Moses' work, now concede that this one is beyond them and that something divine is at work. They do not say “the finger of Yahweh,” and their word for God is the general one, so they may be admitting no more than that a power greater than human skill is present. Even so, it is a concession, and it comes from the last people Pharaoh would have wanted to hear it from. The words can be heard in two ways. A finger may stand for the whole of God’s power, or it may suggest to a proud king that this is a small thing, a touch and not a fist.\n\nThe image is vivid. A finger is a small thing, the least effort a hand can make, and the phrase suggests that this great trouble is only a touch of God's strength. The idea recurs. The tables of the law are later said to be “written with the finger of God” (31:18), and Jesus, casting out demons, says that He does it “by the finger of God” and therefore the kingdom of God has come (Luke 11:20). Matthew reports the same saying with “the Spirit of God” in its place (Matthew 12:28), so the finger and the Spirit name one divine power. The same hand that disciplines Egypt writes the law for Israel and breaks the power of darkness in the Gospels. It is always the hand of the one God, and it is as sure in mercy as in judgment.\n\nThen comes the sentence that shows how little evidence changes a determined will: “and Pharaoh's heart was hardened, and he hearkened not unto them.” His own counselors have just told him what the plague is, and he still refuses. The words “hearkened not unto them” most naturally point back to Moses and Aaron, whose God the magicians had just vindicated. The verb here is a different one from the previous mention. It means to become firm or strong, and it does not name who made it so. It stands as a report of the state Pharaoh is now in, a state he built with each earlier refusal, and the following words, “as the LORD had said,” show that God foresaw the outcome without forcing it.\n\nPharaoh's course is a warning about resistance to light: each time truth is recognized and set aside, the next refusal comes more easily. The magicians learned something and said it. Pharaoh heard it, and by his own choice it changed nothing.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אֶצְבַּע אֱלֹהִים (’etsba‘ ’Elohim) — finger of God",
+          "explanation": "The phrase appears here on the lips of Egypt's own experts, and again where God writes the law on stone. Elohim is a general word for deity, so the remark need not be a confession of Israel's God by name; yet the image is telling, since it describes power that costs God no strain. Luke has Jesus apply it to His own works of deliverance.",
+          "scriptureReferences": [
+            "Exodus 31:18",
+            "Deuteronomy 9:10",
+            "Luke 11:20"
+          ]
+        },
+        {
+          "term": "וַיֶּחֱזַק (vayechezaq) — was hardened",
+          "explanation": "A verb meaning to become strong or firm, used here in a form that describes the condition without naming the cause. Pharaoh's heart is set. Exodus pairs this verb with two others for the heart, one meaning heavy and one meaning hard, and in this chapter the heavy verb is explicitly assigned to Pharaoh as actor.",
+          "scriptureReferences": [
+            "Exodus 7:13",
+            "Exodus 8:15",
+            "Exodus 8:32"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 8:20",
+      "bibleText": "And the LORD said unto Moses, Rise up early in the morning, and stand before Pharaoh; lo, he cometh forth to the water; and say unto him, Thus saith the LORD, Let my people go, that they may serve me.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 7:15",
+        "Exodus 9:13",
+        "Exodus 4:23",
+        "Matthew 11:28-30"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The fourth plague opens a second cycle, and the pattern returns to the first one. Moses is told to rise early, meet Pharaoh at the water, and speak the demand in the words used twice before: “Let my people go, that they may serve me.” The wording is almost identical because the issue has not changed. The plagues do not search for a new demand. They press one demand that Pharaoh has not met.\n\nThe setting is deliberate. The king “cometh forth to the water,” most likely for morning rites that tied him to the Nile, the source of Egypt's life, where he appeared as more than a man. The prophet stands on that bank and speaks to him there, at the place already fouled and overrun. God meets Pharaoh at the point of his claims. Something else has changed. Aaron and the magicians, who shared the stage in each of the first three plagues, drop out of the action here. From this point the contest is carried on directly between Moses and the king.\n\nThe demand also keeps its purpose in view. Freedom in Exodus is never a bare release; Israel is freed from one master in order to belong to another. One Hebrew word covers Egypt's forced labor and the service of God, and the plagues keep that contrast before the king.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וְיַעַבְדֻנִי (veya‘avduni) — that they may serve me",
+          "explanation": "The verb avad covers slavery, labor, and worship, which is why Exodus can set the service Pharaoh demands against the service God asks. Moses repeats it before each cycle of plagues. Release from Egypt always has a destination: Israel leaves a harsh master to serve the Lord.",
+          "scriptureReferences": [
+            "Exodus 4:23",
+            "Exodus 7:16",
+            "Exodus 9:1"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 8:21",
+      "bibleText": "Else, if thou wilt not let my people go, behold, I will send swarms of flies upon thee, and upon thy servants, and upon thy people, and into thy houses: and the houses of the Egyptians shall be full of swarms of flies, and also the ground whereon they are.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Psalm 78:45",
+        "Psalm 105:31",
+        "Exodus 8:2",
+        "Exodus 10:3-4"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The warning is specific and, like the earlier ones, stops short of poetry. “I will send swarms of flies upon thee, and upon thy servants, and upon thy people, and into thy houses.” Three groups are named, from the king to his officials to the common people, and the plague will fill both the houses and “the ground whereon they are.” No one in the kingdom will be out of range, and no room will be a refuge.\n\nThe word translated flies is arov, a term that means a mixed swarm and does not name an insect. The Hebrew only says swarm. Later tradition and the Greek translation took it to mean dog-flies, biting insects, and the psalm that remembers the plague says that they “devoured” the Egyptians, which suggests a bite and not a nuisance only. Others have understood a mixture of various creatures. In either case the sense is the same: an unavoidable cloud, in the house, on the food, and on the ground underfoot.\n\nThe warning rests on a condition. “Else, if thou wilt not let my people go.” Each plague is conditional on Pharaoh's answer. God holds the swarm back until the last possible moment, and the threat lasts exactly as long as Pharaoh's refusal lasts.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "עָרֹב (‘arov) — swarm of flies",
+          "explanation": "A word for a mixed multitude, from a root that means to mix. A related noun describes the mixed company who left Egypt with Israel. Here it describes a swarm so thick that it fills the air and the ground. The Greek text specifies a dog-fly, but the Hebrew itself names a mass rather than a species.",
+          "scriptureReferences": [
+            "Exodus 12:38",
+            "Psalm 106:35",
+            "Psalm 78:45"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 8:22",
+      "bibleText": "And I will sever in that day the land of Goshen, in which my people dwell, that no swarms of flies shall be there; to the end thou mayest know that I am the LORD in the midst of the earth.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 9:4",
+        "Exodus 10:23",
+        "Exodus 11:7",
+        "Malachi 3:18",
+        "2 Peter 2:9"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "For the first time the plague announcement includes a division. “I will sever in that day the land of Goshen, in which my people dwell.” The flies will fill Egypt, but Goshen, where the Israelites live in the eastern delta, will be clear. The narrative never says that Israel was spared the earlier plagues; here the line is drawn openly for the first time, and from this point each plague is meant to show it. The purpose clause also keeps growing. Pharaoh was to know that the Lord is the Lord (7:17), that none is like Him (8:10), and now that He is present in the midst of the earth.\n\nThe verb behind “sever” means to set apart, to make marvelously distinct, and the idea is that God will treat Goshen differently in a way that can be seen. The distinction is not left to be inferred. The fly-swarms will be thick on one side of a visible line and absent on the other, and anyone, Egyptian or Hebrew, will be able to see it. The line is drawn by God and cannot be explained by wind or weather.\n\nThe reason given is as important as the act: “to the end thou mayest know that I am the LORD in the midst of the earth.” The earlier signs had shown that the Lord is God over the Nile and the frogs. This one shows that He is present in the earth, not remote in some distant sky and not bound to one territory, such as Sinai or Canaan. He governs the land of Egypt as well, and He knows exactly where His people are. A god who could be confined to a region could not make this distinction inside another god's own land.\n\nThe principle reaches far past Goshen. God knows His own, and in the day of trouble He can mark them off from the world around them. The later plagues continue the pattern, and the story reaches its fullest form at the Passover, where the line between those inside the blood-marked house and those outside is the line between life and death. Even there, Israel is not spared because of merit; the difference lies in the lamb and the word of God.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וְהִפְלֵיתִי (vehifleti) — I will sever",
+          "explanation": "From a root meaning to be distinct or to be wonderful. The verb describes God setting Goshen apart in a way that is plainly seen, and the same root appears when Moses later asks how Israel will be distinguished from all other peoples by God's presence. The idea of separation is joined to the idea of wonder.",
+          "scriptureReferences": [
+            "Exodus 33:16",
+            "Psalm 4:3"
+          ]
+        },
+        {
+          "term": "בְּקֶרֶב הָאָרֶץ (beqerev ha’arets) — in the midst of the earth",
+          "explanation": "The word for midst means the inner part, so the phrase says that God is present within the land, in the middle of events, and not outside them. For Pharaoh, whose gods were tied to territory and river, the claim was a challenge. The same word describes God dwelling in the midst of Israel.",
+          "scriptureReferences": [
+            "Exodus 17:7",
+            "Exodus 33:3"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 8:23",
+      "bibleText": "And I will put a division between my people and thy people: to morrow shall this sign be.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 4:22-23",
+        "Psalm 111:9",
+        "Psalm 130:7",
+        "Revelation 7:3",
+        "Exodus 12:13"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“And I will put a division between my people and thy people.” The verse restates the sign of verse 22 in the plainest terms and attaches a time: “to morrow shall this sign be.” God does not leave the announcement vague. He names the day.\n\nThe word translated division is pedut, which elsewhere means ransom or redemption. The Hebrew can be read as “I will put redemption between my people and your people,” while ancient versions took it as a distinction. The ambiguity is rich. Deliverance and separation are joined here, and the line between those who belong to God and others is a line made by redemption. In God’s reckoning Israel already stands redeemed, though still under the taskmasters; the flies only make that standing visible. The Passover will complete what the flies begin.\n\nThe phrase “my people” stands beside “thy people.” Israel has been called God's firstborn son, and Pharaoh has no right to keep him. The theme runs through the whole Bible, from the covenant with Abraham to the sealing of God's servants in Revelation, where judgments fall and the people of God are again marked off.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "פְּדֻת (pedut) — division, redemption",
+          "explanation": "The noun is derived from the verb that means to ransom or buy back, and it appears in the poetry of Israel for God's deliverance of His people. The text here could mean a ransom set between the peoples or, as ancient translations took it, a visible distinction. Either way the line between Israel and Egypt is drawn by God's act of redeeming.",
+          "scriptureReferences": [
+            "Psalm 111:9",
+            "Psalm 130:7"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 8:24",
+      "bibleText": "And the LORD did so; and there came a grievous swarm of flies into the house of Pharaoh, and into his servants' houses, and into all the land of Egypt: the land was corrupted by reason of the swarm of flies.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 6:11-12",
+        "Psalm 78:45",
+        "Psalm 105:31",
+        "Exodus 8:21"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“And the LORD did so.” The announcement of the previous verses is carried out exactly, and the narrator describes the results from the top down: the house of Pharaoh, the houses of his servants, and “all the land of Egypt.” The palace does not stand at a distance from the plague. It is the first place named.\n\nThe last phrase is the heaviest: “the land was corrupted by reason of the swarm of flies.” The word for corrupted is the same one used for the land ruined in the days of Noah, when the earth was filled with violence (Genesis 6:11-12). It means spoiled, ruined, laid waste. The country that had boasted of its fertile soil and its order was now wasted by insects. The account lists no particular losses, only the verdict, but whatever form the ruin took, the daily routine of a rich civilization could not go on.\n\nThere is an irony in how small the instruments are. The king of Egypt commanded armies, slaves, and builders of pyramids, and he could do nothing against a cloud of flies. Human power is real, and it is also very limited. A creature too small to see clearly can unsettle a whole nation when God directs it.\n\nGoshen, by the word of the Lord, was untouched. The account does not stop to say so here, but the reader knows it from verse 22, and the next verses show Pharaoh's suffering by contrast. The plague is not blind. It follows the Lord's will precisely, and where it falls and where it does not is part of its message.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "תִּשָּׁחֵת (tishachet) — was corrupted",
+          "explanation": "A verb for ruin or spoiling. The same root describes the corrupted earth before the flood and the destroying angel in later narratives. Here it states the damage with a single word: Egypt was being laid waste, and its order and prosperity could not stand against the swarm.",
+          "scriptureReferences": [
+            "Genesis 6:11-12",
+            "Exodus 12:23"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 8:25",
+      "bibleText": "And Pharaoh called for Moses and for Aaron, and said, Go ye, sacrifice to your God in the land.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 10:8-11",
+        "Exodus 10:24",
+        "Exodus 3:18",
+        "Acts 5:29"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Pharaoh summons Moses and Aaron again, and this time he offers a bargain. “Go ye, sacrifice to your God in the land.” The Israelites may worship, but they must do it within Egypt, under his eye, on his timetable, and without leaving. It sounds generous. In truth it keeps everything that matters: his control of the people, their labor, and the boundary they cannot cross.\n\nThis is the first of four compromises that Pharaoh will offer across the plagues. Here the compromise is location. Later he will propose to let only the men go, and then to keep back the flocks and herds (10:8-11, 24). Each is a way to appear to yield while keeping the prize, and each is a different version of the same question: how little can he give?\n\nNotice that he says “your God.” He is willing to allow a ceremony but not to acknowledge the Lord as his own God, and the distinction is meaningful. Pharaoh will let a subject people practice a religion, as long as that religion does not demand freedom or interfere with the state. The compromise fits the way tyrants often prefer to handle faith: they permit worship as a private matter and refuse the claim that God has authority over the whole of life.\n\nThe king is in distress, and his offer shows that the plague is working. After the frogs he promised full release and then took the promise back (8:8, 15). Having spent his word once, he now offers less, a worship that stays inside his borders. Pressure has taught him to bargain where he once only promised, and bargaining is the last stage before surrender or a final hardening. Which of the two it will be lies in the next verses.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "בָּאָרֶץ (ba’arets) — in the land",
+          "explanation": "A simple phrase with a large meaning here. The same word stands for earth as a whole and for a particular land, and Pharaoh uses it to mean that Israel's worship must stay inside Egypt. Moses will answer by pointing to the wilderness, which is outside Pharaoh's reach, and the whole dispute is compressed into the contrast between the two places.",
+          "scriptureReferences": [
+            "Exodus 8:27",
+            "Exodus 5:3"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 8:26",
+      "bibleText": "And Moses said, It is not meet so to do; for we shall sacrifice the abomination of the Egyptians to the LORD our God: lo, shall we sacrifice the abomination of the Egyptians before their eyes, and will they not stone us?",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 43:32",
+        "Genesis 46:34",
+        "Leviticus 18:3",
+        "2 Corinthians 6:14",
+        "Romans 12:2"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses refuses, and his reason shows how well he understood Egypt. “It is not meet so to do; for we shall sacrifice the abomination of the Egyptians to the LORD our God.” What Israel offers, sheep and cattle, is sacred to Egyptian worship in some places or at least offensive to Egyptian custom in others. To kill such animals in front of the Egyptians would be a public act of provocation. “Will they not stone us?”\n\nThe word translated abomination, toevah, marks what a group finds ritually detestable. The Egyptians held some animals in religious regard, and elsewhere Genesis says that they would not eat with Hebrews, and that shepherds were detestable to them (Genesis 43:32; 46:34). Israel's sacrifice of livestock would offend them as sharply as a rejected idol would offend Israel. Moses points to a basic fact: two religious worlds cannot share the same altar.\n\nThere is more in the answer than caution. Moses is not saying that Israel is afraid and wants to hide. He is saying that worship done on Pharaoh's terms would be impure, because it would be shaped by a pagan culture's tolerance, and would end in conflict with it. True worship needs its own place and its own time. Elsewhere the Lord later calls His people to separate themselves from the practices of Egypt and of Canaan (Leviticus 18:3). A faith that must keep adjusting itself to the host culture cannot offer what God has asked.\n\nThe principle reaches into the New Testament. Believers live in the world, but they cannot offer worship that is defined by the world's preferences. Paul asks, “What communion hath light with darkness?” (2 Corinthians 6:14). Moses' refusal is a lesson in how to say no politely and firmly to a compromise that sounds reasonable and costs the whole.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "תּוֹעֲבַת מִצְרַיִם (to‘avat Mitsrayim) — abomination of the Egyptians",
+          "explanation": "Toevah describes whatever a community considers abhorrent in worship or custom. The expression here may refer to the animals that Israel would sacrifice, which Egypt treated with religious regard, or to the practice of killing them. It also appears where Egyptians refuse to eat with Hebrews. Moses uses it to show that the two peoples' worship cannot be combined without violence.",
+          "scriptureReferences": [
+            "Genesis 43:32",
+            "Genesis 46:34",
+            "Deuteronomy 7:25"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 8:27",
+      "bibleText": "We will go three days' journey into the wilderness, and sacrifice to the LORD our God, as he shall command us.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 3:18",
+        "Exodus 5:3",
+        "Leviticus 10:1-3",
+        "John 4:23-24"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses stays with the original demand. “We will go three days' journey into the wilderness, and sacrifice to the LORD our God, as he shall command us.” The distance is the same as in the first request (3:18; 5:3), and Moses does not soften it after Pharaoh's offer.\n\nTwo features stand out. The first is the distance: three days takes the people clear of Egypt's control and out of reach of the crowds who would be offended. It is a fitting space for worship that needs no permission from the state. The second is the final clause, “as he shall command us.” Moses does not claim to know in advance what the sacrifices will be or how they will be conducted. The details belong to God. Worship begins with His instruction, and Israel will receive it at Sinai.\n\nThis is a principle for all true worship. Man does not decide what pleases God and then present it for approval. God tells His people how to approach Him. Nadab and Abihu would later pay for ignoring that principle (Leviticus 10:1-3), and Jesus would say that the Father seeks those who worship in spirit and truth (John 4:23-24).\n\nThe demand is therefore modest and complete at once. It asks for a short journey and a short season, and it asks for nothing that Pharaoh would lose beyond the labor of a few days. Yet it is complete because it places God's command above the king's.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "דֶּרֶךְ שְׁלֹשֶׁת יָמִים (derekh sheloshet yamim) — three days' journey",
+          "explanation": "The distance first named at the burning bush and repeated to Pharaoh. Three days carries the people beyond Egypt’s reach and beyond the offense their sacrifices would cause. After the sea Israel does walk three days into the wilderness, only to find no water, and Sinai lies still further on, where God does give His commands for worship.",
+          "scriptureReferences": [
+            "Exodus 3:18",
+            "Exodus 5:3",
+            "Exodus 15:22"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 8:28",
+      "bibleText": "And Pharaoh said, I will let you go, that ye may sacrifice to the LORD your God in the wilderness; only ye shall not go very far away: intreat for me.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 5:2",
+        "Exodus 10:16-17",
+        "Exodus 12:31-32",
+        "Matthew 6:24"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Pharaoh gives way, but only a little. “I will let you go, that ye may sacrifice to the LORD your God in the wilderness; only ye shall not go very far away: intreat for me.” The “I” is emphatic in Hebrew, as if Pharaoh insists that any release will be his own act. He has promised release before (8:8), but this is the first time he agrees to the wilderness itself. The concession is real, and it shows how much the flies have shaken him. Yet it is wrapped in qualifications.\n\nThe first is the phrase “the LORD your God.” Pharaoh still does not call Him his own God. The second is the limit: “only ye shall not go very far away.” The wilderness he allows is a short walk, close enough to be watched and recalled. Moses had asked for three days. Pharaoh offers a half measure that would keep the people within reach and retain a hold on them.\n\nThe sentence ends with a request that exposes his weakness: “intreat for me.” The man who once asked “Who is the LORD?” now begs the prophet to pray. This is the second of four such requests (8:8; 9:28; 10:17), each made when a plague had grown unbearable, and each addressed to the God he has denied. His need drives him to ask for what his pride refuses to acknowledge.\n\nHis offer, partial as it is, presents the choice that stands before everyone who hears God's command. One can obey in full, or one can give a portion and keep the rest, hoping that a lesser obedience will satisfy. God asks for the whole.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הַרְחֵק לֹא־תַרְחִיקוּ (harchek lo-tarchiku) — not very far away",
+          "explanation": "A construction that doubles the verb for distance, so that the sense is far, really far. Pharaoh tries to limit the departure to a short and easily supervised walk. The word later describes the distance of Moses' tent from the camp and the keeping away from a false matter.",
+          "scriptureReferences": [
+            "Exodus 33:7",
+            "Exodus 23:7"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 8:29",
+      "bibleText": "And Moses said, Behold, I go out from thee, and I will intreat the LORD that the swarms of flies may depart from Pharaoh, from his servants, and from his people, to morrow: but let not Pharaoh deal deceitfully any more in not letting the people go to sacrifice to the LORD.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Matthew 5:44",
+        "Exodus 8:8",
+        "Exodus 9:29-30",
+        "1 Samuel 12:23"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses accepts the request and warns the king in the same breath. “Behold, I go out from thee, and I will intreat the LORD that the swarms of flies may depart from Pharaoh, from his servants, and from his people, to morrow.” Once again he names the time, and he promises that the relief will reach all three groups: the king, his officials, and the people.\n\nThen comes the warning: “but let not Pharaoh deal deceitfully any more in not letting the people go to sacrifice to the LORD.” The word for deceitfully carries the idea of mockery or trifling. Moses has seen the pattern. After the frogs Pharaoh promised release and then broke his word. Moses does not curse him for it; he names the behavior, and he makes it plain that another repetition will not be taken as a misunderstanding.\n\nThe scene shows the character of a true intercessor. Moses has no reason to love Pharaoh. The king has oppressed his people and refused three signs. Still he promises to pray for the man's relief. His prayer is a service to his enemy, in the spirit that Jesus later commands, “Pray for them which despitefully use you” (Matthew 5:44). Moses prays not because Pharaoh has earned it, but because the God he serves has made mercy available even to those who resist Him.\n\nHe also speaks plainly. Love and honesty belong together. A prophet who prays for someone must also tell that person the truth about his conduct, and Moses does both. The relief is offered freely, and the responsibility for what follows rests on the king alone.\n\nThe words “any more” show that Moses has been counting. He has watched one promise made and broken, and he states the condition before he prays, so that no later refusal can plead confusion.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הָתֵל (hatel) — deal deceitfully",
+          "explanation": "A verb of mockery, trifling, or playing a person false. Used elsewhere of Delilah's trifling with Samson and of Laban's deceiving Jacob, it names the act of making a promise with no intention of keeping it. Moses uses it of Pharaoh's earlier broken word.",
+          "scriptureReferences": [
+            "Judges 16:10",
+            "Job 13:9",
+            "Genesis 31:7"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 8:30",
+      "bibleText": "And Moses went out from Pharaoh, and intreated the LORD.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 8:12",
+        "Exodus 9:33",
+        "Exodus 10:18",
+        "James 5:16"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“And Moses went out from Pharaoh, and intreated the LORD.” The sentence is brief and almost bare. There is no description of how Moses prayed, how long, or in what words. What matters is that he left the king's presence and went to God.\n\nThe plain statement shows an order that is easy to miss. Moses first leaves Pharaoh, then prays. He does not stand in the court and work out a diplomatic solution. He leaves the place of power for the place of prayer, because the plague is not a political problem. It will be removed by God or not at all.\n\nThe brevity also invites comparison with the earlier prayer. In verse 12 the text says Moses “cried unto the LORD,” a word for urgent appeal. Here the verb is the plain one Pharaoh himself has just used, and the narrator needs nothing more. In both scenes Moses leaves the king’s presence first and the words of the prayer are not given. Out of sight, he cannot be mistaken for a magician working a charm on demand; whatever follows is plainly the Lord’s doing.\n\nThe prayer is offered for a man who has broken his word before and may do so again. Moses does not wait to see whether Pharaoh deserves it. He prays now, as promised. His faithfulness is not conditioned on the king's, and the result will show that God honors it.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיֶּעְתַּר (vaye‘tar) — and intreated",
+          "explanation": "The verb for earnest, persistent prayer, the same used when Pharaoh asked Moses to pray. Here Moses is the one who actually prays, and the narrator needs no more than the verb to say what he did.",
+          "scriptureReferences": [
+            "Exodus 8:8",
+            "Exodus 10:18"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 8:31",
+      "bibleText": "And the LORD did according to the word of Moses; and he removed the swarms of flies from Pharaoh, from his servants, and from his people; there remained not one.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 8:13",
+        "Exodus 8:9-10",
+        "Psalm 107:28-29",
+        "Mark 4:39"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“And the LORD did according to the word of Moses.” The same phrase appeared at the end of the frog plague (verse 13), and the phrasing here makes the connection. A prophet asks, and God acts. The prayer of a man who has been lied to by the very person he prays for still has power.\n\nThe removal is thorough. The flies leave “Pharaoh, his servants, and his people,” the three groups named from the beginning, and the narrator adds a detail that no earlier plague had: “there remained not one.” The Hebrew is emphatic. Not one fly stayed behind. Where the frogs had left heaps of rotting bodies, these insects vanish without a trace. The plague that came with force goes with the same completeness, which shows that its beginning and its end were both in the hand of God and had nothing to do with natural cycles.\n\nThis is a mark of God's mastery. A natural infestation would have faded slowly, and some remnant would have lingered. A sudden and total removal at the appointed time points to a Person who commands creation. It also means that Pharaoh has no excuse. The relief he asked for came exactly as Moses said it would, and the speed and finality of it proved the source.\n\nThat fact makes the next verse harder to read. The king has seen a God who sends the swarm and takes it away at a word. There is no way for him to say that the plagues are accidents. If he refuses again, it will be a refusal made with open eyes.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "לֹא נִשְׁאַר אֶחָד (lo nish’ar ’echad) — there remained not one",
+          "explanation": "The statement of total removal is the same phrasing used when the locusts are later cleared and when the sea closes over the army. In each case the narrator signals that the deliverance was complete, leaving no remnant, and that it came from God rather than from nature.",
+          "scriptureReferences": [
+            "Exodus 10:19",
+            "Exodus 14:28"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 8:32",
+      "bibleText": "And Pharaoh hardened his heart at this time also, neither would he let the people go.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 8:15",
+        "Hosea 6:4",
+        "Isaiah 29:13",
+        "Romans 2:5",
+        "Hebrews 3:7-8"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The chapter ends as the frog episode did, with a relapse. “And Pharaoh hardened his heart at this time also, neither would he let the people go.” The words “at this time also” remind the reader that this is a repeated pattern. After the frogs he had hardened his heart, and now he does it again. The king has had a promise, a prayer, a miracle, and a clear demonstration of God's power, and still he stands unmoved.\n\nThe verb here is the heavy one, as in verse 15, and Pharaoh is the one who does it. The text is plain about it. The writer does not say that God compelled him at this point. In a chapter that opened with God's warning and ends with the king's own choice, the narrative leaves no doubt about where the responsibility lies. Pharaoh was not a puppet. Each hardening was his own decision, and each made the next one easier.\n\nThe sequence follows a familiar spiritual pattern. A person under pressure makes a promise, the pressure is removed, and the promise is forgotten. Scripture describes this in many places: Israel in the book of Judges, Ephraim whose love was like the morning cloud, and the people who honored God with their lips while their hearts were far away (Hosea 6:4; Isaiah 29:13). The cure is a changed heart, and this is what God offers in the new covenant.\n\nPaul uses the same warning when he writes that treasuring up wrath comes from a hard and impenitent heart (Romans 2:5). Yet the story of the plagues is also a story of patience. God gave Pharaoh warning after warning and relief after relief, and none of it was wasted on those with ears to hear. The generation of Israel, watching from Goshen, learned that the Lord was in their midst, that He distinguished His people from Egypt, and that no counterfeit power could stand against Him. The next plague will strike the livestock of Egypt, and again the Lord will sort Israel’s herds from Egypt’s (9:4-6).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "גַּם בַּפַּעַם הַזֹּאת (gam bapa‘am hazot) — at this time also",
+          "explanation": "A short phrase with a heavy implication. The word for time can mean a stroke or beat, and with gam, also, it marks another in a series of repeated blows. Pharaoh's refusal has become a habit, and the narrator counts it.",
+          "scriptureReferences": [
+            "Genesis 29:34",
+            "Exodus 9:27"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    }
+  ],
+  "symbols": [],
+  "charts": [],
+  "images": [],
+  "crossReferences": [
+    "Psalm 78:43-45",
+    "Psalm 105:30-31",
+    "Romans 2:4-5",
+    "Luke 11:20",
+    "2 Timothy 3:8-9",
+    "Revelation 16:13-14",
+    "Malachi 3:18"
+  ],
+  "relatedConnections": [
+    {
+      "sourceText": "Exodus 8:19",
+      "relatedText": "Luke 11:20",
+      "sources": []
+    },
+    {
+      "sourceText": "Exodus 8:15",
+      "relatedText": "Romans 2:4-5",
+      "sources": []
+    },
+    {
+      "sourceText": "Exodus 8:22-23",
+      "relatedText": "Malachi 3:17-18",
+      "sources": []
+    }
+  ],
+  "teachingNotes": {
+    "openingQuestion": "Have you ever promised God something in a crisis and then forgotten it when the pressure lifted?",
+    "mainPoint": "The Lord who rules water, dust, and air shows Pharaoh that there is none like Him, protects His people, and offers repeated mercy; Pharaoh’s ruin comes from hardening his own heart against that mercy and bargaining instead of obeying.",
+    "keyVerses": [
+      "Exodus 8:10",
+      "Exodus 8:15",
+      "Exodus 8:19",
+      "Exodus 8:22-23"
+    ],
+    "importantTerms": [
+      "intreat",
+      "respite",
+      "hardened his heart",
+      "finger of God",
+      "sever / division",
+      "abomination of the Egyptians"
+    ],
+    "discussionQuestions": [
+      "Why does Pharaoh harden his heart precisely when he sees “respite” (v. 15), and what does that reveal about how people misuse God’s patience?",
+      "What does the magicians’ failure at the third plague teach about the limits of counterfeit spiritual power?",
+      "How does God’s separation of Goshen (vv. 22-23) show both His protection and His purpose to make Himself known?",
+      "Why could Moses not accept Pharaoh’s offer to sacrifice “in the land” or “not very far away”? What modern forms do such compromises take?",
+      "What can we learn from Moses praying for the king who kept breaking his word?"
+    ],
+    "commonMisunderstandings": [
+      "God did not force Pharaoh to sin against his will; the text states twice in this chapter that Pharaoh hardened his own heart, and God’s announcements foretold what Pharaoh freely chose.",
+      "The magicians’ success with the frogs does not mean their power equalled God’s; they could add to the plague but never remove it, and at the lice they could do nothing.",
+      "The plagues were not a string of natural coincidences; they came and went at Moses’ word, on a set day, and spared Goshen.",
+      "Moses’ insistence on a three days’ journey was not a trick; Pharaoh’s refusal of even that modest request exposed his claim to own Israel."
+    ],
+    "emphasis": "Keep two lines in view: the mounting display of God’s power and the slow self-hardening of a proud heart. Let the magicians’ confession and the Goshen distinction show that the Lord alone is God and that He knows those who are His. Apply the compromises carefully: God’s people cannot worship Him on terms set by the master they are leaving.",
+    "closingAppeal": "The Lord still gives respite, not so that we may relax into old resistance, but so that His kindness may lead us to repentance. Will you answer His mercy today, while your heart is soft, and follow Him fully out of every bondage?"
+  },
+  "evangelisticNotes": {
+    "mainDoctrinalTheme": "God’s patient mercy calls sinners to repentance, but a heart that repeatedly resists His word hardens itself; the Lord protects and redeems those who belong to Him.",
+    "keyBibleTexts": [
+      "Exodus 8:15",
+      "Romans 2:4-5",
+      "Hebrews 3:15",
+      "Exodus 8:23"
+    ],
+    "flow": [
+      "Pharaoh heard God’s command many times and saw His power in the frogs, lice, and flies.",
+      "Each time God lifted a plague, Pharaoh used the relief to return to his refusal.",
+      "Scripture explains that God’s goodness is meant to lead us to repentance, and that resisting it stores up judgment.",
+      "God made a distinction between His people and Egypt, a picture of the redemption He provides in Christ.",
+      "Today, if we hear His voice, we should not harden our hearts but step out of bondage under His protection."
+    ],
+    "simpleIllustrations": [
+      "A path walked over again and again becomes packed hard until nothing can grow in it. Every refusal of God’s word packs the heart a little harder.",
+      "When a storm passes, a sailor who vowed to change his ways may forget the vow as soon as the sea is calm; Pharaoh’s promises lasted exactly as long as the frogs."
+    ],
+    "appealQuestion": "Is there a promise you made to God in a time of trouble that you need to keep now that relief has come?",
+    "cautions": [
+      "Do not present God as arbitrarily hardening people to destroy them; emphasise Pharaoh’s repeated personal choices and God’s repeated mercies.",
+      "Do not claim that God’s protection means believers never suffer; Israel also suffered under the first plagues, and the distinction serves God’s purpose to reveal Himself.",
+      "Do not mock Egyptian religion; let the text show the powerlessness of false gods without contempt for people."
+    ],
+    "sources": []
+  },
+  "reflectionQuestions": [
+    "When God gives me relief, do I use it to draw nearer to Him or to return to my old ways?",
+    "Where have I seen evidence that should have convinced me, yet I resisted because yielding would cost me something?",
+    "Am I trying to worship God “in the land,” on terms that let me stay comfortable in what He is calling me out of?",
+    "How does it encourage me that God knows and sets apart those who belong to Him?",
+    "Will I pray for people who oppose me, as Moses prayed for Pharaoh?"
+  ],
+  "sources": []
+}

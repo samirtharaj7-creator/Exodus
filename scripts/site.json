@@ -1,0 +1,91 @@
+{
+  "key": "exodus",
+  "title": "Exodus Study",
+  "domain": "exodus.mybibleexplorer.com",
+  "totalVerses": 1213,
+  "totalChapters": 40,
+  "books": [
+    {
+      "slug": "exodus",
+      "name": "Exodus",
+      "verseCounts": [
+        22,
+        25,
+        22,
+        31,
+        23,
+        30,
+        25,
+        32,
+        35,
+        29,
+        10,
+        51,
+        22,
+        31,
+        27,
+        36,
+        16,
+        27,
+        25,
+        26,
+        36,
+        31,
+        33,
+        18,
+        40,
+        37,
+        21,
+        43,
+        46,
+        38,
+        18,
+        35,
+        23,
+        35,
+        35,
+        38,
+        29,
+        31,
+        43,
+        38
+      ]
+    }
+  ],
+  "backgroundSections": [
+    [
+      "mosaic-authorship",
+      "Mosaic Authorship"
+    ],
+    [
+      "the-date-of-the-exodus",
+      "The Date of the Exodus"
+    ],
+    [
+      "israel-in-egypt",
+      "Israel in Egypt"
+    ],
+    [
+      "the-structure-of-exodus",
+      "The Structure of Exodus"
+    ],
+    [
+      "from-egypt-to-sinai",
+      "From Egypt to Sinai"
+    ],
+    [
+      "the-covenant-and-the-law",
+      "The Covenant and the Law"
+    ],
+    [
+      "the-sanctuary",
+      "The Sanctuary"
+    ],
+    [
+      "the-book-at-a-glance",
+      "The Book at a Glance"
+    ]
+  ],
+  "timelineSection": "from-egypt-to-sinai",
+  "finalSection": "the-book-at-a-glance"
+}

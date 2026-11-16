@@ -1,0 +1,1741 @@
+{
+  "chapterNumber": 14,
+  "title": "The Sea Divided, Egypt Overthrown",
+  "summary": "Trapped between the sea and Pharaoh’s chariots, Israel is told to stand still, then go forward; the LORD opens the sea and destroys the pursuers.",
+  "historicalContext": "The chapter belongs to the first days of the journey out of Egypt, when Israel, newly freed after the death of the firstborn, was camped on the eastern frontier of the Nile delta. The place names, Pi-hahiroth, Migdol, and Baal-zephon, belong to the border zone that Egypt fortified with towers and watch-posts against raiders from Sinai and Canaan, and the exact sites remain uncertain. Egypt’s main striking force in this period was the chariot, and a pursuit with hundreds of chariots was the standard way to run down fugitives. Pharaoh had lost his workforce, his firstborn, and the contest of the gods in the plagues, and he now set out to recover all three. For Israel, the experience at the sea became the founding event of their national memory, recalled in the psalms, the prophets, and the festivals. Many readers locate the crossing at a marshy lake region near the modern Suez isthmus, others at the head of the gulf, but the text insists that the cause of the event was divine, whatever the water’s location.",
+  "literaryContext": "Exodus 13:17-14:31 forms one unit, the march and the crossing, and chapter 14 closes the story of the plagues and exodus that began in chapter 5. The narrative is built on contrasts and repeated phrases: Pharaoh’s heart hardened and turned; the LORD’s promise that Egypt would know that He is the LORD, stated at 14:4, 14:17, and 14:18; walls of water on the right and on the left at 14:22 and 14:29; and the pillar that is light to Israel and darkness to Egypt. The structure moves from command (14:1-4) through Egypt’s pursuit and Israel’s panic (14:5-12) to Moses’ word of salvation (14:13-18), the night of separation (14:19-20), the crossing (14:21-25), and the return of the sea (14:26-29), ending with a verdict (14:30-31). The prose account is answered at once by the song of Exodus 15, which retells the same events in poetry and gives the chapter its theology.",
+  "themes": [
+    "The LORD fights for His people",
+    "Stand still, then go forward",
+    "Pharaoh’s heart: chosen hardness and divine confirmation",
+    "Salvation as God’s act, seen by those who trust",
+    "The sea as both rescue and judgment",
+    "Fear turned to faith and to the worship of the LORD"
+  ],
+  "outline": [
+    {
+      "range": "14:1-4",
+      "title": "A Camp Chosen by the LORD",
+      "summary": "God directs Israel to turn back and encamp by the sea, foretells Pharaoh’s pursuit, and declares that He will be honoured over Egypt."
+    },
+    {
+      "range": "14:5-9",
+      "title": "Pharaoh Pursues",
+      "summary": "Pharaoh and his servants regret releasing Israel, assemble the chariots of Egypt, and overtake the camp by the sea."
+    },
+    {
+      "range": "14:10-14",
+      "title": "Fear and the Word of Salvation",
+      "summary": "Israel cries out in terror and blames Moses, and Moses answers with a promise that the LORD will fight and save."
+    },
+    {
+      "range": "14:15-20",
+      "title": "Go Forward and the Pillar Between",
+      "summary": "God tells Moses to lead on, promises the sea will divide, and sets the angel and the cloud between the two camps."
+    },
+    {
+      "range": "14:21-25",
+      "title": "Through the Sea",
+      "summary": "A night wind opens dry ground, Israel crosses between walls of water, and Egypt’s pursuit is thrown into panic."
+    },
+    {
+      "range": "14:26-31",
+      "title": "The Waters Return",
+      "summary": "The sea closes over Pharaoh’s host, Israel sees the dead on the shore, and the people fear and believe the LORD."
+    }
+  ],
+  "verses": [
+    {
+      "verse": "Exodus 14:1",
+      "bibleText": "And the LORD spake unto Moses, saying,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 13:21",
+        "Psalm 77:19",
+        "Numbers 9:18",
+        "Isaiah 63:12"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The chapter opens with a plain announcement that the LORD spoke, and the plainness matters. Israel has just left Egypt under the visible guidance of the cloud and the fire (Exodus 13:21-22), and what follows will look like a blunder by any human measure. Before the first step of that apparent blunder is taken, the narrator reminds us who gave the order. The people are not drifting; they are being led.\n\nA turn in the story begins here. The plagues ended with Pharaoh’s permission to depart, and chapter 13 ended with the pillar in front of the march. Now God speaks again, because the next event will be decided by Him alone. Israel has no army, no weapons beyond what they carried out of Egypt, and no plan. What they have is a God who initiates, and that is the footing on which the whole crossing rests. Nothing in the days ahead will be understood rightly unless that order stays in view.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיְדַבֵּר (vayedabber) — and he spoke",
+          "explanation": "The narrative opens with the ordinary Hebrew verb for speech, in the same form that introduces most divine commands to Moses. In Exodus the spoken word of the LORD is the engine of the story: it calls, commands, and then acts. The sea will answer to that word as the plagues did.",
+          "scriptureReferences": [
+            "Exodus 6:2",
+            "Exodus 25:1",
+            "Psalm 33:9"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 14:2",
+      "bibleText": "Speak unto the children of Israel, that they turn and encamp before Pi-hahiroth, between Migdol and the sea, over against Baal-zephon: before it shall ye encamp by the sea.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 13:17",
+        "Numbers 33:7",
+        "Psalm 77:19",
+        "Proverbs 3:5"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The instruction is a strange one. Israel is to “turn”, to double back from the road that led toward the wilderness, and camp in a place where the sea closes the way ahead. Every place name here is given with care because the position was chosen. Pi-hahiroth is probably an Egyptian-sounding name, perhaps naming a spot where canals or channels opened toward the water. Migdol means “tower” or “fortress” and was a common name for frontier strongholds on Egypt’s eastern edge. Baal-zephon, “lord of the north,” carries the name of a god, and it may have been a shrine or landmark at which sailors and caravans invoked a protecting deity. The camp was to sit in the shadow of Egyptian defences and under the eyes of an Egyptian god.\n\nThe exact sites are not certain, and the text does not require us to pin them down. What it does require is the picture: a mass of families, flocks, and children pressed up against water, with a fortress on one side and a rival deity’s landmark opposite. The march had been planned that way. A route chosen by an army commander would have avoided exactly this ground.\n\nThe command also shows that God’s leading does not always run along the shortest or the safest line. He had already steered them away from the Philistine road so that war would not frighten them into returning to Egypt (Exodus 13:17-18). The verb for that feared return is the one translated “turn” here, so the order to turn belongs to the plan that keeps them from going back. Now He steers them into a corner. Faith in this chapter begins when the people of God accept that a closed door may be the place where He intends to open another way.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וְיָשֻׁבוּ (veyashuvu) — that they turn back",
+          "explanation": "The verb shuv usually means “return”; here it names a change of direction on the road. It is the verb of 13:17, where God leads the people by the wilderness lest war make them “return” to Egypt, and it comes back at the sea, where the waters “return” to their place (14:26-27). The order to turn thus stands between the fear of returning to Egypt and the water’s return over Egypt’s army. Pharaoh’s change of mind in verse 5 is a different verb.",
+          "scriptureReferences": [
+            "Exodus 13:17",
+            "Exodus 14:26",
+            "Exodus 14:27"
+          ]
+        },
+        {
+          "term": "יַם־סוּף (yam-suf) — sea of reeds",
+          "explanation": "Chapter 14 speaks only of “the sea”; the name yam-suf belongs to the approach in 13:18 and to the song in 15:4. Suf is a word for reeds, borrowed from Egyptian, and it is what Moses’ basket was hidden among. Elsewhere the same name reaches the gulf at Ezion-geber, and the Greek translators wrote “Red Sea,” the title English has kept. The label therefore does not fix the crossing site. What the passage itself supplies is a body of water deep and wide enough to stand in walls.",
+          "scriptureReferences": [
+            "Exodus 13:18",
+            "Exodus 15:4",
+            "Exodus 2:3",
+            "1 Kings 9:26"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 14:3",
+      "bibleText": "For Pharaoh will say of the children of Israel, They are entangled in the land, the wilderness hath shut them in.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Psalm 2:4",
+        "Proverbs 21:30",
+        "Isaiah 55:8",
+        "Romans 11:33"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "God here reads Pharaoh’s mind before Pharaoh has formed the thought. The king will look at the map and judge that Israel has made a mistake: “They are entangled in the land, the wilderness hath shut them in.” The word “entangled” describes people wandering in confusion, with no exit. From the Egyptian side of the argument that is a fair reading of a camp backed against a sea. God even gives the thought its shape: Pharaoh’s words come as a matched pair of lines, as though the verdict were already being composed.\n\nThe verse teaches that the LORD knows how an enemy will reason and uses it. Pharaoh’s assessment is accurate in its facts and wrong in its conclusion, because he forgets who positioned the camp. Human logic looks at the terrain; God’s plan looks at what He intends to do with the terrain. The trap seems to be closing on Israel, but the opposite is true: it is the trap into which the pursuer is being drawn.\n\nThere is a lesson for those who are told by others that their circumstances prove they have been abandoned. The people at the sea looked just as hemmed in to themselves as to Egypt. What they could not yet see was that God had spoken of their situation in advance, and had described it as a stage rather than an end. The Egyptians’ confidence and Israel’s fear came from the same misreading of the same shoreline.\n\nGod uses the enemy’s own reasoning as a lever. Pharaoh will act on his assessment with full confidence, and his confidence will be the thing that leads his army into the sea. Nothing in Scripture suggests that God deceives anyone here; He simply allows a proud man to follow his conclusions to where they lead. The same pattern runs through Proverbs, where the way that seems right to a man ends in death, and through the prophets, where the wise are taken in their own craftiness (1 Corinthians 3:19). Israel, for its part, will need to learn to read its circumstances by the word of God and not by the look of the shoreline. A reading that began with fear can end in worship if the word of the LORD is allowed to interpret what the eyes see.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "נְבֻכִים (nevukhim) — wandering in confusion",
+          "explanation": "The word comes from a root for being perplexed and milling about without direction. The same root describes cattle in a parched field (Joel 1:18) and a capital city thrown into bewilderment by a decree (Esther 3:15). Pharaoh pictures a people who have lost their bearings and can be rounded up like strays. His second line says the wilderness has “shut” them in, and that is the verb used when the LORD closed Noah into the ark (Genesis 7:16), a reminder that a closed door can be a protection.",
+          "scriptureReferences": [
+            "Joel 1:18",
+            "Esther 3:15",
+            "Genesis 7:16"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 14:4",
+      "bibleText": "And I will harden Pharaoh's heart, that he shall follow after them; and I will be honoured upon Pharaoh, and upon all his host; that the Egyptians may know that I am the LORD. And they did so.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 5:2",
+        "Exodus 9:34",
+        "Romans 9:17",
+        "Joshua 2:10"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“I will harden Pharaoh’s heart” is the first statement of the divine purpose in this chapter, and it needs to be read inside the whole account. By now Pharaoh has refused ten times. Through the plagues the narrative says again and again that Pharaoh hardened his own heart (Exodus 8:15, 32; 9:34), alongside the places where the LORD hardened it. In this chapter the change of mind belongs first to Pharaoh and his court (14:5), and the narrator reports the LORD’s hardening only afterward (14:8). The verb in the promise is chazaq, “to make firm,” a different word from the one that means “heavy”; it announces a strengthening of resolve rather than the invention of it. The order shows that God’s hardening answers a will already set. When a person keeps refusing the light, the light that they refuse leaves them harder than it found them.\n\nThe purpose in view is stated twice in the verse: “I will be honoured upon Pharaoh,” and “the Egyptians may know that I am the LORD.” The word for “honoured” carries the sense of weight or glory. God’s name had been questioned since Pharaoh’s first scornful “Who is the LORD?” (Exodus 5:2). The sea will answer that question in a way that the whole of Egypt, and in time the nations, must hear (Joshua 2:9-10).\n\nThe verse ends briefly: “And they did so.” The people obeyed the odd command and walked into the corner. Their obedience is the hinge of the verse. Pharaoh is moved by a heart he has chosen; Israel moves by a word they have trusted. Two kinds of journey are about to end at one sea, with very different outcomes.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וְאִכָּבְדָה (veikkavedah) — and I will be honoured",
+          "explanation": "From kavad, “to be heavy,” and so to be weighty, honoured, glorified. The same root gives kavod, “glory,” and also describes the heavy, stubborn heart of Pharaoh in the plagues. The wordplay is hard to miss: the heart that grew heavy against God becomes the stage on which God’s weight is displayed.",
+          "scriptureReferences": [
+            "Exodus 14:17",
+            "Exodus 9:7",
+            "Exodus 8:15"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 14:5",
+      "bibleText": "And it was told the king of Egypt that the people fled: and the heart of Pharaoh and of his servants was turned against the people, and they said, Why have we done this, that we have let Israel go from serving us?",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 10:7",
+        "Exodus 5:3",
+        "Proverbs 21:1",
+        "Psalm 106:7",
+        "Hebrews 3:15"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The news that Israel “fled” reaches Pharaoh, and the report is a half-truth. Israel had been released, and had gone out with Egypt’s gifts and permission, yet a people who turn aside and camp at a sea instead of moving on toward their feast can look to an Egyptian eye like people who are not coming back. The first request to Pharaoh had been for a three-day journey to sacrifice (Exodus 5:3), and the court may have been counting days; a people who were still moving, and now doubling back toward a sea, looked like people who did not mean to return. Whatever the scouts actually reported, it was enough.\n\nThe response is immediate and shows how thin Pharaoh’s submission had been. “The heart of Pharaoh and of his servants was turned against the people.” It was not Pharaoh alone. The courtiers who had once begged the king to let the people go because Egypt was destroyed (Exodus 10:7) now share his anger. Fear of loss had given way to the memory of lost labor. Their question, “Why have we done this?”, counts the cost of obeying God in terms of what Egypt no longer received.\n\nThe pattern is familiar in the spiritual life. A season of conviction, produced by judgment, passes, and old interests return with new force. Pharaoh was not persuaded; he was only pressed. When the pressure lifted, so did his obedience. His heart turned of itself, and the story is clear about where responsibility lies.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיֵּהָפֵךְ (vayyehafekh) — was turned",
+          "explanation": "The verb hafakh means to overturn or change direction, used of cities overthrown and of water turned to blood. Applied to a heart, it describes a sharp reversal of intention, and it can serve a good change too, as when God turned Saul’s heart into a new one. The passive form leaves the cause unstated, and the narrator places the change in the court’s collective mind before the LORD’s hardening is mentioned in verse 8.",
+          "scriptureReferences": [
+            "Exodus 7:17",
+            "Genesis 19:25",
+            "Psalm 105:25",
+            "1 Samuel 10:9"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 14:6",
+      "bibleText": "And he made ready his chariot, and took his people with him:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 15:9",
+        "Psalm 20:7",
+        "Proverbs 16:18"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The pace of the narrative quickens. Pharaoh prepares his own chariot and takes his people with him; the king himself will ride at the head of the pursuit. The action is told in a few short verbs, and the brevity makes the Egyptian response sound almost mechanical. A king who had been broken by the death of the firstborn now acts as though nothing had happened.\n\nThe detail that he went in person tells us that the matter had become one of pride. A ruler of Egypt did not usually lead a chase after fugitive laborers. Having lost his workforce, his gods, and his son, Pharaoh now wanted to recover his honor, and he chose the field on which God had said He would be honoured (14:4). He was marching into the very place where the LORD had said the contest would be decided.\n\nHaste is not the same as direction. Egypt moves with speed and weapons, while Israel sits by the water without a plan, yet it is the people who seem to do nothing whom God is leading.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיֶּאְסֹר (vaye’sor) — and he harnessed",
+          "explanation": "The verb asar means to bind or tie, and here it describes yoking the horses to the royal chariot. It is the same verb used of binding prisoners. The word is a small irony, since the one who prepares to bind Israel again will find his own chariot wheels removed within a day (14:25).",
+          "scriptureReferences": [
+            "Genesis 46:29",
+            "Judges 16:21"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 14:7",
+      "bibleText": "And he took six hundred chosen chariots, and all the chariots of Egypt, and captains over every one of them.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 15:4",
+        "Psalm 33:16",
+        "Isaiah 31:1",
+        "2 Chronicles 14:11"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The size of the force is given: six hundred picked chariots, with all the other chariots of Egypt behind them, and an officer over each. “Captains” translates shalishim, a word tied by sound to the number three. Egyptian chariots normally carried a crew of two, so it is safer to take it as a title for officers of high rank, as the Greek translators did. Chariotry was the striking arm of New Kingdom Egypt, the weapon that conquered Canaan and Syria. The text assembles it all against a crowd of former slaves on foot.\n\nThe imbalance is the point. God had asked Israel to camp where the Egyptian army could trap them, and the army arrives in full strength. The more complete the earthly power, the more complete the later reversal will be. The song of the next chapter returns to this image and says that “the chosen captains” were sunk in the Red Sea (Exodus 15:4).\n\nA warning stands here for anyone who measures security by resources. Pharaoh had everything the ancient world could place on a battlefield, and none of it counted when God stood on the other side.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "שָׁלִשִׁם (shalishim) — captains, officers",
+          "explanation": "The word looks related to the number three, and some have read it as a third man on the chariot beside the driver and the warrior. Because Egyptian chariots carried a crew of two, the safer sense is a high-ranking officer or picked fighter. Exodus 15:4 repeats the term when these chosen men sink, and it appears in lists of David’s finest soldiers and of an officer at Jehu’s side, so it denotes rank and quality rather than a common soldier.",
+          "scriptureReferences": [
+            "Exodus 15:4",
+            "2 Samuel 23:8",
+            "2 Kings 9:25"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 14:8",
+      "bibleText": "And the LORD hardened the heart of Pharaoh king of Egypt, and he pursued after the children of Israel: and the children of Israel went out with an high hand.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 33:3",
+        "Numbers 15:30",
+        "Exodus 7:3",
+        "Exodus 13:9",
+        "Romans 1:24"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Now the narrator says plainly what the LORD did: “the LORD hardened the heart of Pharaoh king of Egypt, and he pursued.” The sentence comes after the account of Pharaoh’s own change of mind in verse 5, and the sequence is the key to reading it. Pharaoh first chose to reverse his decision; God then confirmed him in the direction he had chosen, by letting events feed the resolve he had already formed. He is not forced to do what he did not want to do. He is allowed to follow what he wanted all the way to its end.\n\nThe verse sets two movements side by side. Pharaoh pursues; the children of Israel go out “with an high hand.” The phrase is the language of boldness and victory, like the uplifted hand of a warrior who has won (Numbers 33:3). Israel does not look victorious at this moment, yet the narrator describes them as people whom God has already brought out in triumph. They are marching under the hand that struck Egypt’s firstborn. The same expression elsewhere names sin done with a lifted fist (Numbers 15:30), so even this bold phrase has an edge: confidence in what God has done can slide into confidence in oneself, and verse 10 shows how thin it was.\n\nThe contrast prepares the reader for what comes next. A people who go out with a high hand will soon cry out in terror at the sight of the chariots. The narrator wants us to remember what was true of them before the fear began, so that when their courage fails, we see it as a failure of sight rather than a change in their position.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "בְּיָד רָמָה (beyad ramah) — with a high hand",
+          "explanation": "The expression describes a raised, uncovered arm, a sign of power, defiance, or victory. In Numbers 33:3 it describes Israel’s exit in plain view of the Egyptians, and in Deuteronomy 32:27 it is used of enemy boasting. In Numbers 15:30 the same words name sin committed defiantly, so the idiom can turn from triumph to presumption. Here it marks the open, public character of Israel’s departure, a march in daylight under divine guidance.",
+          "scriptureReferences": [
+            "Numbers 33:3",
+            "Deuteronomy 32:27",
+            "Exodus 6:1",
+            "Numbers 15:30"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 14:9",
+      "bibleText": "But the Egyptians pursued after them, all the horses and chariots of Pharaoh, and his horsemen, and his army, and overtook them encamping by the sea, beside Pi-hahiroth, before Baal-zephon.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 15:9",
+        "Psalm 83:3",
+        "Isaiah 30:16"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The camp is overtaken exactly where the instructions in verse 2 placed it. The verse repeats the names, Pi-hahiroth and Baal-zephon, so that the reader sees that the trap had closed on the very spot God had named. The Egyptians come with “all the horses and chariots of Pharaoh, and his horsemen, and his army,” a list that stacks every arm of the military in a single sentence. The “horsemen” are probably the men who rode in the chariots, since Egypt in this period fought with chariotry and infantry and had no mounted cavalry; that is why the song can pair a horse with its rider for a single crew (Exodus 15:1).\n\nThe KJV’s “But” marks the contrast with the end of verse 8: Israel went out with a high hand; the Egyptians pursued. The verb “overtook” is the one that Pharaoh’s own boast in the song will echo: “I will pursue, I will overtake” (Exodus 15:9). A single phrase from the enemy’s mouth later is already shaped by what happens here. The pursuit that looks like a triumph is the first half of his defeat.\n\nIsrael’s camp must have been a scene of ordinary life, tents up and animals fed, when the dust cloud rose.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיַּשִּׂיגוּ (vayyassigu) — and they overtook",
+          "explanation": "Nasag means to reach or catch up with someone who is fleeing. Pharaoh’s boast in the song of Exodus 15:9 uses it in the first person, and Deuteronomy uses it of curses that overtake the disobedient. Here it describes what looks like a military success and is really the spring of the trap.",
+          "scriptureReferences": [
+            "Exodus 15:9",
+            "Deuteronomy 28:45",
+            "Genesis 31:23"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 14:10",
+      "bibleText": "And when Pharaoh drew nigh, the children of Israel lifted up their eyes, and, behold, the Egyptians marched after them; and they were sore afraid: and the children of Israel cried out unto the LORD.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 2:23",
+        "Psalm 107:6",
+        "Psalm 34:4",
+        "Joshua 24:7"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Two things happen in quick succession. The Israelites “lifted up their eyes” and saw the Egyptians, and the next phrase, “and, behold,” puts the reader inside their vision. The Hebrew speaks of “Egypt” as one mass closing in, with Pharaoh drawing near at its head, as though the whole nation marched as a single man. What they saw was an army on the march, and they were “sore afraid.” Fear at this point is the natural response of people with children and livestock who stand before charioteers. The text does not scold the fear.\n\nThen comes a second reaction, that they “cried out unto the LORD.” The same Hebrew verb describes their cry under bondage in Egypt (Exodus 2:23), and the LORD heard it then. The cry shows where fear turned first, though it is not yet trust, and the complaints of the next verses show how thin the prayer was. Fear drove them to God before it drove them against Moses.\n\nThe verse shows how faith and failure can sit side by side in one crowd. The people who prayed in terror in verse 10 will accuse Moses in verses 11-12. Many believers know both movements in themselves. The Bible records both without hiding either, and it shows that God answered the cry rather than waiting for a better-composed one.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיִּצְעֲקוּ (vayyits’aku) — and they cried out",
+          "explanation": "Tsa’aq is the loud appeal of someone in distress who has no other help. It is the verb of Israel’s cry in Egypt, and it becomes the standard word for appeal to the LORD in the book of Judges. It does not by itself prove faith, but it points the cry toward God, who responds to it.",
+          "scriptureReferences": [
+            "Exodus 2:23",
+            "Judges 3:9",
+            "Psalm 107:6"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 14:11",
+      "bibleText": "And they said unto Moses, Because there were no graves in Egypt, hast thou taken us away to die in the wilderness? wherefore hast thou dealt thus with us, to carry us forth out of Egypt?",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 14:2",
+        "Numbers 20:4",
+        "1 Corinthians 10:10",
+        "Psalm 106:7"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The cry to God gives way to a cry against Moses, and the complaint is bitterly ironic: “Because there were no graves in Egypt, hast thou taken us away to die in the wilderness?” Egypt was famous for its tombs, and the sarcasm uses that reputation. Beneath the sarcasm is the first of many wilderness complaints in which the people charge Moses with the deliverance that God Himself had done.\n\nThe question says more than it intends. Israel speaks as if Moses had brought them out by his own idea. They forget the plagues, the Passover, and the pillar of cloud. They also forget that the exit was initiated by God and, at verse 2, directed to this very place. The leader who stands before them is only the messenger.\n\nThe verse reveals how quickly fear rewrites the past. Egypt, the house of bondage, begins to look like a place with a tolerable way to die, and the God who rescued them begins to look like a cause of their danger. The same pattern returns again in the wilderness (Numbers 14:2-3), and the New Testament warns that those events were examples for later generations (1 Corinthians 10:5-11). Complaint is not a minor matter in Scripture, because it questions the character of the one who has already shown His love.\n\nThe sarcasm of the graves also shows how little the people had yet grasped. They speak of death in the wilderness while standing in the middle of a rescue that no one but God could have arranged. The cure for such fear is not argument but sight, and sight is exactly what Moses will promise them in the next verse.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "קְבָרִים (qevarim) — graves",
+          "explanation": "The plural of qeber, “grave” or “burial place.” Egypt was known for monumental tombs, so the taunt is a bitter joke at Moses’ expense. The same word later names the place Kibroth-hattaavah, “the graves of craving,” where people who complained were buried, so the complaint recoils on the speakers.",
+          "scriptureReferences": [
+            "Numbers 11:34",
+            "Genesis 50:5"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 14:12",
+      "bibleText": "Is not this the word that we did tell thee in Egypt, saying, Let us alone, that we may serve the Egyptians? For it had been better for us to serve the Egyptians, than that we should die in the wilderness.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 5:21",
+        "Numbers 11:5",
+        "Galatians 5:1",
+        "Luke 17:32"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The people now claim that they told Moses all along to leave them alone. The Exodus record shows no such request at the time of the first meeting with Moses; on the contrary, they had believed and bowed (Exodus 4:31). A hint of the opposite attitude appears after Moses’ first appeal to Pharaoh, when their foremen complained that he had made them a stench in Pharaoh’s nostrils (Exodus 5:21). In the heat of fear, a moment of discouragement becomes a settled position, and the people re-tell their own story with themselves as the wise ones.\n\nThe conclusion, “it had been better for us to serve the Egyptians,” is the language of a slave. It shows how the habits of slavery are harder to leave than the land. Bondage had at least been predictable. Freedom required trust in an invisible God, and trust was costly.\n\nThe verse is a mirror for those who leave a bad situation and find the new road harder than the old. Memory shrinks the suffering and enlarges the comforts. The New Testament urges believers to remember that the old life was one of slavery, and that Christ has made them free (Galatians 5:1). To wish to return is to forget what the old master was.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "חֲדַל מִמֶּנּוּ (chadal mimmennu) — let us alone",
+          "explanation": "Chadal means to cease or leave off, and in the imperative it is a demand to be left in peace. The phrase shows the people wanting to be spared the demands of a calling they had not chosen. The same verb appears in Exodus 9:29 for the thunder ceasing, in a context where relief from judgment is the subject.",
+          "scriptureReferences": [
+            "Exodus 9:29",
+            "Exodus 9:34",
+            "Job 7:16"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 14:13",
+      "bibleText": "And Moses said unto the people, Fear ye not, stand still, and see the salvation of the LORD, which he will shew to you to day: for the Egyptians whom ye have seen to day, ye shall see them again no more for ever.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Isaiah 41:10",
+        "Psalm 46:10",
+        "2 Chronicles 20:15",
+        "Matthew 1:21"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses answers panic with three commands and a promise. “Fear ye not” is the standard word of encouragement that God gives to His people in danger, and Moses uses it with authority because he has already heard God speak. “Stand still” tells them to take a firm position and hold it; it is neither a call to idleness nor a sign of passivity, but the posture of those who know the battle belongs to someone else. “See the salvation of the LORD” directs their eyes away from the chariots and toward what God is about to do.\n\nHere the word “salvation” names a deliverance accomplished by God in history. Its Hebrew root, yasha, is the root of the name Joshua and, in the Greek form, of the name Jesus. When the New Testament announces that the child will be called Jesus “for he shall save his people from their sins” (Matthew 1:21), it draws on a pattern shown at this sea: the people can contribute nothing, and the LORD does everything.\n\nMoses’ promise is startling in its specificity. The Egyptians they see today they will see “again no more for ever.” He cannot know how the rescue will come, but he is certain of its outcome because God has said so (14:4). The days ahead show what the promise means: they will look on the Egyptians again only as bodies on the shore (14:30). It is a change in Moses himself, too, for the man who once pleaded that he could not speak (Exodus 4:10) now speaks with a calm the whole camp lacks. His confidence rests on a word, not on a plan. The courage that Israel needs is not self-assurance but a firm hold on what the LORD has said.\n\nThere is a balance here with the verses that follow. Standing still is not the whole of faith, for in verse 15 God will tell Moses to stop praying and move. The believer must learn both: to cease from anxious striving when salvation is God’s work, and to advance when God says go. Salvation by grace is a gift received, and obedience follows from it.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "יְשׁוּעַת יְהוָה (yeshuat YHWH) — the salvation of the LORD",
+          "explanation": "Yeshuah is the noun from yasha, “to save” or “to bring into open space.” It is the root of the names Hoshea, Joshua, and the Aramaic form Yeshua, from which comes Jesus. Here it names a rescue the people watch and do not accomplish. Moses’ song later says the LORD has become their salvation.",
+          "scriptureReferences": [
+            "Exodus 15:2",
+            "Isaiah 12:2",
+            "Matthew 1:21"
+          ]
+        },
+        {
+          "term": "הִתְיַצְּבוּ (hityatsevu) — stand firm, take your stand",
+          "explanation": "The verb is reflexive, “station yourselves.” It describes taking a determined position and appears in contexts of battle and of presenting oneself before authority. The same stem marks taking one’s place before a great appearance of God, as at Sinai. It is not a word for waiting idly. The people are told to hold their ground, trusting that the fight is not theirs.",
+          "scriptureReferences": [
+            "1 Samuel 12:7",
+            "2 Chronicles 20:17",
+            "Exodus 19:17"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 14:14",
+      "bibleText": "The LORD shall fight for you, and ye shall hold your peace.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 15:3",
+        "Deuteronomy 3:22",
+        "2 Chronicles 20:15",
+        "Nehemiah 4:20"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“The LORD shall fight for you.” The sentence is short and has a calm that the previous verses lacked. In Egypt the LORD had fought through plagues; now He will fight on the field itself. The title that Israel will later sing, “The LORD is a man of war” (Exodus 15:3), grows out of this verse.\n\nThe second half asks Israel to “hold your peace,” to be silent. After the cries and accusations, the instruction is to stop speaking. It does not forbid prayer, because God will address Moses’ own prayer in verse 15. It forbids complaint. Those who have a champion do not need to shout. The Hebrew sets “the LORD” and “you” at the front of their clauses, so the sentence reads as a contrast: He will do the fighting, and they will be still.\n\nThe verse gives the pattern for later generations in the book of Chronicles and the prophets, where kings are told that the battle is the LORD’s (2 Chronicles 20:15; Deuteronomy 3:22). It also looks forward to the cross, where the decisive battle against sin and death was won by Christ on behalf of those who could only look on.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "יִלָּחֵם לָכֶם (yillachem lakhem) — He will fight for you",
+          "explanation": "Lacham is the verb of waging war, and the phrase “for you” makes the LORD the active combatant on Israel’s behalf. The same pattern of divine warfare is promised before later battles. The song of the next chapter turns it into a title for God.",
+          "scriptureReferences": [
+            "Exodus 15:3",
+            "Deuteronomy 1:30",
+            "Joshua 23:10"
+          ]
+        },
+        {
+          "term": "תַּחֲרִשׁוּן (tacharishun) — you shall be silent",
+          "explanation": "Charash means to be quiet or hold one’s tongue. It tells the people to stop their complaint, and it does not forbid prayer, which God addresses in the next verse. The same verb describes silence in the face of something too great to answer.",
+          "scriptureReferences": [
+            "Genesis 24:21",
+            "Judges 18:19"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 14:15",
+      "bibleText": "And the LORD said unto Moses, Wherefore criest thou unto me? speak unto the children of Israel, that they go forward:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 3:13",
+        "2 Corinthians 5:7",
+        "Philippians 2:13",
+        "Hebrews 11:29"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The LORD’s reply to Moses is surprising: “Wherefore criest thou unto me?” Nothing in the text records Moses’ prayer, yet God hears it, and it is clear that the leader had been crying out inwardly even as he reassured the people. The question is not harsh. It tells Moses that the time for appeal is over and the time for action has come. The instruction that follows is one word of command to the people: “go forward.”\n\nThis is a remarkable order. The sea is in front of them and the army behind. Nothing has yet changed in the water. God does not wait until a path has appeared; He tells them to advance, and the path will open as they do. Faith in this verse means moving at the word of God into a situation whose solution has not yet appeared.\n\nThe verse joins the earlier command to stand still. In verse 13 Israel was to see the LORD’s salvation; now they are to move. Both belong together: the work is entirely God’s, and the people are to obey Him step by step. The New Testament speaks in the same way when it says that we walk by faith and not by sight (2 Corinthians 5:7), and that God works in us both to will and to do (Philippians 2:13).\n\nThe instruction also reveals something about prayer. Moses’ cry was heard, and the answer was not a rebuke but a redirection. There are times when God’s people must keep asking, and there are times when He has already answered and is waiting for them to step out on what He has said.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וְיִסָּעוּ (veyissa’u) — that they go forward, break camp",
+          "explanation": "The verb nasa’ means to pull up tent pegs and set out. It is the standard word for the stages of Israel’s wilderness journey and recurs throughout Numbers. Here it is a command to strike camp, in the face of an army, and to march into a sea. The same verb is used in 14:19 when the angel moves.",
+          "scriptureReferences": [
+            "Exodus 14:19",
+            "Numbers 10:5",
+            "Numbers 33:1"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 14:16",
+      "bibleText": "But lift thou up thy rod, and stretch out thine hand over the sea, and divide it: and the children of Israel shall go on dry ground through the midst of the sea.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 1:9",
+        "Exodus 4:2",
+        "Psalm 78:13",
+        "Isaiah 51:10",
+        "Isaiah 63:12"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "God now gives the means. Moses is to lift his rod, stretch out his hand over the sea, and divide it. The rod had been in his hand from the burning bush (Exodus 4:2-4) and had turned the Nile to blood. It is an ordinary shepherd’s staff made into a sign of divine authority. The power is not in the wood but in the word that attends it.\n\nThe outcome is spelled out before it happens: “the children of Israel shall go on dry ground through the midst of the sea.” The phrase “dry ground” echoes the creation account, when God gathered the waters and “the dry land appeared” (Genesis 1:9-10). The Exodus is described as a new beginning in which God again separates water from land and brings forth a people. The prophets later set the crossing beside creation’s own victory over the deep (Isaiah 51:9-10).\n\nThe phrase also tells us how God works. He gives one element of human cooperation, the outstretched hand, and nothing else. Moses supplies the gesture; God supplies the miracle. The pattern of divine act and human obedience runs through the entire story of redemption.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "בְּיַבָּשָׁה (beyabbashah) — on dry ground",
+          "explanation": "Yabbashah is the word for dry land, used when the waters were gathered at creation, when the flood receded, and when Joshua’s people crossed the Jordan. Its repetition in Exodus 14 makes the sea crossing a new creation event, with land rising from water at God’s word.",
+          "scriptureReferences": [
+            "Genesis 1:9",
+            "Genesis 8:14",
+            "Joshua 4:22"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 14:17",
+      "bibleText": "And I, behold, I will harden the hearts of the Egyptians, and they shall follow them: and I will get me honour upon Pharaoh, and upon all his host, upon his chariots, and upon his horsemen.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 15:14",
+        "Joshua 2:9",
+        "Romans 1:24",
+        "John 12:40"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The LORD returns to the topic of Pharaoh’s heart, and now He widens the scope: “I will harden the hearts of the Egyptians, and they shall follow them.” What was said of Pharaoh in verse 4 is now said of his army. The soldiers are not puppets. They had seen the plagues and watched their land ruined, and they chose to follow a king who offered revenge. God’s hardening fastens them to the course that they had chosen. When they ride into a sea-bed lined with walls of water, they will do so confident that they can beat the fugitives, because their hearts have been set that way.\n\nThe verse thus connects their destruction to a warning that had been available all along. The plagues had been an appeal to turn. Those who ignored the appeal were left to the consequences of their own hardness. The same pattern is described in the New Testament, where God gives people over to what they have chosen (Romans 1:24-28), and where the light that is refused becomes darkness (John 12:37-40).\n\nGod’s purpose is repeated: “I will get me honour.” The repeated pledge shows that the deliverance is not for Israel’s sake alone. God’s name is at stake before the nations, and He acts to reveal who He is. That revelation will bring terror to Egypt’s allies (Exodus 15:14-16) and will bring faith to Rahab and her house (Joshua 2:9-11), forty years later.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הִנְנִי מְחַזֵּק (hineni mechazzeq) — behold, I am hardening",
+          "explanation": "The participle with hineni, “behold I,” declares an act that God is on the point of doing. The verb chazaq, “to strengthen” or “make firm,” describes firmness and so can mean courage or obstinacy depending on context. When the heart is the object, the sense is stiffening a resolve already chosen.",
+          "scriptureReferences": [
+            "Exodus 4:21",
+            "Exodus 7:13",
+            "Deuteronomy 2:30"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 14:18",
+      "bibleText": "And the Egyptians shall know that I am the LORD, when I have gotten me honour upon Pharaoh, upon his chariots, and upon his horsemen.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 7:5",
+        "Exodus 9:16",
+        "Psalm 83:18"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The statement that “the Egyptians shall know that I am the LORD” repeats the word of verse 4, and the repetition frames the whole approach to the sea. At the beginning of Exodus, Pharaoh asked who the LORD was; at the sea he finds out. The knowledge will come as judgment for those who die, but it will also be a testimony that reaches beyond the field of battle.\n\nThe list of what will give God honour is specific: Pharaoh, his chariots, and his horsemen. These were the pride of Egypt’s power, and God allows them to become the stage on which He is acknowledged. Verse 17 gave the same list in a slightly longer form; here the repetition works like a promise made twice so that no one can doubt it.\n\nThe verse closes the long speech of God that began at verse 15. Moses now has everything he needs: a command to advance, a means, and a declared purpose. The rest of the chapter is the working out of what has been said.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וְיָדְעוּ (veyade’u) — and they shall know",
+          "explanation": "The verb yada means to know by experience, not merely to hold information. In the plagues narrative the phrase “that ye may know that I am the LORD” recurs as the stated aim of each sign. Here the knowledge Egypt gains is learned through events they cannot escape.",
+          "scriptureReferences": [
+            "Exodus 7:5",
+            "Exodus 8:10",
+            "Exodus 9:14"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 14:19",
+      "bibleText": "And the angel of God, which went before the camp of Israel, removed and went behind them; and the pillar of the cloud went from before their face, and stood behind them:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 13:21",
+        "Exodus 23:20",
+        "Isaiah 52:12",
+        "1 Corinthians 10:1"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The narrative pauses its forward motion for a quiet change of position. “The angel of God” and “the pillar of the cloud” move from the front of the camp to its rear. For the entire journey, the pillar had marched ahead of Israel (Exodus 13:21). Now it takes the place of a rear guard and stands between the people and the Egyptians. The verb translated “removed” is the one that told Israel to “go forward” in verse 15, so the presence breaks camp and moves as well.\n\nThe angel of God is named here beside the cloud, and the Bible joins the two. The same figure is called the Angel of the LORD in the bush, where He is also called the LORD (Exodus 3:2-4). The One who guides the people is more than a created messenger; Scripture identifies Him with the presence of God, and Christians recognise in Him the pre-incarnate Christ who led Israel through the wilderness (1 Corinthians 10:1-4).\n\nThe change of position shows that God’s care covers both directions. He goes before to lead and behind to protect, and Isaiah uses the same two-way picture when he promises that the God of Israel will be both vanguard and rearguard (Isaiah 52:12). In the moment when the people feared the chariots at their back, the LORD placed Himself exactly there.\n\nThe shift also teaches that guidance and protection are two sides of one care. God does not only show the way; He guards those who walk it. When the believer’s path leads through places where enemies press from behind, the Presence that goes before has also taken a place at the rear.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מַלְאַךְ הָאֱלֹהִים (mal’akh ha’Elohim) — the angel of God",
+          "explanation": "Mal’akh means messenger. In Exodus the angel of God or of the LORD speaks as God, receives worship, and bears the divine name. In 14:19 the angel and the pillar act together as one presence, and Exodus 23:20-21 says that His voice must be obeyed because the name of God is in Him.",
+          "scriptureReferences": [
+            "Exodus 3:2",
+            "Exodus 23:20",
+            "Judges 2:1"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 14:20",
+      "bibleText": "And it came between the camp of the Egyptians and the camp of Israel; and it was a cloud and darkness to them, but it gave light by night to these: so that the one came not near the other all the night.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 10:23",
+        "Psalm 105:39",
+        "John 1:5",
+        "Isaiah 60:2"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The same pillar acts in two ways at once. To the Egyptians it was “a cloud and darkness,” and to Israel it “gave light by night.” The text does not describe two pillars. One presence of God is darkness to those who oppose Him and light to those who follow. The ninth plague had already shown that God can divide light from darkness along the line between Egypt and Goshen (Exodus 10:23); now the division is repeated on the open plain.\n\nThe result is a night-long barrier: “the one came not near the other all the night.” The Egyptian host, blind in the dark, could not find the Israelites, who walked in the pillar’s glow. The delay was essential, and the glow on Israel’s side let the camp strike its tents, gather the animals, and form up for the march. It gave Israel the whole night to cross and held Egypt in position until morning.\n\nThe pillar is a picture of the gospel’s two edges. John describes Christ as the light that shines in the darkness, which the darkness could not grasp (John 1:5), and says that the verdict is that light has come into the world and people loved darkness (John 3:19). The same Presence that comforts the believer unsettles those who refuse Him. The line between light and dark is drawn by response to God, not by outward circumstance.\n\nIt should be noticed that the pillar did not retreat when the Egyptians approached, and it did not attack. It simply stood in the way. God’s protection of His people often takes the form of a presence that cannot be gotten around, rather than a visible act of force.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הֶעָנָן וְהַחֹשֶׁךְ (he’anan vehachoshekh) — the cloud and the darkness",
+          "explanation": "The pairing of cloud and darkness is the language of God’s hidden presence, as at Sinai where Moses drew near to the thick darkness. For Egypt the cloud is only dark; for Israel the same presence lights the night. The word choshekh also recalls the plague of darkness over Egypt.",
+          "scriptureReferences": [
+            "Exodus 10:22",
+            "Exodus 20:21",
+            "Deuteronomy 4:11"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 14:21",
+      "bibleText": "And Moses stretched out his hand over the sea; and the LORD caused the sea to go back by a strong east wind all that night, and made the sea dry land, and the waters were divided.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 15:8",
+        "Psalm 114:3",
+        "Isaiah 63:12",
+        "Hebrews 11:29"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The crossing is described in two parallel actions. Moses stretches out his hand, as God told him, and the LORD acts: He “caused the sea to go back by a strong east wind all that night.” The wind is real and working through the night, the instrument of the miracle. Yet the narrator does not treat it as an ordinary weather event. A wind could blow water aside in shallow places, but this wind separated a sea so that people, children, and animals walked on dry land with walls on either side (14:22). The timing, the strength, and the result are God’s doing, and the poem of the next chapter says that “with the blast of thy nostrils the waters were gathered together” (Exodus 15:8).\n\nThe wind comes from the east, from the desert side, and it acts all night. The work was not instantaneous. God took the whole night to prepare the way, and Israel had to wait in faith while it was being done. Delay is not absence; God was working while they stood.\n\nThe bed of the sea became “dry land,” and the waters “were divided.” The language recalls creation, when God gathered the waters so that dry land appeared. The deliverance is described as a new beginning: God makes a space in the chaos where His people can live. The Psalms remember it as a time when the sea saw and fled (Psalm 114:3), and Hebrews counts the crossing among the great acts of faith (Hebrews 11:29).\n\nThe passage is a pattern for every impossible situation in the life of faith. God uses ordinary means, a rod, an outstretched hand, a wind, and brings them together in a way that no one could have arranged. The believer is asked to stretch out the hand, and God does the rest.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "רוּחַ קָדִים עַזָּה (ruach qadim azzah) — a strong east wind",
+          "explanation": "Ruach means wind, breath, or spirit, and qadim is the east wind, which in the Near East blows from the desert and is usually harsh and scorching. The same combination appears elsewhere as an instrument of judgment. Here it serves deliverance. The word ruach in verse 21 also links the event to the breath of God in Exodus 15:8.",
+          "scriptureReferences": [
+            "Exodus 10:13",
+            "Exodus 15:8",
+            "Psalm 48:7"
+          ]
+        },
+        {
+          "term": "וַיִּבָּקְעוּ (vayyibbaqe’u) — and they were divided, split",
+          "explanation": "Baqa means to split or cleave, used of splitting wood, rock, and earth. It is stronger than a simple parting. The same verb describes God splitting the sea in Nehemiah’s retelling and splitting rock for water in the wilderness, so the passage links the two gifts of rescue and provision.",
+          "scriptureReferences": [
+            "Nehemiah 9:11",
+            "Psalm 78:13",
+            "Psalm 78:15"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 14:22",
+      "bibleText": "And the children of Israel went into the midst of the sea upon the dry ground: and the waters were a wall unto them on their right hand, and on their left.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Hebrews 11:29",
+        "1 Corinthians 10:2",
+        "Psalm 66:6",
+        "Isaiah 43:2"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Israel goes into the sea. The verse is simple, yet it records the act of faith on which the chapter turns: a whole people, with children and flocks, walking down into a sea-bed between two standing waters. They walked “upon the dry ground,” and the waters “were a wall unto them on their right hand, and on their left.” The word “wall” is the narrator’s own picture. It tells us that the water stood firm, shielding them from both flanks, and that they had no exposed side.\n\nHebrews says that “by faith they passed through the Red sea as by dry land: which the Egyptians assaying to do were drowned” (Hebrews 11:29). The faith lay in the walking. They could have stayed on the shore and debated the wind; instead they took the steps that God’s word required before they could see the far bank. At every stage the path ahead was lit only by the pillar behind.\n\nPaul uses the scene to describe baptism: the fathers “were all baptized unto Moses in the cloud and in the sea” (1 Corinthians 10:1-2). Like the believer, Israel went down through water, left slavery on one side, and came up on the other as a free people. The crossing is both a historical rescue and a pattern of the salvation that Christ gives to all who follow Him out of bondage.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "חוֹמָה (chomah) — wall",
+          "explanation": "The word usually names a city wall, a barrier of stone that protects those inside. Its use for water is the narrator’s image of security: the sea on either side is not a threat but a rampart. The song that follows says the floods stood upright as a heap.",
+          "scriptureReferences": [
+            "Exodus 14:29",
+            "Exodus 15:8",
+            "Nehemiah 4:6"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 14:23",
+      "bibleText": "And the Egyptians pursued, and went in after them to the midst of the sea, even all Pharaoh's horses, his chariots, and his horsemen.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 15:1",
+        "Proverbs 14:12",
+        "Psalm 9:15",
+        "Hebrews 11:29"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The Egyptians go in after them. The text does not say how they could have mistaken their danger, but the context supplies reasons: the night’s delay had only sharpened their appetite, and in front of them lay an open road and a people still within reach. A pursuer whose heart has been set on revenge rarely examines the ground under his wheels. All that mattered was that Israel was within reach.\n\nThe list repeats “horses, chariots, and horsemen” as the earlier verses did, and the triple phrase will be sung again in the victory poem: “The horse and his rider hath he thrown into the sea” (Exodus 15:1). The elements of Egyptian power are named one by one because each will be taken from them.\n\nThere is a grim symmetry in the scene. The same road that was a path of rescue for Israel becomes a trap for Egypt, because the road itself was not the means of escape; God’s word to Israel was. Those who follow God’s people without following God find that the way which opened for faith closes on pride.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיִּרְדְּפוּ (vayirdefu) — and they pursued",
+          "explanation": "Radaf means to chase with intent to catch or destroy. It is the verb of Pharaoh’s intent in the song, “I will pursue,” and the repeated use in this chapter shows pursuit as the Egyptians’ only purpose. The same verb will describe the way righteous people are hounded and delivered in the psalms.",
+          "scriptureReferences": [
+            "Exodus 15:9",
+            "Exodus 14:4",
+            "Psalm 143:3"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 14:24",
+      "bibleText": "And it came to pass, that in the morning watch the LORD looked unto the host of the Egyptians through the pillar of fire and of the cloud, and troubled the host of the Egyptians,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Psalm 77:17",
+        "Psalm 18:14",
+        "Exodus 23:27",
+        "Joshua 10:10"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The “morning watch” was the last division of the night, the stretch that ends at sunrise. Israel is across or nearly across; the Egyptians are in the middle of the sea. The text states that “the LORD looked unto the host of the Egyptians through the pillar of fire and of the cloud.” A look from God is enough, and it is the same look the Bible uses for the LORD gazing down from heaven (Psalm 14:2). The same pillar that had been a wall of darkness to Egypt becomes the source of their confusion.\n\nThe verb “troubled” means to throw into disorder. The LORD does not strike them with a visible blow; He sends confusion among the ranks, and an army of disciplined chariotry begins to fail from within. The psalmist remembers the scene with thunder, lightning, and rain (Psalm 77:16-18), suggesting that the dawn brought a storm that added to the panic.\n\nThe verse shows how God confronts a hardened power. He does not need to match its strength. He looks, and the cohesion of its ranks dissolves. Every empire that has set itself against the people of God has found that the confidence that held it together was borrowed from circumstances God can alter in a moment.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיָּהָם (vayyaham) — and he threw into confusion",
+          "explanation": "Hum describes the noise and panic of a routed army. God uses the same verb in promises to confuse Israel’s enemies in the conquest. The picture is not of destruction by direct blow but of an army coming apart in disorder, so that soldiers cannot function as a unit.",
+          "scriptureReferences": [
+            "Deuteronomy 7:23",
+            "Joshua 10:10",
+            "Psalm 144:6"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 14:25",
+      "bibleText": "And took off their chariot wheels, that they drave them heavily: so that the Egyptians said, Let us flee from the face of Israel; for the LORD fighteth for them against the Egyptians.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 14:14",
+        "Exodus 15:14",
+        "Joshua 2:9",
+        "Psalm 118:6"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The wheels come off, or, as the Hebrew can also be read, they jam and drag. Chariots built for the hard ground of the desert edge could not survive a wet sea-bed under panic. The Egyptians “drave them heavily,” which means they laboured and struggled to move, and the powerful machines that had been their strength became a burden. The soldiers’ own conclusion is stated in their own mouths: “Let us flee from the face of Israel; for the LORD fighteth for them.”\n\nThe confession is remarkable because it comes from the enemy. They flee from “Israel,” the name that began with a man who held on to God until he was blessed (Genesis 32:28), as though they sensed that this people carried the LORD with them. Pharaoh had asked, “Who is the LORD?” and the army answers, though too late. The first part of God’s purpose, that the Egyptians would know that He is the LORD (14:4, 18), is already coming true on the field. Their recognition does not save them; it is the terrified acknowledgment that they are facing a power they cannot defeat.\n\nThe moment also fulfils Moses’ word in verse 14, that the LORD would fight for His people. Israel stands on the far side, with no weapons drawn; Egypt, with every weapon in hand, runs away. A hostile world will sometimes admit, even in the act of resisting, that God is with His people.\n\nWe may also notice the different directions in which the two sides are moving. The Egyptians turn back from the face of Israel, while Israel has already turned its face toward the far shore. The people who had looked behind them with terror are now looking ahead, and the pursuers who had looked ahead with confidence are now looking for the way home.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיָּסַר (vayyasar) — and he removed, took off",
+          "explanation": "Sur means to turn aside or remove. Some manuscripts and ancient versions read a verb meaning to bind or jam, but the sense is the same: the wheels no longer ran freely. The word shows that God’s intervention was precise and practical, aimed at the army’s mobility.",
+          "scriptureReferences": [
+            "Exodus 8:8",
+            "Exodus 10:17",
+            "Deuteronomy 7:15"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 14:26",
+      "bibleText": "And the LORD said unto Moses, Stretch out thine hand over the sea, that the waters may come again upon the Egyptians, upon their chariots, and upon their horsemen.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Ezekiel 33:11",
+        "Exodus 15:10",
+        "2 Peter 3:9",
+        "Psalm 78:53"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Israel has reached the far shore, and God gives the final instruction of the crossing. Moses is to stretch out his hand again so that the waters return. The same gesture that opened the way will now close it. The sea obeys the hand of Moses in both directions, and nothing about this order was a surprise to the God who gave it.\n\nThe verse lists the same targets as before: “the Egyptians, their chariots, their horsemen.” The repeated list in this chapter acts like a refrain, marking each stage of Egypt’s fall. The judgment is on those who pursued, who had seen the plagues and the open sea and chose to follow anyway.\n\nGod’s patience should not be missed. The Egyptians had been given a night of darkness and a night of confusion, and a final dawn before the waters returned. They had every opportunity to turn back, and some of them recognised the danger (14:25). Judgment falls only after mercy has been refused. Scripture repeatedly shows that God’s judgments are never hasty and that He takes no pleasure in the death of the wicked (Ezekiel 33:11).\n\nThe same hand which opened the sea carries the authority to close it. Moses is not a magician with a power of his own; each stretch of the hand waits on the word of God, and when that word comes, the elements respond.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וְיָשֻׁבוּ הַמַּיִם (veyashuvu hammayim) — that the waters may return",
+          "explanation": "The verb shuv that opened the episode with the command to “turn” in verse 2 closes it with the waters “returning” to their place, and it is repeated in verses 27 and 28. Pharaoh’s change of mind in verse 5 uses a different verb, but the pattern is similar: a reversal, here of the sea itself. What was held back at one word of God goes back to its course at the next.",
+          "scriptureReferences": [
+            "Exodus 14:2",
+            "Exodus 14:27",
+            "Exodus 14:28"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 14:27",
+      "bibleText": "And Moses stretched forth his hand over the sea, and the sea returned to his strength when the morning appeared; and the Egyptians fled against it; and the LORD overthrew the Egyptians in the midst of the sea.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Psalm 136:15",
+        "Psalm 106:11",
+        "Exodus 15:5",
+        "1 Peter 3:20"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Dawn breaks and Moses stretches out his hand, and “the sea returned to his strength.” The phrase is unusual: the Hebrew speaks of the sea returning to its normal flow, its “perennial” state, as if it had been held back and now released. The waters rush in from either side, and the Egyptians run toward the one direction they had come from, only to meet the flood. The panic that began in the night ends in the morning in a rush of water.\n\nThe key sentence is “the LORD overthrew the Egyptians in the midst of the sea.” The verb literally means to shake off, as one shakes dust from a garment. The army is thrown off the sea-bed like dirt. The same verb stands in Psalm 136:15, where the psalmist celebrates God who “overthrew Pharaoh and his host in the Red sea,” and in Nehemiah 5:13, where a man shakes out the fold of his garment.\n\nThe contrast with Israel is complete. The waters that had been a wall of protection for God’s people are a flood of judgment for those who persisted in rebellion. Water, the sign of life and of death at once, makes both outcomes visible. Peter will use the same pattern when he says that the same water that destroyed the ancient world was used to save Noah’s family (1 Peter 3:20-21). One element, two destinies, and the difference lies in where each party stands in relation to God’s word.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיְנַעֵר (vaynaer) — and he shook off, overthrew",
+          "explanation": "Na’ar is the action of shaking out, as when a garment is shaken to remove dust or a tree is shaken to drop its fruit. Psalm 136:15 applies it to Pharaoh and his army. The picture is of the LORD shaking the Egyptians out of the seabed, and nothing in the wording suggests strain.",
+          "scriptureReferences": [
+            "Psalm 136:15",
+            "Nehemiah 5:13",
+            "Isaiah 33:9"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 14:28",
+      "bibleText": "And the waters returned, and covered the chariots, and the horsemen, and all the host of Pharaoh that came into the sea after them; there remained not so much as one of them.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 15:10",
+        "Genesis 7:19",
+        "Psalm 106:11",
+        "Psalm 136:15",
+        "Revelation 15:3"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The waters cover the chariots, the horsemen, and “all the host of Pharaoh that came into the sea after them; there remained not so much as one of them.” The statement is complete and final, and the narrator allows no softening. The army that came in pursuit is gone. The verb for “covered” is the one used of the floodwaters that covered the mountains in Noah’s day (Genesis 7:19), so the sea closes over Egypt’s host like a flood of judgment. The poem in the next chapter lingers on this verse: they sank like lead in the mighty waters (Exodus 15:10).\n\nThe text says that none remained of the host that entered the sea; it does not say that Pharaoh himself was in the water. Psalm 136:15 does say that God overthrew Pharaoh, and the song speaks of his chariots and his host, but the narrative of Exodus here does not state what became of the king. We do not need to settle this to see the point. The power of Egypt, which had held Israel in bondage for generations, was broken.\n\nThe finality of the verse corresponds to the final deliverance of God’s people at the end of time. Revelation describes those who have been delivered standing beside a sea of glass and singing the song of Moses and the Lamb (Revelation 15:2-3). The sea crossing is a foretaste of the day when every enemy of God’s people will be removed, and those who trust Him will be beyond reach of any pursuer.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "לֹא־נִשְׁאַר בָּהֶם עַד־אֶחָד (lo nish’ar bahem ad-echad) — not one of them remained",
+          "explanation": "The wording is emphatic, “not remained of them up to one.” It declares complete defeat of the pursuing host. The same verb nish’ar is used of the plague of frogs and of locusts removed so that none are left, so the phrase echoes earlier judgments and signals their completion.",
+          "scriptureReferences": [
+            "Exodus 8:31",
+            "Exodus 10:19",
+            "Psalm 106:11"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 14:29",
+      "bibleText": "But the children of Israel walked upon dry land in the midst of the sea; and the waters were a wall unto them on their right hand, and on their left.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 14:22",
+        "Psalm 77:19",
+        "Nehemiah 9:11"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The narrator returns to Israel and repeats the picture of verse 22: the people walked on dry land through the midst of the sea, with the waters standing as a wall on both sides. The repetition frames the account of Egypt’s destruction, so that it is surrounded on both sides by the image of Israel’s safety. While the waters were crashing on the Egyptians, Israel stood safe on the far side.\n\nThe sea-bed the people had dreaded as a grave turned out to be a road, and faith often learns to read the same landscape in two ways. The walls that sheltered Israel stood where Egypt’s dead now lay; one sea held both outcomes, and the difference was only whom each side had followed.\n\nThis closing look back at the crossing also lets the reader take in what the verse had been preparing. Israel’s dry path was never in doubt once God had spoken, and the whole night’s work was complete before the first Egyptian drowned.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "בְּתוֹךְ הַיָּם (betokh hayyam) — in the midst of the sea",
+          "explanation": "The phrase appears several times in this chapter, in the commands, in the crossing, and in the destruction of Egypt. It marks the sea’s middle as the place of both rescue and judgment. The use of the same words for Israel’s safety and Egypt’s defeat underlines that the location did not differ, only the people’s relation to God.",
+          "scriptureReferences": [
+            "Exodus 14:16",
+            "Exodus 14:23",
+            "Exodus 14:27"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 14:30",
+      "bibleText": "Thus the LORD saved Israel that day out of the hand of the Egyptians; and Israel saw the Egyptians dead upon the sea shore.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 15:2",
+        "Psalm 106:10",
+        "Luke 9:31",
+        "Hebrews 2:14"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“Thus the LORD saved Israel that day.” Moses had said “to day” in verse 13; the narrator now says “that day,” so the promise is kept within the same sun. Here is the verdict of the whole chapter in a single sentence. The verb is from the same root as Moses’ “salvation of the LORD” in verse 13, and the word that was promised is now accomplished. The salvation was God’s, the day was named, and the enemy was dealt with “out of the hand of the Egyptians.”\n\nThe next clause gives the evidence: “Israel saw the Egyptians dead upon the sea shore.” The bodies washed up on the shore are proof that the pursuit has ended. In earlier encounters Pharaoh had broken his promises as soon as the plague lifted. This time there is no one to renew the threat. The people can see for themselves that the danger is gone, and the sight confirms Moses’ promise that they would see the Egyptians no more.\n\nThe word “saved” gives the chapter its place in the Bible’s storyline. The Exodus becomes the model for every later deliverance, and the prophets keep returning to it when they promise redemption. The New Testament presents Christ’s work as a greater Exodus, in which He leads His people from the bondage of sin and the power of death to freedom (Luke 9:31; Hebrews 2:14-15).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיּוֹשַׁע (vayyosha) — and he saved",
+          "explanation": "The verb yasha means to deliver from danger and to give room to breathe. It is the same root as the noun yeshuah in verse 13 and the name Joshua, and in the Greek form it gives Jesus. Here it describes a completed act: what Moses promised in advance is reported as done.",
+          "scriptureReferences": [
+            "Exodus 14:13",
+            "Exodus 15:2",
+            "Psalm 106:10"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Exodus 14:31",
+      "bibleText": "And Israel saw that great work which the LORD did upon the Egyptians: and the people feared the LORD, and believed the LORD, and his servant Moses.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 15:11",
+        "Psalm 106:12",
+        "John 3:16",
+        "John 20:29",
+        "1 Corinthians 10:1"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The chapter ends with a double response. “Israel saw that great work,” literally the “great hand” of the LORD, the hand that had been described as high in verse 8 and mighty in the plagues. They looked at what God had done and understood it as His act. The sight produced two reactions: “the people feared the LORD, and believed the LORD, and his servant Moses.”\n\nFear and belief appear together. The fear is awe before a God of such power, not the terror of the shore. Belief is trust in His word. They believed Him, and they believed His servant, who had spoken for God from the first day. Their faith in Moses was not a transfer of loyalty from God to a man; it was the recognition that God had confirmed his word.\n\nThe verse is a turning point for the nation. At the start of the chapter Israel was terrified and ready to go back; at its close they stand in confidence. Yet the book of Exodus will show how fragile that belief is, for within three days they will be grumbling about water (Exodus 15:22-24). Faith that rests only on a dramatic rescue needs to be deepened by daily trust. Belief here followed sight, and Jesus later blessed those who have not seen and yet believe (John 20:29). Paul sees the whole experience as an example: the fathers were baptized in the sea, yet most of them did not please God (1 Corinthians 10:1-5).\n\nThe New Testament joins this verse to the cross. Believing in the LORD and in His servant finds its fullest form in believing in the Son, who has accomplished a deliverance far greater than any sea crossing. “Whosoever believeth in him should not perish, but have eternal life” (John 3:16). The great work at the sea is the pattern, and the great work at Calvary is its fulfilment.\n\nThere is a last point worth holding on to. The chapter began with the LORD speaking and ends with the people believing. Everything between was an unfolding of the word that was given at the start. Scripture presents faith as the reasonable answer to a God whose word has been proved, and the sea crossing was the proof on which the nation would build its song.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הַיָּד הַגְּדֹלָה (hayyad haggedolah) — the great hand",
+          "explanation": "Literally “the great hand,” translated in older versions as “that great work.” Yad, “hand,” regularly stands for power in action, and the phrase connects this climax to the mighty hand and outstretched arm with which God promised to bring Israel out. The people recognise His hand behind the event.",
+          "scriptureReferences": [
+            "Exodus 6:1",
+            "Exodus 13:9",
+            "Deuteronomy 34:12"
+          ]
+        },
+        {
+          "term": "וַיַּאֲמִינוּ (vaya’aminu) — and they believed",
+          "explanation": "From aman, “to be firm, reliable,” in the causative form meaning to regard as firm and trust. Abraham’s belief in Genesis 15:6 uses the same form. The preposition “in” after the verb, here applied to the LORD and to Moses, expresses reliance on a person rather than agreement with a fact.",
+          "scriptureReferences": [
+            "Genesis 15:6",
+            "Exodus 4:31",
+            "Exodus 19:9"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    }
+  ],
+  "symbols": [],
+  "charts": [],
+  "images": [],
+  "crossReferences": [
+    "Exodus 15:1-21",
+    "Psalm 106:7-12",
+    "Psalm 77:16-20",
+    "1 Corinthians 10:1-4",
+    "Hebrews 11:29",
+    "Revelation 15:2-4"
+  ],
+  "relatedConnections": [
+    {
+      "sourceText": "Exodus 14:13-14",
+      "relatedText": "2 Chronicles 20:15-17",
+      "sources": []
+    },
+    {
+      "sourceText": "Exodus 14:21-22",
+      "relatedText": "1 Corinthians 10:1-2",
+      "sources": []
+    },
+    {
+      "sourceText": "Exodus 14:30-31",
+      "relatedText": "Revelation 15:2-3",
+      "sources": []
+    }
+  ],
+  "teachingNotes": {
+    "openingQuestion": "Why would God lead His people to a place where escape looks impossible, and what does the story say about how He wants them to respond?",
+    "mainPoint": "The LORD led Israel into an impossible place so that His salvation would be unmistakable; He asked them to trust, to stand still, and then to advance, and He alone divided the sea, rescued His people, and overthrew the pursuers.",
+    "keyVerses": [
+      "Exodus 14:13",
+      "Exodus 14:14",
+      "Exodus 14:15",
+      "Exodus 14:31"
+    ],
+    "importantTerms": [
+      "harden",
+      "salvation of the LORD",
+      "stand still",
+      "go forward",
+      "angel of God",
+      "the great hand"
+    ],
+    "discussionQuestions": [
+      "Why does God tell Israel to camp where Pharaoh will think they are trapped, and what does this show about how He leads?",
+      "How does the order of verses 5 and 8 help explain what it means that the LORD hardened Pharaoh’s heart?",
+      "How do the commands to stand still in verse 13 and to go forward in verse 15 belong together?",
+      "What does the pillar that gave light to Israel and darkness to Egypt say about the way people respond to God’s presence?",
+      "In what ways does the story prepare us to understand baptism and the work of Christ?"
+    ],
+    "commonMisunderstandings": [
+      "The hardening of Pharaoh’s heart does not mean that God forced an unwilling man to sin; the narrative shows him hardening his own heart before and after the LORD confirms him in his choice.",
+      "Moses’ command to stand still is not an order to do nothing at all, for God immediately tells Moses to send the people forward.",
+      "The miracle does not depend on locating the exact body of water or on the strength of the wind; the text presents the timing and result as the LORD’s work.",
+      "The Egyptians’ destruction is not a story of cruelty without warning; they had seen ten plagues and a night-long barrier before the sea returned."
+    ],
+    "emphasis": "Keep two things together: the sovereignty of God, who plans, speaks, and acts, and the responsibility of people, who either follow His word or harden against it. Present the sea crossing as the great Old Testament picture of redemption by God’s power, one that the New Testament draws on for baptism and for Christ’s deliverance.",
+    "closingAppeal": "The God who spoke at the sea still says, “Fear ye not.” We may stop looking at the chariots behind us and the water in front, hold fast to His word, and go forward where He leads, trusting that the salvation He promised is already His own work."
+  },
+  "evangelisticNotes": {
+    "mainDoctrinalTheme": "God saves His people by His own power, opening a way where none exists, and calls all who are hemmed in by sin and fear to trust His word and follow.",
+    "keyBibleTexts": [
+      "Exodus 14:13",
+      "Exodus 14:30",
+      "1 Corinthians 10:1-2",
+      "Hebrews 2:14-15"
+    ],
+    "flow": [
+      "Israel is brought out of slavery by the LORD but soon faces what looks like certain death.",
+      "Fear leads the people to accuse God’s servant and long for the old chains.",
+      "God’s word comes: do not fear, stand firm, see the salvation of the LORD, and go forward.",
+      "The LORD opens the sea, and those who walk by faith cross on dry ground while the pursuers perish.",
+      "Christ is the greater deliverer who leads His people out of the bondage of sin and death through His own victory."
+    ],
+    "simpleIllustrations": [
+      "A traveller who is told to walk toward a closed gate and finds it opening as he reaches it knows that the way was prepared by someone who could see the whole road.",
+      "A child held in a parent’s arms in a storm does not need to understand the weather; the safety is in whose arms they are."
+    ],
+    "appealQuestion": "Will you stop looking at the enemy behind you and the barrier in front of you, and trust the LORD to be your salvation today?",
+    "cautions": [
+      "Do not teach that faith guarantees there will be no hard places; the story shows God leading His people into them.",
+      "Do not treat Pharaoh’s hardness as a puppet’s fate; he chose his course repeatedly and the Bible holds him responsible.",
+      "Do not make the sea crossing only a symbol; it was a real rescue in history that the symbol grows out of."
+    ],
+    "sources": []
+  },
+  "reflectionQuestions": [
+    "Where do I feel hemmed in right now, and what has God already said about that situation?",
+    "When fear rises, do I remember the rescues God has already given, or do I rewrite the past as Israel did?",
+    "Is God asking me to stand still in something, or to take a step I have been postponing?",
+    "How do I respond to the presence of God, as light that I welcome or as something I would rather avoid?",
+    "What would it mean for me to see the salvation of the LORD as His work and to trust it as such?"
+  ],
+  "sources": []
+}
