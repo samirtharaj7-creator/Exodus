@@ -728,8 +728,8 @@
       },
       "wordNotes": [
         {
-          "term": "מְגֻבָּלוֹת (megubbalot) — wreathen, twisted work",
-          "explanation": "The adjective describes cords or chains made by twisting or braiding gold wire. It is used only of the priestly garment chains and shows that the metalwork was flexible, like a rope, rather than a rigid link. The craft needed a goldsmith’s skill and was among the finest in the book.",
+          "term": "מִגְבָּלֹת (migbalot) — wreathen, twisted work",
+          "explanation": "The word describes cords or chains made by twisting or braiding gold wire. It occurs only here, beside the related gavlut used of the same kind of chains (28:22; 39:15), and shows that the metalwork was flexible, like a rope, rather than a rigid link. The craft needed a goldsmith’s skill and was among the finest in the book.",
           "scriptureReferences": [
             "Exodus 28:22",
             "Exodus 39:15",
@@ -1078,7 +1078,7 @@
       },
       "wordNotes": [
         {
-          "term": "שְׁבָטִים (shevatim) — tribes",
+          "term": "שֵׁבֶט (shevet) — tribe",
           "explanation": "The noun originally meant a rod or staff, the sign of a ruler’s authority, and came to name the tribal divisions descending from Jacob’s sons. The number twelve is stable, even though the list of tribes changes later when Levi is set apart and Joseph divides into Ephraim and Manasseh. The twelve, as a symbol of the whole covenant people, is carried into the New Testament in the twelve apostles and the twelve gates.",
           "scriptureReferences": [
             "Genesis 49:28",
@@ -1127,8 +1127,8 @@
       },
       "wordNotes": [
         {
-          "term": "שַׁרְשְׁרוֹת (sharsherot) — chains",
-          "explanation": "The word is used for chains of linked or twisted metal and also for the ornamental chains of the temple pillars. In the priestly garment they carried the breastplate’s load. The repetition of the noun in this chapter marks a structural feature: the vertical supports that unite shoulder and chest.",
+          "term": "שַׁרְשֹׁת (sharshot) — chains",
+          "explanation": "This is a shorter form of sharsherot, the word in verse 14. That word is used for chains of linked or twisted metal and also for the ornamental chains of the temple pillars. In the priestly garment they carried the breastplate’s load. The repetition of the noun in this chapter marks a structural feature: the vertical supports that unite shoulder and chest.",
           "scriptureReferences": [
             "Exodus 28:14",
             "1 Kings 7:17",
@@ -1274,10 +1274,9 @@
       },
       "wordNotes": [
         {
-          "term": "לְעֻמַּת פָּנָיו (leummat panav) — before it, in front of it",
-          "explanation": "The phrase locates the attachment at the front of the ephod, facing outward. The same idiom is used for things placed opposite or over against each other, indicating that the connection lay on the visible side of the garment, in front of the priest’s body where the breastplate lay.",
+          "term": "אֶל־מוּל פָּנָיו (’el-mul panav) — before it, in front of it",
+          "explanation": "The phrase locates the attachment at the front of the ephod, facing outward. The same wording returns in the finished work (39:18), and a close form appears in verse 27, indicating that the connection lay on the visible side of the garment, in front of the priest’s body where the breastplate lay.",
           "scriptureReferences": [
-            "Exodus 25:37",
             "Exodus 28:27",
             "Exodus 39:18"
           ]
@@ -1323,12 +1322,11 @@
       },
       "wordNotes": [
         {
-          "term": "גְּבוּל (gevul) — border, edge",
-          "explanation": "The noun denotes a limit or boundary, here the edge of the breastplate. Elsewhere it marks the boundaries of a land or territory. The word draws attention to the exact position of the lower rings along the inward border of the garment.",
+          "term": "שָׂפָה (safah) — border, edge",
+          "explanation": "The noun means a lip and, by extension, an edge, here the edge of the breastplate. Elsewhere it names the edge of a tabernacle curtain and the bank of the Nile. The word draws attention to the exact position of the lower rings along the inward border of the garment.",
           "scriptureReferences": [
-            "Exodus 13:7",
-            "Exodus 19:12",
-            "Numbers 34:2"
+            "Exodus 26:4",
+            "Genesis 41:3"
           ]
         }
       ],
@@ -1533,7 +1531,7 @@
       },
       "wordNotes": [
         {
-          "term": "הָאוּרִים וְהַתֻּמִּים (ha-urim ve-ha-tummim) — the Urim and the Thummim",
+          "term": "אֶת־הָאוּרִים וְאֶת־הַתֻּמִּים (et-ha-urim ve-et-ha-tummim) — the Urim and the Thummim",
           "explanation": "The first word is most naturally the plural of the term for light, though its derivation is debated, and the second is the plural of a word for completeness or integrity, as in Genesis 6:9. The definite article suggests that the pair were familiar objects. They were kept in the breastplate and consulted by the priest at the request of a leader. After the exile, a question about priestly status was left open until a priest should stand up with Urim and Thummim, which implies that they had ceased to be used.",
           "scriptureReferences": [
             "Leviticus 8:8",

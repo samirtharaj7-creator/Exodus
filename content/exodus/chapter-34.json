@@ -1251,11 +1251,12 @@
       },
       "wordNotes": [
         {
-          "term": "שָׁלֹשׁ רְגָלִים (shalosh regalim) — three times (literally, three feet)",
-          "explanation": "The Hebrew idiom for “times” in this setting is regalim, which literally means feet. Three pilgrim feasts became known as the three foot-journeys. Balaam’s donkey uses the same word when she asks why she has been struck three times.",
+          "term": "שָׁלֹשׁ פְּעָמִים (shalosh pe‘amim) — three times",
+          "explanation": "The word means occasions, and it can also mean footsteps, as when the psalmist speaks of the way of the LORD’s steps. The earlier feast law opens with a different word for times, regalim, literally “feet,” and then uses pe‘amim in its summary.",
           "scriptureReferences": [
             "Exodus 23:14",
-            "Numbers 22:28"
+            "Exodus 23:17",
+            "Psalm 85:13"
           ]
         }
       ],
@@ -1509,8 +1510,8 @@
           ]
         },
         {
-          "term": "לֻחֹת הַבְּרִית (luchot habberit) — tables of the covenant",
-          "explanation": "The tables are called the covenant because they hold its terms. In 31:18 they are tables of testimony. In Deuteronomy the ark that held them is called the ark of the covenant, since the contents give it its name.",
+          "term": "דִּבְרֵי הַבְּרִית (divre habberit) — the words of the covenant",
+          "explanation": "The ten words are called the words of the covenant because they state its terms. The tables that held them are tables of testimony in 31:18 and tables of the covenant in Deuteronomy. There the ark that held them is called the ark of the covenant, since the contents give it its name.",
           "scriptureReferences": [
             "Deuteronomy 9:9",
             "Deuteronomy 10:8"
