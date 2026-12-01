@@ -25,7 +25,7 @@ const bookPlans = [
   {
     id: "exodus",
     slug: "exodus",
-    eyebrow: "Second Book of Moses · undefined Chapters",
+    eyebrow: "Second Book of Moses · 40 Chapters",
     title: "Exodus",
     chapterCount: 40
   }
